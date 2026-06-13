@@ -1,0 +1,13 @@
+{
+  "site": "高清影视",
+  "title": "手机在线免费观看高清影视 - 热门大片、经典老片、韩剧美剧一应俱全",
+  "movieCount": 2000,
+  "categoryCount": 246,
+  "pages": {
+    "home": "index.html",
+    "categories": "categories.html",
+    "ranking": "ranking.html",
+    "search": "search.html",
+    "library": "movies/page-1.html"
+  }
+}

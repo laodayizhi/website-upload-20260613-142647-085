@@ -1,0 +1,2224 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="renderer" content="webkit">
+  <meta name="force-rendering" content="webkit">
+  <meta name="robots" content="index,follow">
+  <title>热门影视排行榜 - 高清影视</title>
+  <meta name="description" content="高清影视热门影视排行榜，聚合近期热门大片、经典老片、韩剧美剧与高清在线播放推荐。">
+  <meta name="keywords" content="影视排行榜,热门电影,热门剧集,手机在线观看,免费高清影视,热门大片,经典老片,韩剧美剧,在线播放,高清画质,手机观影">
+  <meta property="og:title" content="热门影视排行榜 - 高清影视">
+  <meta property="og:description" content="高清影视热门影视排行榜，聚合近期热门大片、经典老片、韩剧美剧与高清在线播放推荐。">
+  <meta property="og:type" content="website">
+  <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+<header class="site-header" data-header>
+  <div class="header-inner">
+    <a class="brand" href="index.html" aria-label="高清影视">
+      <span class="brand-mark">▶</span>
+      <span class="brand-text">高清影视</span>
+    </a>
+    <nav class="desktop-nav" aria-label="主导航">
+      <a class="nav-link" href="index.html">首页</a>
+      <a class="nav-link" href="categories.html">分类</a>
+      <a class="nav-link active" href="ranking.html">排行榜</a>
+      <a class="nav-link" href="movies/page-1.html">片库</a>
+      <a class="nav-link" href="search.html">搜索</a>
+    </nav>
+    <form class="header-search" action="search.html" method="get" data-search-form>
+      <input type="search" name="q" placeholder="搜索影片、类型、年份" aria-label="搜索影片">
+      <button type="submit">搜索</button>
+    </form>
+    <button class="mobile-toggle" type="button" aria-label="打开导航" data-mobile-toggle>
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+  </div>
+  <nav class="mobile-nav" aria-label="移动端导航" data-mobile-nav>
+      <a class="mobile-link" href="index.html">首页</a>
+      <a class="mobile-link" href="categories.html">分类</a>
+      <a class="mobile-link active" href="ranking.html">排行榜</a>
+      <a class="mobile-link" href="movies/page-1.html">片库</a>
+      <a class="mobile-link" href="search.html">搜索</a>
+    <form class="mobile-search" action="search.html" method="get" data-search-form>
+      <input type="search" name="q" placeholder="搜索影片">
+      <button type="submit">搜索</button>
+    </form>
+  </nav>
+</header>
+<main class="page-main">
+  <section class="page-hero container">
+    <div class="page-hero-card">
+      <span class="eyebrow">Ranking</span>
+      <h1>热门影视排行榜</h1>
+      <p>结合年份、内容完整度与站内排序生成热度榜单，支持在当前榜单中快速筛选影片。</p>
+    </div>
+  </section>
+  <section class="container" data-filter-root>
+    <div class="filter-bar">
+      <input type="search" placeholder="搜索榜单影片" data-filter-text>
+      <select data-filter-genre><option value="">全部题材</option><option value="乡村">乡村</option><option value="仙侠">仙侠</option><option value="仙侠虐恋">仙侠虐恋</option><option value="传记">传记</option><option value="伦理">伦理</option><option value="体育">体育</option><option value="儿童">儿童</option><option value="公路">公路</option><option value="公路旅行">公路旅行</option><option value="冒险">冒险</option><option value="刑侦">刑侦</option><option value="剧情">剧情</option><option value="动作">动作</option><option value="动作惊悚">动作惊悚</option><option value="动作警匪">动作警匪</option><option value="动画">动画</option><option value="动画日常治愈">动画日常治愈</option><option value="励志">励志</option><option value="历史">历史</option><option value="历史传记">历史传记</option><option value="历史情色">历史情色</option><option value="反转">反转</option><option value="古装">古装</option><option value="古装奇幻">古装奇幻</option><option value="同性">同性</option><option value="哲学">哲学</option><option value="商战">商战</option><option value="喜剧">喜剧</option><option value="复仇">复仇</option><option value="奇幻">奇幻</option><option value="女性">女性</option><option value="宗教">宗教</option><option value="宗教悬疑">宗教悬疑</option><option value="实验">实验</option><option value="宫斗">宫斗</option><option value="家庭">家庭</option><option value="布袋戏">布袋戏</option><option value="心理">心理</option><option value="怀旧">怀旧</option><option value="性喜剧">性喜剧</option><option value="恐怖">恐怖</option><option value="恐怖惊悚">恐怖惊悚</option><option value="悬疑">悬疑</option><option value="悬疑惊悚">悬疑惊悚</option><option value="悬疑推理">悬疑推理</option><option value="悬疑犯罪">悬疑犯罪</option><option value="情感">情感</option><option value="情色">情色</option><option value="情色(艺术)">情色(艺术)</option><option value="惊悚">惊悚</option><option value="成长">成长</option><option value="战争">战争</option><option value="户外真人秀">户外真人秀</option><option value="推理">推理</option><option value="政治">政治</option><option value="文艺">文艺</option><option value="日常">日常</option><option value="校园">校园</option><option value="歌舞">歌舞</option><option value="武侠">武侠</option><option value="治愈">治愈</option><option value="法律">法律</option><option value="灾难">灾难</option><option value="爱情">爱情</option><option value="爱情剧情">爱情剧情</option><option value="犯罪">犯罪</option><option value="犯罪动作">犯罪动作</option><option value="犯罪悬疑">犯罪悬疑</option><option value="真人秀">真人秀</option><option value="社会">社会</option><option value="科幻">科幻</option><option value="科幻怪兽">科幻怪兽</option><option value="科幻爱情">科幻爱情</option><option value="竞技">竞技</option><option value="纪实风格">纪实风格</option><option value="经典改编">经典改编</option><option value="美食">美食</option><option value="职场">职场</option><option value="西部">西部</option><option value="西部犯罪">西部犯罪</option><option value="警匪">警匪</option><option value="谍战">谍战</option><option value="赛博朋克">赛博朋克</option><option value="超级英雄">超级英雄</option><option value="运动">运动</option><option value="都市">都市</option><option value="金融">金融</option><option value="间谍">间谍</option><option value="青春">青春</option><option value="音乐">音乐</option><option value="音乐喜剧">音乐喜剧</option><option value="黑帮">黑帮</option><option value="黑色幽默">黑色幽默</option></select>
+      <select data-filter-year><option value="">全部年份</option><option value="2031">2031</option><option value="2029">2029</option><option value="2028">2028</option><option value="2027">2027</option><option value="2026">2026</option><option value="2025">2025</option></select>
+      <select data-filter-type><option value="">全部类型</option><option value="剧集">剧集</option><option value="动漫">动漫</option><option value="动画剧集">动画剧集</option><option value="动画电影">动画电影</option><option value="微短剧">微短剧</option><option value="电影">电影</option><option value="电影(动画)">电影(动画)</option><option value="电影/动画">电影/动画</option><option value="电视剧">电视剧</option><option value="电视剧集">电视剧集</option><option value="短剧">短剧</option><option value="综艺">综艺</option><option value="综艺/剧集">综艺/剧集</option><option value="综艺/真人秀">综艺/真人秀</option><option value="综艺/纪录片">综艺/纪录片</option><option value="网络剧">网络剧</option><option value="网络剧/短剧">网络剧/短剧</option><option value="网络电影">网络电影</option></select>
+    </div>
+    <div class="ranking-list">
+<article class="ranking-row" data-card data-title="盖兹堡之战" data-year="2031" data-region="美国" data-genre="历史,战争" data-type="电影">
+  <div class="ranking-num">001</div>
+  <a class="ranking-thumb" href="movie/1845.html"><img src="45.jpg" alt="盖兹堡之战" loading="lazy" onerror="this.remove()"></a>
+  <div class="ranking-title"><strong><a href="movie/1845.html">盖兹堡之战</a></strong><span>从南军准将和北军上尉的双重视角,还原三天改变美国历史的血战。</span></div>
+  <div class="ranking-meta">2031 · 电影 · 历史</div>
+  <div class="ranking-heat">热度 99322</div>
+</article>
+<article class="ranking-row" data-card data-title="功夫特务" data-year="2029" data-region="中国香港" data-genre="动作/喜剧" data-type="电影">
+  <div class="ranking-num">002</div>
+  <a class="ranking-thumb" href="movie/0438.html"><img src="138.jpg" alt="功夫特务" loading="lazy" onerror="this.remove()"></a>
+  <div class="ranking-title"><strong><a href="movie/0438.html">功夫特务</a></strong><span>为了追查新型AI武器芯片,CIA被迫招募了一名只会咏春拳的退休香港厨师,让他混进世界顶级美食峰会当卧底。</span></div>
+  <div class="ranking-meta">2029 · 电影 · 动作</div>
+  <div class="ranking-heat">热度 99281</div>
+</article>
+<article class="ranking-row" data-card data-title="圣人飨宴" data-year="2029" data-region="意大利/梵蒂冈" data-genre="悬疑/历史/恐怖" data-type="电影">
+  <div class="ranking-num">003</div>
+  <a class="ranking-thumb" href="movie/0247.html"><img src="97.jpg" alt="圣人飨宴" loading="lazy" onerror="this.remove()"></a>
+  <div class="ranking-title"><strong><a href="movie/0247.html">圣人飨宴</a></strong><span>梵蒂冈图书馆的秘藏被窃,一位美食评论家发现,被找到的每一本古籍旁边,都会有一具按照“最后的晚餐”姿势摆放、被烹饪过的红衣主教尸体。</span></div>
+  <div class="ranking-meta">2029 · 电影 · 悬疑</div>
+  <div class="ranking-heat">热度 99262</div>
+</article>
+<article class="ranking-row" data-card data-title="康纳斯的战争" data-year="2029" data-region="美国" data-genre="动作/科幻/战争" data-type="电影">
+  <div class="ranking-num">004</div>
+  <a class="ranking-thumb" href="movie/0619.html"><img src="19.jpg" alt="康纳斯的战争" loading="lazy" onerror="this.remove()"></a>
+  <div class="ranking-title"><strong><a href="movie/0619.html">康纳斯的战争</a></strong><span>一个失去双腿的退伍军人被征召测试新型战斗外骨骼,却发现测试对手是他从前亲手训练出的克隆人部队。</span></div>
+  <div class="ranking-meta">2029 · 电影 · 动作</div>
+  <div class="ranking-heat">热度 99243</div>
+</article>
+<article class="ranking-row" data-card data-title="黑超特警组:反转世界" data-year="2029" data-region="美国" data-genre="喜剧/科幻/动作" data-type="电影">
+  <div class="ranking-num">005</div>
+  <a class="ranking-thumb" href="movie/0467.html"><img src="17.jpg" alt="黑超特警组:反转世界" loading="lazy" onerror="this.remove()"></a>
+  <div class="ranking-title"><strong><a href="movie/0467.html">黑超特警组:反转世界</a></strong><span>当外星难民涌入地球,黑超特警组决定招募一个“废物”——她的超能力是能让方圆十米内的科技产品全部失灵。</span></div>
+  <div class="ranking-meta">2029 · 电影 · 喜剧</div>
+  <div class="ranking-heat">热度 99224</div>
+</article>
+<article class="ranking-row" data-card data-title="梦幻银河" data-year="2029" data-region="日本" data-genre="科幻/爱情/动画" data-type="电影">
+  <div class="ranking-num">006</div>
+  <a class="ranking-thumb" href="movie/1056.html"><img src="6.jpg" alt="梦幻银河" loading="lazy" onerror="this.remove()"></a>
+  <div class="ranking-title"><strong><a href="movie/1056.html">梦幻银河</a></strong><span>在连接各个星球的银河特快列车上,一个失忆的男孩遇到一个声称是他妻子、但长相每天都在变的女人。</span></div>
+  <div class="ranking-meta">2029 · 电影 · 科幻</div>
+  <div class="ranking-heat">热度 99205</div>
+</article>
+<article class="ranking-row" data-card data-title="某个男人" data-year="2028" data-region="韩国" data-genre="悬疑/剧情/惊悚" data-type="电影">
+  <div class="ranking-num">007</div>
+  <a class="ranking-thumb" href="movie/1869.html"><img src="69.jpg" alt="某个男人" loading="lazy" onerror="this.remove()"></a>
+  <div class="ranking-title"><strong><a href="movie/1869.html">某个男人</a></strong><span>一名男子突然消失了,他身边所有人都说查无此人,但警察发现,这个男人一直在用别人的名字活着。</span></div>
+  <div class="ranking-meta">2028 · 电影 · 悬疑</div>
+  <div class="ranking-heat">热度 99175</div>
+</article>
+<article class="ranking-row" data-card data-title="基督山恩仇记" data-year="2028" data-region="法国" data-genre="剧情,动作,冒险" data-type="电影">
+  <div class="ranking-num">008</div>
+  <a class="ranking-thumb" href="movie/0348.html"><img src="48.jpg" alt="基督山恩仇记" loading="lazy" onerror="this.remove()"></a>
+  <div class="ranking-title"><strong><a href="movie/0348.html">基督山恩仇记</a></strong><span>被诬陷入狱十四年的水手获得惊天宝藏,化身神秘伯爵,向三个背叛他的朋友展开优雅而致命的复仇。</span></div>
+  <div class="ranking-meta">2028 · 电影 · 剧情</div>
+  <div class="ranking-heat">热度 99156</div>
+</article>
+<article class="ranking-row" data-card data-title="极地毁灭" data-year="2028" data-region="俄罗斯" data-genre="动作/科幻/灾难" data-type="电影">
+  <div class="ranking-num">009</div>
+  <a class="ranking-thumb" href="movie/1878.html"><img src="78.jpg" alt="极地毁灭" loading="lazy" onerror="this.remove()"></a>
+  <div class="ranking-title"><strong><a href="movie/1878.html">极地毁灭</a></strong><span>北极圈永久冻土层融化,释放出封印了百万年的远古病毒,一座秘密实验站成了人类最后的防线。</span></div>
+  <div class="ranking-meta">2028 · 电影 · 动作</div>
+  <div class="ranking-heat">热度 99137</div>
+</article>
+<article class="ranking-row" data-card data-title="灵魂约定" data-year="2028" data-region="日本" data-genre="奇幻/爱情/悬疑" data-type="电视剧">
+  <div class="ranking-num">010</div>
+  <a class="ranking-thumb" href="movie/1054.html"><img src="4.jpg" alt="灵魂约定" loading="lazy" onerror="this.remove()"></a>
+  <div class="ranking-title"><strong><a href="movie/1054.html">灵魂约定</a></strong><span>每一世他们都约定结婚,但每一世新娘都会在婚礼前夜离奇消失。</span></div>
+  <div class="ranking-meta">2028 · 电视剧 · 奇幻</div>
+  <div class="ranking-heat">热度 99118</div>
+</article>
+<article class="ranking-row" data-card data-title="美国派:高潮再起" data-year="2028" data-region="美国" data-genre="性喜剧" data-type="电影">
+  <div class="ranking-num">011</div>
+  <a class="ranking-thumb" href="movie/1361.html"><img src="11.jpg" alt="美国派:高潮再起" loading="lazy" onerror="this.remove()"></a>
+  <div class="ranking-title"><strong><a href="movie/1361.html">美国派:高潮再起</a></strong><span>当年的那帮死党已步入中年,为了儿子的毕业典礼,他们决定最后一次疯狂,重演“苹果派”经典。</span></div>
+  <div class="ranking-meta">2028 · 电影 · 性喜剧</div>
+  <div class="ranking-heat">热度 99099</div>
+</article>
+<article class="ranking-row" data-card data-title="王牌辩士" data-year="2027" data-region="日本" data-genre="剧情,喜剧" data-type="电影">
+  <div class="ranking-num">012</div>
+  <a class="ranking-thumb" href="movie/1724.html"><img src="74.jpg" alt="王牌辩士" loading="lazy" onerror="this.remove()"></a>
+  <div class="ranking-title"><strong><a href="movie/1724.html">王牌辩士</a></strong><span>昭和初年,一个菜鸟辩士用“胡说八道”的功力,让报废的默片在影院里起死回生。</span></div>
+  <div class="ranking-meta">2027 · 电影 · 剧情</div>
+  <div class="ranking-heat">热度 99069</div>
+</article>
+<article class="ranking-row" data-card data-title="彩色房间" data-year="2027" data-region="法国/比利时" data-genre="剧情/同性/传记" data-type="电影">
+  <div class="ranking-num">013</div>
+  <a class="ranking-thumb" href="movie/1176.html"><img src="126.jpg" alt="彩色房间" loading="lazy" onerror="this.remove()"></a>
+  <div class="ranking-title"><strong><a href="movie/1176.html">彩色房间</a></strong><span>一战期间,被困在精神病院的画家莫奈,用最后的颜料在病房墙壁上画下了他眼中的彩色世界。</span></div>
+  <div class="ranking-meta">2027 · 电影 · 剧情</div>
+  <div class="ranking-heat">热度 99050</div>
+</article>
+<article class="ranking-row" data-card data-title="天堂套房" data-year="2027" data-region="美国" data-genre="悬疑/惊悚" data-type="电影">
+  <div class="ranking-num">014</div>
+  <a class="ranking-thumb" href="movie/0055.html"><img src="55.jpg" alt="天堂套房" loading="lazy" onerror="this.remove()"></a>
+  <div class="ranking-title"><strong><a href="movie/0055.html">天堂套房</a></strong><span>五位陌生人赢得入住一家顶级酒店“天堂套房”的机会,却发现这间每晚十万美元的套房,是一个只有一个人能活着出去的致命游戏场。</span></div>
+  <div class="ranking-meta">2027 · 电影 · 悬疑</div>
+  <div class="ranking-heat">热度 99031</div>
+</article>
+<article class="ranking-row" data-card data-title="美男子" data-year="2027" data-region="西班牙" data-genre="惊悚/悬疑" data-type="电影">
+  <div class="ranking-num">015</div>
+  <a class="ranking-thumb" href="movie/0110.html"><img src="110.jpg" alt="美男子" loading="lazy" onerror="this.remove()"></a>
+  <div class="ranking-title"><strong><a href="movie/0110.html">美男子</a></strong><span>一种通过社交媒体传播的“美貌病毒”席卷全球,感染者会为了追求极致完美容貌而互相杀戮。</span></div>
+  <div class="ranking-meta">2027 · 电影 · 惊悚</div>
+  <div class="ranking-heat">热度 99012</div>
+</article>
+<article class="ranking-row" data-card data-title="无名小姐" data-year="2027" data-region="日本" data-genre="悬疑/犯罪" data-type="剧集">
+  <div class="ranking-num">016</div>
+  <a class="ranking-thumb" href="movie/1404.html"><img src="54.jpg" alt="无名小姐" loading="lazy" onerror="this.remove()"></a>
+  <div class="ranking-title"><strong><a href="movie/1404.html">无名小姐</a></strong><span>酒店女佣意外长成失踪千金小姐的模样,被豪门请回家,却发现自己正在一步步变成那个失踪的人。</span></div>
+  <div class="ranking-meta">2027 · 剧集 · 悬疑</div>
+  <div class="ranking-heat">热度 98993</div>
+</article>
+<article class="ranking-row" data-card data-title="遇见卡帕纳" data-year="2027" data-region="印度" data-genre="爱情,奇幻" data-type="电影">
+  <div class="ranking-num">017</div>
+  <a class="ranking-thumb" href="movie/1640.html"><img src="140.jpg" alt="遇见卡帕纳" loading="lazy" onerror="this.remove()"></a>
+  <div class="ranking-title"><strong><a href="movie/1640.html">遇见卡帕纳</a></strong><span>一名不相信爱情的程序员,在恒河边被一个神秘女子卡帕纳拉入了一场跨越数个世纪的轮回之旅。</span></div>
+  <div class="ranking-meta">2027 · 电影 · 爱情</div>
+  <div class="ranking-heat">热度 98974</div>
+</article>
+<article class="ranking-row" data-card data-title="泰山得子记" data-year="2027" data-region="美国" data-genre="冒险/家庭/动画" data-type="电影">
+  <div class="ranking-num">018</div>
+  <a class="ranking-thumb" href="movie/1992.html"><img src="42.jpg" alt="泰山得子记" loading="lazy" onerror="this.remove()"></a>
+  <div class="ranking-title"><strong><a href="movie/1992.html">泰山得子记</a></strong><span>当人类学家夫妇把三岁儿子托付给泰山,丛林之王的第一课不是捕猎,而是换尿布。</span></div>
+  <div class="ranking-meta">2027 · 电影 · 冒险</div>
+  <div class="ranking-heat">热度 98955</div>
+</article>
+<article class="ranking-row" data-card data-title="我的黑帮恋人" data-year="2027" data-region="韩国" data-genre="爱情/喜剧/黑帮" data-type="剧集">
+  <div class="ranking-num">019</div>
+  <a class="ranking-thumb" href="movie/0488.html"><img src="38.jpg" alt="我的黑帮恋人" loading="lazy" onerror="this.remove()"></a>
+  <div class="ranking-title"><strong><a href="movie/0488.html">我的黑帮恋人</a></strong><span>卧底女警假装爱上黑帮少爷,结果黑帮少爷也假装爱上了她。</span></div>
+  <div class="ranking-meta">2027 · 剧集 · 爱情</div>
+  <div class="ranking-heat">热度 98936</div>
+</article>
+<article class="ranking-row" data-card data-title="爱在大都市" data-year="2027" data-region="中国大陆" data-genre="爱情、剧情" data-type="电影">
+  <div class="ranking-num">020</div>
+  <a class="ranking-thumb" href="movie/1179.html"><img src="129.jpg" alt="爱在大都市" loading="lazy" onerror="this.remove()"></a>
+  <div class="ranking-title"><strong><a href="movie/1179.html">爱在大都市</a></strong><span>两个在凌晨便利店因抢最后一盒牛奶而争吵的陌生人,却在接下来一年里成了彼此最熟悉的“网友”。</span></div>
+  <div class="ranking-meta">2027 · 电影 · 爱情</div>
+  <div class="ranking-heat">热度 98917</div>
+</article>
+<article class="ranking-row" data-card data-title="莫问前程" data-year="2027" data-region="中国大陆" data-genre="犯罪" data-type="电影">
+  <div class="ranking-num">021</div>
+  <a class="ranking-thumb" href="movie/1936.html"><img src="136.jpg" alt="莫问前程" loading="lazy" onerror="this.remove()"></a>
+  <div class="ranking-title"><strong><a href="movie/1936.html">莫问前程</a></strong><span>刚出狱的老实人想拿回属于自己的拆迁款,却发现所有兄弟都已背叛,而他身上唯一的筹码是一个用十年青春换来的秘密。</span></div>
+  <div class="ranking-meta">2027 · 电影 · 犯罪</div>
+  <div class="ranking-heat">热度 98898</div>
+</article>
+<article class="ranking-row" data-card data-title="流氓保镳" data-year="2027" data-region="韩国" data-genre="动作/喜剧/犯罪" data-type="电影">
+  <div class="ranking-num">022</div>
+  <a class="ranking-thumb" href="movie/1709.html"><img src="59.jpg" alt="流氓保镳" loading="lazy" onerror="this.remove()"></a>
+  <div class="ranking-title"><strong><a href="movie/1709.html">流氓保镳</a></strong><span>刚刚出狱的黑帮混混,被一个 10 岁小女孩雇佣为贴身保镖,报酬是每天一包辣条。</span></div>
+  <div class="ranking-meta">2027 · 电影 · 动作</div>
+  <div class="ranking-heat">热度 98879</div>
+</article>
+<article class="ranking-row" data-card data-title="八重子的低音" data-year="2027" data-region="日本" data-genre="剧情/音乐" data-type="电影">
+  <div class="ranking-num">023</div>
+  <a class="ranking-thumb" href="movie/1138.html"><img src="88.jpg" alt="八重子的低音" loading="lazy" onerror="this.remove()"></a>
+  <div class="ranking-title"><strong><a href="movie/1138.html">八重子的低音</a></strong><span>二战后的废墟上,一个失去丈夫的女人用一把低音提琴为死去的士兵招魂,却引来了美军调查官。</span></div>
+  <div class="ranking-meta">2027 · 电影 · 剧情</div>
+  <div class="ranking-heat">热度 98860</div>
+</article>
+<article class="ranking-row" data-card data-title="人前叫多莉,人后叫凯蒂" data-year="2027" data-region="中国台湾" data-genre="剧情/家庭" data-type="剧集">
+  <div class="ranking-num">024</div>
+  <a class="ranking-thumb" href="movie/1812.html"><img src="12.jpg" alt="人前叫多莉,人后叫凯蒂" loading="lazy" onerror="this.remove()"></a>
+  <div class="ranking-title"><strong><a href="movie/1812.html">人前叫多莉,人后叫凯蒂</a></strong><span>白天他是金牌保险业务员多莉,夜晚他是变装皇后凯蒂,直到有一天,他的客户名单里出现了父亲的名字。</span></div>
+  <div class="ranking-meta">2027 · 剧集 · 剧情</div>
+  <div class="ranking-heat">热度 98841</div>
+</article>
+<article class="ranking-row" data-card data-title="桃源" data-year="2027" data-region="中国内地" data-genre="悬疑/惊悚" data-type="电影">
+  <div class="ranking-num">025</div>
+  <a class="ranking-thumb" href="movie/1802.html"><img src="2.jpg" alt="桃源" loading="lazy" onerror="this.remove()"></a>
+  <div class="ranking-title"><strong><a href="movie/1802.html">桃源</a></strong><span>一个失忆男人在“桃源”社区醒来,他发现每天太阳升起的方式都不一样。</span></div>
+  <div class="ranking-meta">2027 · 电影 · 悬疑</div>
+  <div class="ranking-heat">热度 98822</div>
+</article>
+<article class="ranking-row" data-card data-title="再会巴黎" data-year="2027" data-region="法国/中国大陆" data-genre="爱情剧情" data-type="电影">
+  <div class="ranking-num">026</div>
+  <a class="ranking-thumb" href="movie/0603.html"><img src="3.jpg" alt="再会巴黎" loading="lazy" onerror="this.remove()"></a>
+  <div class="ranking-title"><strong><a href="movie/0603.html">再会巴黎</a></strong><span>一位中国退休老太太独自飞往巴黎,不是为了旅游,而是去参加“网上恋人”——一位法国老绅士的葬礼,并与他的七个子女争夺一块怀表。</span></div>
+  <div class="ranking-meta">2027 · 电影 · 爱情剧情</div>
+  <div class="ranking-heat">热度 98803</div>
+</article>
+<article class="ranking-row" data-card data-title="活动写真" data-year="2027" data-region="日本" data-genre="剧情/家庭/历史" data-type="电影">
+  <div class="ranking-num">027</div>
+  <a class="ranking-thumb" href="movie/1667.html"><img src="17.jpg" alt="活动写真" loading="lazy" onerror="this.remove()"></a>
+  <div class="ranking-title"><strong><a href="movie/1667.html">活动写真</a></strong><span>昭和初年,一个即将倒闭的默片电影院,最后的放映员和“辩士”决定用一场“假直播”拯救它。</span></div>
+  <div class="ranking-meta">2027 · 电影 · 剧情</div>
+  <div class="ranking-heat">热度 98784</div>
+</article>
+<article class="ranking-row" data-card data-title="二十七个夜晚" data-year="2027" data-region="韩国" data-genre="爱情,奇幻" data-type="电影">
+  <div class="ranking-num">028</div>
+  <a class="ranking-thumb" href="movie/1982.html"><img src="32.jpg" alt="二十七个夜晚" loading="lazy" onerror="this.remove()"></a>
+  <div class="ranking-title"><strong><a href="movie/1982.html">二十七个夜晚</a></strong><span>丈夫去世后的27个夜晚,只要她在梦中睡着,就会回到丈夫还活着的第27天,反复经历失去。</span></div>
+  <div class="ranking-meta">2027 · 电影 · 爱情</div>
+  <div class="ranking-heat">热度 98765</div>
+</article>
+<article class="ranking-row" data-card data-title="神鬼奇航3:世界的尽头" data-year="2027" data-region="美国" data-genre="奇幻/动作/冒险" data-type="电影">
+  <div class="ranking-num">029</div>
+  <a class="ranking-thumb" href="movie/1009.html"><img src="109.jpg" alt="神鬼奇航3:世界的尽头" loading="lazy" onerror="this.remove()"></a>
+  <div class="ranking-title"><strong><a href="movie/1009.html">神鬼奇航3:世界的尽头</a></strong><span>杰克船长被困在“世界的尽头”,他的宿敌与爱人不得不联手闯入冥界将其救回。</span></div>
+  <div class="ranking-meta">2027 · 电影 · 奇幻</div>
+  <div class="ranking-heat">热度 98746</div>
+</article>
+<article class="ranking-row" data-card data-title="爱的权利" data-year="2027" data-region="中国大陆" data-genre="剧情/爱情" data-type="电影">
+  <div class="ranking-num">030</div>
+  <a class="ranking-thumb" href="movie/0833.html"><img src="83.jpg" alt="爱的权利" loading="lazy" onerror="this.remove()"></a>
+  <div class="ranking-title"><strong><a href="movie/0833.html">爱的权利</a></strong><span>一场心脏移植手术,让她必须在亡夫的挚爱与弟弟的遗愿之间选择谁能“合法”继续爱她。</span></div>
+  <div class="ranking-meta">2027 · 电影 · 剧情</div>
+  <div class="ranking-heat">热度 98727</div>
+</article>
+<article class="ranking-row" data-card data-title="阿尔忒弥斯计划" data-year="2027" data-region="美国" data-genre="科幻/惊悚" data-type="电影">
+  <div class="ranking-num">031</div>
+  <a class="ranking-thumb" href="movie/0706.html"><img src="106.jpg" alt="阿尔忒弥斯计划" loading="lazy" onerror="this.remove()"></a>
+  <div class="ranking-title"><strong><a href="movie/0706.html">阿尔忒弥斯计划</a></strong><span>月球基地唯一的人类宇航员醒来后发现,其他所有同事都已被一模一样的仿生人替身取代。</span></div>
+  <div class="ranking-meta">2027 · 电影 · 科幻</div>
+  <div class="ranking-heat">热度 98708</div>
+</article>
+<article class="ranking-row" data-card data-title="爱得太狂" data-year="2027" data-region="中国香港" data-genre="爱情/悬疑" data-type="电影">
+  <div class="ranking-num">032</div>
+  <a class="ranking-thumb" href="movie/0995.html"><img src="95.jpg" alt="爱得太狂" loading="lazy" onerror="this.remove()"></a>
+  <div class="ranking-title"><strong><a href="movie/0995.html">爱得太狂</a></strong><span>那场大火之后,她以为烧掉了所有证据,却在爱人的备忘录里发现了一份长达十年的“驯化计划”。</span></div>
+  <div class="ranking-meta">2027 · 电影 · 爱情</div>
+  <div class="ranking-heat">热度 98689</div>
+</article>
+<article class="ranking-row" data-card data-title="浴血边城" data-year="2027" data-region="中国大陆" data-genre="战争/历史" data-type="电影">
+  <div class="ranking-num">033</div>
+  <a class="ranking-thumb" href="movie/0878.html"><img src="128.jpg" alt="浴血边城" loading="lazy" onerror="this.remove()"></a>
+  <div class="ranking-title"><strong><a href="movie/0878.html">浴血边城</a></strong><span>1944年湘西会战,一支溃败的国军残部与当地苗族山民联手,在险峻的山谷中对日军精锐师团发起绝命阻击。</span></div>
+  <div class="ranking-meta">2027 · 电影 · 战争</div>
+  <div class="ranking-heat">热度 98670</div>
+</article>
+<article class="ranking-row" data-card data-title="阳神" data-year="2027" data-region="中国大陆" data-genre="动作,奇幻,古装" data-type="电影">
+  <div class="ranking-num">034</div>
+  <a class="ranking-thumb" href="movie/0625.html"><img src="25.jpg" alt="阳神" loading="lazy" onerror="this.remove()"></a>
+  <div class="ranking-title"><strong><a href="movie/0625.html">阳神</a></strong><span>当修仙天才的阳神破体而出,他发现自己只是某个仙界大佬的备用肉身。</span></div>
+  <div class="ranking-meta">2027 · 电影 · 动作</div>
+  <div class="ranking-heat">热度 98651</div>
+</article>
+<article class="ranking-row" data-card data-title="查理·巴特利" data-year="2027" data-region="美国" data-genre="喜剧/校园" data-type="电影">
+  <div class="ranking-num">035</div>
+  <a class="ranking-thumb" href="movie/1183.html"><img src="133.jpg" alt="查理·巴特利" loading="lazy" onerror="this.remove()"></a>
+  <div class="ranking-title"><strong><a href="movie/1183.html">查理·巴特利</a></strong><span>富二代辍学生在学校厕所开了一家心理诊所,客户是全校老师。</span></div>
+  <div class="ranking-meta">2027 · 电影 · 喜剧</div>
+  <div class="ranking-heat">热度 98632</div>
+</article>
+<article class="ranking-row" data-card data-title="三只狼" data-year="2027" data-region="中国大陆" data-genre="悬疑,犯罪,心理" data-type="剧集">
+  <div class="ranking-num">036</div>
+  <a class="ranking-thumb" href="movie/1104.html"><img src="54.jpg" alt="三只狼" loading="lazy" onerror="this.remove()"></a>
+  <div class="ranking-title"><strong><a href="movie/1104.html">三只狼</a></strong><span>一起儿童绑架案引出三兄弟横跨十年的罪恶,每个人都以为自己是狼,其实都是棋子。</span></div>
+  <div class="ranking-meta">2027 · 剧集 · 悬疑</div>
+  <div class="ranking-heat">热度 98613</div>
+</article>
+<article class="ranking-row" data-card data-title="洗车好兄弟" data-year="2027" data-region="中国大陆" data-genre="喜剧,剧情" data-type="电影">
+  <div class="ranking-num">037</div>
+  <a class="ranking-thumb" href="movie/0336.html"><img src="36.jpg" alt="洗车好兄弟" loading="lazy" onerror="this.remove()"></a>
+  <div class="ranking-title"><strong><a href="movie/0336.html">洗车好兄弟</a></strong><span>东北下岗潮中,两个老同学为了生活开洗车店,却把“洗车”变成了当地灰色产业的“情报中心”。</span></div>
+  <div class="ranking-meta">2027 · 电影 · 喜剧</div>
+  <div class="ranking-heat">热度 98594</div>
+</article>
+<article class="ranking-row" data-card data-title="鬼瞳警探" data-year="2027" data-region="中国香港/中国大陆" data-genre="悬疑/惊悚/犯罪" data-type="电影">
+  <div class="ranking-num">038</div>
+  <a class="ranking-thumb" href="movie/0141.html"><img src="141.jpg" alt="鬼瞳警探" loading="lazy" onerror="this.remove()"></a>
+  <div class="ranking-title"><strong><a href="movie/0141.html">鬼瞳警探</a></strong><span>拥有阴阳眼的落魄警探,为了寻找失踪的女儿,利用见鬼的能力追查连环杀手,却发现凶手竟已死去二十年。</span></div>
+  <div class="ranking-meta">2027 · 电影 · 悬疑</div>
+  <div class="ranking-heat">热度 98575</div>
+</article>
+<article class="ranking-row" data-card data-title="施洗罪行" data-year="2027" data-region="西班牙" data-genre="宗教悬疑,犯罪" data-type="电影">
+  <div class="ranking-num">039</div>
+  <a class="ranking-thumb" href="movie/0829.html"><img src="79.jpg" alt="施洗罪行" loading="lazy" onerror="this.remove()"></a>
+  <div class="ranking-title"><strong><a href="movie/0829.html">施洗罪行</a></strong><span>一名无神论警探调查神父连环谋杀案,却发现每具尸体都被摆成了受洗姿势。</span></div>
+  <div class="ranking-meta">2027 · 电影 · 宗教悬疑</div>
+  <div class="ranking-heat">热度 98556</div>
+</article>
+<article class="ranking-row" data-card data-title="乡村爱情18" data-year="2027" data-region="中国大陆" data-genre="喜剧,家庭,乡村" data-type="剧集">
+  <div class="ranking-num">040</div>
+  <a class="ranking-thumb" href="movie/0497.html"><img src="47.jpg" alt="乡村爱情18" loading="lazy" onerror="this.remove()"></a>
+  <div class="ranking-title"><strong><a href="movie/0497.html">乡村爱情18</a></strong><span>象牙山村全民直播带货,刘能赵四为争“老年网红一哥”大打出手,却意外扯出养老院的秘密。</span></div>
+  <div class="ranking-meta">2027 · 剧集 · 喜剧</div>
+  <div class="ranking-heat">热度 98537</div>
+</article>
+<article class="ranking-row" data-card data-title="我们长大了" data-year="2027" data-region="中国大陆" data-genre="剧情,青春,家庭" data-type="剧集">
+  <div class="ranking-num">041</div>
+  <a class="ranking-thumb" href="movie/0346.html"><img src="46.jpg" alt="我们长大了" loading="lazy" onerror="this.remove()"></a>
+  <div class="ranking-title"><strong><a href="movie/0346.html">我们长大了</a></strong><span>1997-2017年,东北小城一个普通家庭的三兄妹,用二十年学会了什么叫“长大”。</span></div>
+  <div class="ranking-meta">2027 · 剧集 · 剧情</div>
+  <div class="ranking-heat">热度 98518</div>
+</article>
+<article class="ranking-row" data-card data-title="周末魇狂热" data-year="2027" data-region="意大利" data-genre="恐怖惊悚" data-type="电影">
+  <div class="ranking-num">042</div>
+  <a class="ranking-thumb" href="movie/0430.html"><img src="130.jpg" alt="周末魇狂热" loading="lazy" onerror="this.remove()"></a>
+  <div class="ranking-title"><strong><a href="movie/0430.html">周末魇狂热</a></strong><span>一个小镇每到周末狂欢夜,全镇居民就会陷入集体癔症,梦到自己变成了连环杀手。</span></div>
+  <div class="ranking-meta">2027 · 电影 · 恐怖惊悚</div>
+  <div class="ranking-heat">热度 98499</div>
+</article>
+<article class="ranking-row" data-card data-title="白发" data-year="2027" data-region="中国大陆" data-genre="古装奇幻" data-type="电影">
+  <div class="ranking-num">043</div>
+  <a class="ranking-thumb" href="movie/0257.html"><img src="107.jpg" alt="白发" loading="lazy" onerror="this.remove()"></a>
+  <div class="ranking-title"><strong><a href="movie/0257.html">白发</a></strong><span>一夜白头的皇后在敌国监牢中发现,逼她服毒的正是转世后失忆的挚爱君王。</span></div>
+  <div class="ranking-meta">2027 · 电影 · 古装奇幻</div>
+  <div class="ranking-heat">热度 98480</div>
+</article>
+<article class="ranking-row" data-card data-title="纽约小匪战黑帮" data-year="2027" data-region="美国" data-genre="动作/犯罪/喜剧" data-type="电影">
+  <div class="ranking-num">044</div>
+  <a class="ranking-thumb" href="movie/0372.html"><img src="72.jpg" alt="纽约小匪战黑帮" loading="lazy" onerror="this.remove()"></a>
+  <div class="ranking-title"><strong><a href="movie/0372.html">纽约小匪战黑帮</a></strong><span>三个菜鸟劫匪抢了黑帮的赌场,却意外引发全市黑帮大乱斗。</span></div>
+  <div class="ranking-meta">2027 · 电影 · 动作</div>
+  <div class="ranking-heat">热度 98461</div>
+</article>
+<article class="ranking-row" data-card data-title="邪恶力量第三季" data-year="2027" data-region="美国" data-genre="恐怖,奇幻" data-type="剧集">
+  <div class="ranking-num">045</div>
+  <a class="ranking-thumb" href="movie/1235.html"><img src="35.jpg" alt="邪恶力量第三季" loading="lazy" onerror="this.remove()"></a>
+  <div class="ranking-title"><strong><a href="movie/1235.html">邪恶力量第三季</a></strong><span>温彻斯特兄弟发现,他们每次杀死一个恶魔,自己身上就多出一个不存在的记忆,而那个记忆属于撒旦。</span></div>
+  <div class="ranking-meta">2027 · 剧集 · 恐怖</div>
+  <div class="ranking-heat">热度 98442</div>
+</article>
+<article class="ranking-row" data-card data-title="美女与液体人" data-year="2027" data-region="日本" data-genre="科幻爱情" data-type="电影">
+  <div class="ranking-num">046</div>
+  <a class="ranking-thumb" href="movie/0936.html"><img src="36.jpg" alt="美女与液体人" loading="lazy" onerror="this.remove()"></a>
+  <div class="ranking-title"><strong><a href="movie/0936.html">美女与液体人</a></strong><span>一个社恐女孩发现洗手池下水道里住着一个能变成任何形态的“液体人”,并试图把它培养成完美男友。</span></div>
+  <div class="ranking-meta">2027 · 电影 · 科幻爱情</div>
+  <div class="ranking-heat">热度 98423</div>
+</article>
+<article class="ranking-row" data-card data-title="玉楼春梦" data-year="2027" data-region="中国香港" data-genre="剧情/历史" data-type="剧集">
+  <div class="ranking-num">047</div>
+  <a class="ranking-thumb" href="movie/0618.html"><img src="18.jpg" alt="玉楼春梦" loading="lazy" onerror="this.remove()"></a>
+  <div class="ranking-title"><strong><a href="movie/0618.html">玉楼春梦</a></strong><span>民国上海滩的玉楼里,三个姨太太为一个“假少爷”的继承权,上演了连环杀局。</span></div>
+  <div class="ranking-meta">2027 · 剧集 · 剧情</div>
+  <div class="ranking-heat">热度 98404</div>
+</article>
+<article class="ranking-row" data-card data-title="东离剑游纪第三季" data-year="2027" data-region="日本/中国台湾" data-genre="奇幻、武侠、布袋戏" data-type="剧集">
+  <div class="ranking-num">048</div>
+  <a class="ranking-thumb" href="movie/1694.html"><img src="44.jpg" alt="东离剑游纪第三季" loading="lazy" onerror="this.remove()"></a>
+  <div class="ranking-title"><strong><a href="movie/1694.html">东离剑游纪第三季</a></strong><span>殇不患与浪巫谣深入魔界腹地,发现真正的“神诲魔械”不是武器,而是一扇门。</span></div>
+  <div class="ranking-meta">2027 · 剧集 · 奇幻</div>
+  <div class="ranking-heat">热度 98385</div>
+</article>
+<article class="ranking-row" data-card data-title="警察家族3" data-year="2026" data-region="韩国" data-genre="喜剧/动作/家庭" data-type="电影">
+  <div class="ranking-num">049</div>
+  <a class="ranking-thumb" href="movie/0863.html"><img src="113.jpg" alt="警察家族3" loading="lazy" onerror="this.remove()"></a>
+  <div class="ranking-title"><strong><a href="movie/0863.html">警察家族3</a></strong><span>为了抓捕国际大盗,警察世家三代人分别以卧底、保安和保洁的身份潜入同一架豪华客机。</span></div>
+  <div class="ranking-meta">2026 · 电影 · 喜剧</div>
+  <div class="ranking-heat">热度 98355</div>
+</article>
+<article class="ranking-row" data-card data-title="超杀硬汉3" data-year="2026" data-region="美国" data-genre="动作" data-type="电影">
+  <div class="ranking-num">050</div>
+  <a class="ranking-thumb" href="movie/0876.html"><img src="126.jpg" alt="超杀硬汉3" loading="lazy" onerror="this.remove()"></a>
+  <div class="ranking-title"><strong><a href="movie/0876.html">超杀硬汉3</a></strong><span>已经归隐的传奇杀手,发现自己的养女被拐入了国际器官贩卖网络,他必须以最残忍的方式杀回地狱。</span></div>
+  <div class="ranking-meta">2026 · 电影 · 动作</div>
+  <div class="ranking-heat">热度 98336</div>
+</article>
+<article class="ranking-row" data-card data-title="疵" data-year="2026" data-region="中国大陆" data-genre="剧情/悬疑" data-type="电影">
+  <div class="ranking-num">051</div>
+  <a class="ranking-thumb" href="movie/1016.html"><img src="116.jpg" alt="疵" loading="lazy" onerror="this.remove()"></a>
+  <div class="ranking-title"><strong><a href="movie/1016.html">疵</a></strong><span>一个拥有绝对对称强迫症的天才摄影师,在发现照片里出现了一个“瑕疵”后,生活开始全面崩塌。</span></div>
+  <div class="ranking-meta">2026 · 电影 · 剧情</div>
+  <div class="ranking-heat">热度 98317</div>
+</article>
+<article class="ranking-row" data-card data-title="一号档案守护者" data-year="2026" data-region="中国大陆" data-genre="谍战/悬疑/历史" data-type="剧集">
+  <div class="ranking-num">052</div>
+  <a class="ranking-thumb" href="movie/0924.html"><img src="24.jpg" alt="一号档案守护者" loading="lazy" onerror="this.remove()"></a>
+  <div class="ranking-title"><strong><a href="movie/0924.html">一号档案守护者</a></strong><span>1941年上海,一位患有超忆症的图书馆管理员,他的大脑就是中共地下党最机密的“一号档案”。</span></div>
+  <div class="ranking-meta">2026 · 剧集 · 谍战</div>
+  <div class="ranking-heat">热度 98298</div>
+</article>
+<article class="ranking-row" data-card data-title="蝴蝶梦" data-year="2026" data-region="美国" data-genre="悬疑、惊悚、爱情" data-type="电影">
+  <div class="ranking-num">053</div>
+  <a class="ranking-thumb" href="movie/0958.html"><img src="58.jpg" alt="蝴蝶梦" loading="lazy" onerror="this.remove()"></a>
+  <div class="ranking-title"><strong><a href="movie/0958.html">蝴蝶梦</a></strong><span>她每晚梦见自己是另一个女人,在另一个城市过着另一种人生,而她的丈夫说:“终于被你发现了。</span></div>
+  <div class="ranking-meta">2026 · 电影 · 悬疑</div>
+  <div class="ranking-heat">热度 98279</div>
+</article>
+<article class="ranking-row" data-card data-title="梦的解析" data-year="2026" data-region="西班牙/墨西哥" data-genre="悬疑/科幻/惊悚" data-type="电影">
+  <div class="ranking-num">054</div>
+  <a class="ranking-thumb" href="movie/1651.html"><img src="1.jpg" alt="梦的解析" loading="lazy" onerror="this.remove()"></a>
+  <div class="ranking-title"><strong><a href="movie/1651.html">梦的解析</a></strong><span>一款能录制梦境的设备上市,人们发现,竟可以通过修改梦境来修改现实,包括杀人。</span></div>
+  <div class="ranking-meta">2026 · 电影 · 悬疑</div>
+  <div class="ranking-heat">热度 98260</div>
+</article>
+<article class="ranking-row" data-card data-title="假结婚真幸福" data-year="2026" data-region="泰国" data-genre="爱情、喜剧、家庭" data-type="剧集">
+  <div class="ranking-num">055</div>
+  <a class="ranking-thumb" href="movie/0793.html"><img src="43.jpg" alt="假结婚真幸福" loading="lazy" onerror="this.remove()"></a>
+  <div class="ranking-title"><strong><a href="movie/0793.html">假结婚真幸福</a></strong><span>为了遗产,花花公子与仇人之女签下一年婚约,结果两个人都在第十八天动了真心。</span></div>
+  <div class="ranking-meta">2026 · 剧集 · 爱情</div>
+  <div class="ranking-heat">热度 98241</div>
+</article>
+<article class="ranking-row" data-card data-title="死亡标的" data-year="2026" data-region="中国" data-genre="犯罪动作" data-type="电影">
+  <div class="ranking-num">056</div>
+  <a class="ranking-thumb" href="movie/1717.html"><img src="67.jpg" alt="死亡标的" loading="lazy" onerror="this.remove()"></a>
+  <div class="ranking-title"><strong><a href="movie/1717.html">死亡标的</a></strong><span>金牌律师为脱罪下“死亡标的”雇凶杀自己,不料杀手反水,把整栋律所大楼变成了死亡密室。</span></div>
+  <div class="ranking-meta">2026 · 电影 · 犯罪动作</div>
+  <div class="ranking-heat">热度 98222</div>
+</article>
+<article class="ranking-row" data-card data-title="解释鸿沟" data-year="2026" data-region="中国大陆" data-genre="科幻/悬疑/哲学" data-type="剧集">
+  <div class="ranking-num">057</div>
+  <a class="ranking-thumb" href="movie/1723.html"><img src="73.jpg" alt="解释鸿沟" loading="lazy" onerror="this.remove()"></a>
+  <div class="ranking-title"><strong><a href="movie/1723.html">解释鸿沟</a></strong><span>一名神经科学家发明了能“翻译”意识的装置,却在解读一个植物人的内心时,发现了毁灭性的宇宙真相。</span></div>
+  <div class="ranking-meta">2026 · 剧集 · 科幻</div>
+  <div class="ranking-heat">热度 98203</div>
+</article>
+<article class="ranking-row" data-card data-title="终极复仇者" data-year="2026" data-region="美国" data-genre="动作/科幻/超级英雄" data-type="电影">
+  <div class="ranking-num">058</div>
+  <a class="ranking-thumb" href="movie/0105.html"><img src="105.jpg" alt="终极复仇者" loading="lazy" onerror="this.remove()"></a>
+  <div class="ranking-title"><strong><a href="movie/0105.html">终极复仇者</a></strong><span>在更黑暗的终极宇宙里,美队是反政府军,钢铁侠是瘾君子,他们必须联手杀死变异的绿巨人。</span></div>
+  <div class="ranking-meta">2026 · 电影 · 动作</div>
+  <div class="ranking-heat">热度 98184</div>
+</article>
+<article class="ranking-row" data-card data-title="演员龟冈拓次" data-year="2026" data-region="日本" data-genre="剧情/喜剧" data-type="电影">
+  <div class="ranking-num">059</div>
+  <a class="ranking-thumb" href="movie/0114.html"><img src="114.jpg" alt="演员龟冈拓次" loading="lazy" onerror="this.remove()"></a>
+  <div class="ranking-title"><strong><a href="movie/0114.html">演员龟冈拓次</a></strong><span>万年龙套演员龟冈拓次,在片场永远演“尸体”和“路人”,却在生活中上演着一出出荒诞的“主角”戏码。</span></div>
+  <div class="ranking-meta">2026 · 电影 · 剧情</div>
+  <div class="ranking-heat">热度 98165</div>
+</article>
+<article class="ranking-row" data-card data-title="弗莉卡" data-year="2026" data-region="瑞典" data-genre="剧情,家庭" data-type="电影">
+  <div class="ranking-num">060</div>
+  <a class="ranking-thumb" href="movie/0234.html"><img src="84.jpg" alt="弗莉卡" loading="lazy" onerror="this.remove()"></a>
+  <div class="ranking-title"><strong><a href="movie/0234.html">弗莉卡</a></strong><span>瑞典北部,离异少女驯服了一匹野马,却发现母亲早已计划卖掉牧场搬去城市。</span></div>
+  <div class="ranking-meta">2026 · 电影 · 剧情</div>
+  <div class="ranking-heat">热度 98146</div>
+</article>
+<article class="ranking-row" data-card data-title="鬼门关" data-year="2026" data-region="中国香港/泰国" data-genre="恐怖/惊悚" data-type="电影">
+  <div class="ranking-num">061</div>
+  <a class="ranking-thumb" href="movie/0309.html"><img src="9.jpg" alt="鬼门关" loading="lazy" onerror="this.remove()"></a>
+  <div class="ranking-title"><strong><a href="movie/0309.html">鬼门关</a></strong><span>一辆满载游客的巴士在泰缅边境的“百弯路”抛锚,路边的石碑上用中文写着:请勿鸣笛,以免惊醒此地主人。</span></div>
+  <div class="ranking-meta">2026 · 电影 · 恐怖</div>
+  <div class="ranking-heat">热度 98127</div>
+</article>
+<article class="ranking-row" data-card data-title="袋鼠拳王" data-year="2026" data-region="澳大利亚/中国大陆" data-genre="喜剧,家庭,运动" data-type="电影">
+  <div class="ranking-num">062</div>
+  <a class="ranking-thumb" href="movie/0067.html"><img src="67.jpg" alt="袋鼠拳王" loading="lazy" onerror="this.remove()"></a>
+  <div class="ranking-title"><strong><a href="movie/0067.html">袋鼠拳王</a></strong><span>一只被遗弃在沙漠的拳击袋鼠,被一个失业拳击手收养,一人一鼠组成搭档挑战世界重量级拳王。</span></div>
+  <div class="ranking-meta">2026 · 电影 · 喜剧</div>
+  <div class="ranking-heat">热度 98108</div>
+</article>
+<article class="ranking-row" data-card data-title="文字与图像" data-year="2026" data-region="中国大陆" data-genre="爱情,文艺" data-type="电影">
+  <div class="ranking-num">063</div>
+  <a class="ranking-thumb" href="movie/0547.html"><img src="97.jpg" alt="文字与图像" loading="lazy" onerror="this.remove()"></a>
+  <div class="ranking-title"><strong><a href="movie/0547.html">文字与图像</a></strong><span>患有“文字失语症”的作家和患“全色盲”的画家,用对方的感官画出/写出了一个完整的世界。</span></div>
+  <div class="ranking-meta">2026 · 电影 · 爱情</div>
+  <div class="ranking-heat">热度 98089</div>
+</article>
+<article class="ranking-row" data-card data-title="美丽城员警" data-year="2026" data-region="法国" data-genre="喜剧/犯罪/动作" data-type="剧集">
+  <div class="ranking-num">064</div>
+  <a class="ranking-thumb" href="movie/1747.html"><img src="97.jpg" alt="美丽城员警" loading="lazy" onerror="this.remove()"></a>
+  <div class="ranking-title"><strong><a href="movie/1747.html">美丽城员警</a></strong><span>巴黎最时尚街区的警局里,网红警员们忙着自拍,只有一位老派警长在认真破案。</span></div>
+  <div class="ranking-meta">2026 · 剧集 · 喜剧</div>
+  <div class="ranking-heat">热度 98070</div>
+</article>
+<article class="ranking-row" data-card data-title="心动的信号第八季" data-year="2026" data-region="中国大陆" data-genre="爱情,真人秀,剧情" data-type="综艺/剧集">
+  <div class="ranking-num">065</div>
+  <a class="ranking-thumb" href="movie/0481.html"><img src="31.jpg" alt="心动的信号第八季" loading="lazy" onerror="this.remove()"></a>
+  <div class="ranking-title"><strong><a href="movie/0481.html">心动的信号第八季</a></strong><span>当素人恋爱推理节目进化到元宇宙,一个嘉宾同时操纵三个虚拟身份进入小屋,爱上了不同的人。</span></div>
+  <div class="ranking-meta">2026 · 综艺/剧集 · 爱情</div>
+  <div class="ranking-heat">热度 98051</div>
+</article>
+<article class="ranking-row" data-card data-title="嘘,国王在冬眠" data-year="2026" data-region="中国大陆" data-genre="悬疑、奇幻、剧情" data-type="剧集">
+  <div class="ranking-num">066</div>
+  <a class="ranking-thumb" href="movie/0945.html"><img src="45.jpg" alt="嘘,国王在冬眠" loading="lazy" onerror="this.remove()"></a>
+  <div class="ranking-title"><strong><a href="movie/0945.html">嘘,国王在冬眠</a></strong><span>亿万富翁留下遗嘱:全家去北极圈过冬,谁能活过极夜就继承千亿遗产。</span></div>
+  <div class="ranking-meta">2026 · 剧集 · 悬疑</div>
+  <div class="ranking-heat">热度 98032</div>
+</article>
+<article class="ranking-row" data-card data-title="死亡链接" data-year="2026" data-region="美国" data-genre="科幻/惊悚" data-type="电影">
+  <div class="ranking-num">067</div>
+  <a class="ranking-thumb" href="movie/1247.html"><img src="47.jpg" alt="死亡链接" loading="lazy" onerror="this.remove()"></a>
+  <div class="ranking-title"><strong><a href="movie/1247.html">死亡链接</a></strong><span>一款号称能死后保留意识的脑机芯片,将一群测试者拉入了一个无法醒来的集体噩梦。</span></div>
+  <div class="ranking-meta">2026 · 电影 · 科幻</div>
+  <div class="ranking-heat">热度 98013</div>
+</article>
+<article class="ranking-row" data-card data-title="霸道了,我的姐" data-year="2026" data-region="中国大陆" data-genre="喜剧,爱情,反转" data-type="微短剧">
+  <div class="ranking-num">068</div>
+  <a class="ranking-thumb" href="movie/0378.html"><img src="78.jpg" alt="霸道了,我的姐" loading="lazy" onerror="this.remove()"></a>
+  <div class="ranking-title"><strong><a href="movie/0378.html">霸道了,我的姐</a></strong><span>冷面女总裁与小奶狗实习生意外互穿身体,一个要开会,一个要军训,双双崩溃。</span></div>
+  <div class="ranking-meta">2026 · 微短剧 · 喜剧</div>
+  <div class="ranking-heat">热度 97994</div>
+</article>
+<article class="ranking-row" data-card data-title="巴尔的摩" data-year="2026" data-region="美国" data-genre="剧情/犯罪/悬疑" data-type="电影">
+  <div class="ranking-num">069</div>
+  <a class="ranking-thumb" href="movie/1279.html"><img src="79.jpg" alt="巴尔的摩" loading="lazy" onerror="this.remove()"></a>
+  <div class="ranking-title"><strong><a href="movie/1279.html">巴尔的摩</a></strong><span>一个以观察城市鸟类为乐的中年丧子女,通过鸟类的迁徙路线,意外发现了贯穿巴尔的摩地下毒品运输的密道。</span></div>
+  <div class="ranking-meta">2026 · 电影 · 剧情</div>
+  <div class="ranking-heat">热度 97975</div>
+</article>
+<article class="ranking-row" data-card data-title="奇异博士2:疯狂多重宇宙" data-year="2026" data-region="美国" data-genre="动作,奇幻,冒险" data-type="电影">
+  <div class="ranking-num">070</div>
+  <a class="ranking-thumb" href="movie/0039.html"><img src="39.jpg" alt="奇异博士2:疯狂多重宇宙" loading="lazy" onerror="this.remove()"></a>
+  <div class="ranking-title"><strong><a href="movie/0039.html">奇异博士2:疯狂多重宇宙</a></strong><span>奇异博士在修复时间线的过程中,意外打开了通往黑暗多重宇宙的裂缝,释放出了足以吞噬所有现实的古老邪恶。</span></div>
+  <div class="ranking-meta">2026 · 电影 · 动作</div>
+  <div class="ranking-heat">热度 97956</div>
+</article>
+<article class="ranking-row" data-card data-title="不曾忘记的承诺2" data-year="2026" data-region="中国" data-genre="动作/犯罪" data-type="电影">
+  <div class="ranking-num">071</div>
+  <a class="ranking-thumb" href="movie/0242.html"><img src="92.jpg" alt="不曾忘记的承诺2" loading="lazy" onerror="this.remove()"></a>
+  <div class="ranking-title"><strong><a href="movie/0242.html">不曾忘记的承诺2</a></strong><span>卧底警察在第一部牺牲后,他的搭档独自抚养其遗孤,直到孩子被当年漏网的毒枭绑架。</span></div>
+  <div class="ranking-meta">2026 · 电影 · 动作</div>
+  <div class="ranking-heat">热度 97937</div>
+</article>
+<article class="ranking-row" data-card data-title="海军悍妇" data-year="2026" data-region="美国" data-genre="动作,战争,女性" data-type="电影">
+  <div class="ranking-num">072</div>
+  <a class="ranking-thumb" href="movie/0321.html"><img src="21.jpg" alt="海军悍妇" loading="lazy" onerror="this.remove()"></a>
+  <div class="ranking-title"><strong><a href="movie/0321.html">海军悍妇</a></strong><span>一支全由女性组成的海军陆战队秘密小队,在恐怖分子占领的钻井平台上,执行一场不可能的自杀式营救任务。</span></div>
+  <div class="ranking-meta">2026 · 电影 · 动作</div>
+  <div class="ranking-heat">热度 97918</div>
+</article>
+<article class="ranking-row" data-card data-title="无声的证言第二十六季" data-year="2026" data-region="英国" data-genre="悬疑/犯罪/剧情" data-type="剧集">
+  <div class="ranking-num">073</div>
+  <a class="ranking-thumb" href="movie/1130.html"><img src="80.jpg" alt="无声的证言第二十六季" loading="lazy" onerror="this.remove()"></a>
+  <div class="ranking-title"><strong><a href="movie/1130.html">无声的证言第二十六季</a></strong><span>尼基博士接手一具无名的百年干尸,却发现它身上残留的DNA指向了一个还活着的人。</span></div>
+  <div class="ranking-meta">2026 · 剧集 · 悬疑</div>
+  <div class="ranking-heat">热度 97899</div>
+</article>
+<article class="ranking-row" data-card data-title="最后一枪" data-year="2026" data-region="中国大陆" data-genre="动作/犯罪/警匪" data-type="电影">
+  <div class="ranking-num">074</div>
+  <a class="ranking-thumb" href="movie/1392.html"><img src="42.jpg" alt="最后一枪" loading="lazy" onerror="this.remove()"></a>
+  <div class="ranking-title"><strong><a href="movie/1392.html">最后一枪</a></strong><span>退役狙击手被徒弟用自己教的技术困在废弃炼钢厂,他只剩下一发子弹。</span></div>
+  <div class="ranking-meta">2026 · 电影 · 动作</div>
+  <div class="ranking-heat">热度 97880</div>
+</article>
+<article class="ranking-row" data-card data-title="鲜血的午后" data-year="2026" data-region="法国/意大利" data-genre="剧情,历史,战争" data-type="电影">
+  <div class="ranking-num">075</div>
+  <a class="ranking-thumb" href="movie/0349.html"><img src="49.jpg" alt="鲜血的午后" loading="lazy" onerror="this.remove()"></a>
+  <div class="ranking-title"><strong><a href="movie/0349.html">鲜血的午后</a></strong><span>1916年一个炎热的午后,在一战索姆河战役的战壕里,一个英国士兵和一个德国士兵在尸体间进行了一场关于“为何而战”的辩论。</span></div>
+  <div class="ranking-meta">2026 · 电影 · 剧情</div>
+  <div class="ranking-heat">热度 97861</div>
+</article>
+<article class="ranking-row" data-card data-title="德国之爱" data-year="2026" data-region="德国" data-genre="剧情,战争,爱情" data-type="电影">
+  <div class="ranking-num">076</div>
+  <a class="ranking-thumb" href="movie/1940.html"><img src="140.jpg" alt="德国之爱" loading="lazy" onerror="this.remove()"></a>
+  <div class="ranking-title"><strong><a href="movie/1940.html">德国之爱</a></strong><span>柏林墙倒塌前夜,东德女翻译官爱上了她负责审讯的西德商人,而她的上级要求她用身体换取情报。</span></div>
+  <div class="ranking-meta">2026 · 电影 · 剧情</div>
+  <div class="ranking-heat">热度 97842</div>
+</article>
+<article class="ranking-row" data-card data-title="十三妹粤语" data-year="2026" data-region="中国香港" data-genre="武侠/动作/历史" data-type="剧集">
+  <div class="ranking-num">077</div>
+  <a class="ranking-thumb" href="movie/0556.html"><img src="106.jpg" alt="十三妹粤语" loading="lazy" onerror="this.remove()"></a>
+  <div class="ranking-title"><strong><a href="movie/0556.html">十三妹粤语</a></strong><span>粤语原声版本,讲述十三妹为报灭门之仇,从绣花闺秀成长为江湖第一女侠的传奇之路。</span></div>
+  <div class="ranking-meta">2026 · 剧集 · 武侠</div>
+  <div class="ranking-heat">热度 97823</div>
+</article>
+<article class="ranking-row" data-card data-title="死路寻死" data-year="2026" data-region="美国" data-genre="恐怖" data-type="电影">
+  <div class="ranking-num">078</div>
+  <a class="ranking-thumb" href="movie/1031.html"><img src="131.jpg" alt="死路寻死" loading="lazy" onerror="this.remove()"></a>
+  <div class="ranking-title"><strong><a href="movie/1031.html">死路寻死</a></strong><span>四个年轻人自驾游误入一条无限循环的公路,每次到达终点,他们都会被以极其残忍的方式杀死并复活。</span></div>
+  <div class="ranking-meta">2026 · 电影 · 恐怖</div>
+  <div class="ranking-heat">热度 97804</div>
+</article>
+<article class="ranking-row" data-card data-title="东京暗鸦" data-year="2026" data-region="日本" data-genre="奇幻/动作" data-type="剧集">
+  <div class="ranking-num">079</div>
+  <a class="ranking-thumb" href="movie/0364.html"><img src="64.jpg" alt="东京暗鸦" loading="lazy" onerror="this.remove()"></a>
+  <div class="ranking-title"><strong><a href="movie/0364.html">东京暗鸦</a></strong><span>东京频发“咒杀”事件,一名落榜阴阳师与自称“鸦”的神秘少女联手追查,却发现源头是自己死去的挚友。</span></div>
+  <div class="ranking-meta">2026 · 剧集 · 奇幻</div>
+  <div class="ranking-heat">热度 97785</div>
+</article>
+<article class="ranking-row" data-card data-title="梦醒之前" data-year="2026" data-region="西班牙/墨西哥" data-genre="悬疑/恐怖/剧情" data-type="电影">
+  <div class="ranking-num">080</div>
+  <a class="ranking-thumb" href="movie/0399.html"><img src="99.jpg" alt="梦醒之前" loading="lazy" onerror="this.remove()"></a>
+  <div class="ranking-title"><strong><a href="movie/0399.html">梦醒之前</a></strong><span>女儿拥有一种天赋:她能进入别人的噩梦,并将其中的怪物带回现实。</span></div>
+  <div class="ranking-meta">2026 · 电影 · 悬疑</div>
+  <div class="ranking-heat">热度 97766</div>
+</article>
+<article class="ranking-row" data-card data-title="猎鹰飞过" data-year="2026" data-region="美国" data-genre="战争、动作、历史" data-type="电影">
+  <div class="ranking-num">081</div>
+  <a class="ranking-thumb" href="movie/1313.html"><img src="113.jpg" alt="猎鹰飞过" loading="lazy" onerror="this.remove()"></a>
+  <div class="ranking-title"><strong><a href="movie/1313.html">猎鹰飞过</a></strong><span>二战后期,一支黑人战斗机中队“塔斯克基飞行员”奉命执行一次必死的柏林轰炸掩护任务。</span></div>
+  <div class="ranking-meta">2026 · 电影 · 战争</div>
+  <div class="ranking-heat">热度 97747</div>
+</article>
+<article class="ranking-row" data-card data-title="收破烂者的女儿" data-year="2026" data-region="印度" data-genre="剧情、社会、励志" data-type="电影">
+  <div class="ranking-num">082</div>
+  <a class="ranking-thumb" href="movie/1893.html"><img src="93.jpg" alt="收破烂者的女儿" loading="lazy" onerror="this.remove()"></a>
+  <div class="ranking-title"><strong><a href="movie/1893.html">收破烂者的女儿</a></strong><span>靠捡垃圾养活全家的女孩,用废品造出了一台能净化恒河的机器。</span></div>
+  <div class="ranking-meta">2026 · 电影 · 剧情</div>
+  <div class="ranking-heat">热度 97728</div>
+</article>
+<article class="ranking-row" data-card data-title="篮球旋风" data-year="2026" data-region="日本" data-genre="动画,运动" data-type="剧集">
+  <div class="ranking-num">083</div>
+  <a class="ranking-thumb" href="movie/0535.html"><img src="85.jpg" alt="篮球旋风" loading="lazy" onerror="this.remove()"></a>
+  <div class="ranking-title"><strong><a href="movie/0535.html">篮球旋风</a></strong><span>身高只有165cm的天才街球手进入篮球豪门高中,用眼花缭乱的花式街头技巧挑战着传统篮球的教条。</span></div>
+  <div class="ranking-meta">2026 · 剧集 · 动画</div>
+  <div class="ranking-heat">热度 97709</div>
+</article>
+<article class="ranking-row" data-card data-title="沙漠孤心" data-year="2026" data-region="美国" data-genre="剧情,冒险,心理" data-type="电影">
+  <div class="ranking-num">084</div>
+  <a class="ranking-thumb" href="movie/0382.html"><img src="82.jpg" alt="沙漠孤心" loading="lazy" onerror="this.remove()"></a>
+  <div class="ranking-title"><strong><a href="movie/0382.html">沙漠孤心</a></strong><span>最后一名人类幸存者在沙漠中醒来,身边只有一台逐渐故障的生存机器人和一个记忆里不存在的女儿影像。</span></div>
+  <div class="ranking-meta">2026 · 电影 · 剧情</div>
+  <div class="ranking-heat">热度 97690</div>
+</article>
+<article class="ranking-row" data-card data-title="超跑玩家" data-year="2026" data-region="中国大陆" data-genre="悬疑,犯罪,商战" data-type="剧集">
+  <div class="ranking-num">085</div>
+  <a class="ranking-thumb" href="movie/1222.html"><img src="22.jpg" alt="超跑玩家" loading="lazy" onerror="this.remove()"></a>
+  <div class="ranking-title"><strong><a href="movie/1222.html">超跑玩家</a></strong><span>为了调查百亿诈骗案,穷小子伪装成亿万富豪混入顶级超跑俱乐部,却发现玩家们的钱来路更黑。</span></div>
+  <div class="ranking-meta">2026 · 剧集 · 悬疑</div>
+  <div class="ranking-heat">热度 97671</div>
+</article>
+<article class="ranking-row" data-card data-title="杀出僵尸镇" data-year="2026" data-region="韩国" data-genre="恐怖,动作,喜剧" data-type="电影">
+  <div class="ranking-num">086</div>
+  <a class="ranking-thumb" href="movie/1918.html"><img src="118.jpg" alt="杀出僵尸镇" loading="lazy" onerror="this.remove()"></a>
+  <div class="ranking-title"><strong><a href="movie/1918.html">杀出僵尸镇</a></strong><span>废柴青年回老家继承破旅馆,却发现全镇居民都变成了只会跳K-pop的丧尸。</span></div>
+  <div class="ranking-meta">2026 · 电影 · 恐怖</div>
+  <div class="ranking-heat">热度 97652</div>
+</article>
+<article class="ranking-row" data-card data-title="宇宙奇犬" data-year="2026" data-region="美国" data-genre="科幻、冒险、家庭" data-type="电影">
+  <div class="ranking-num">087</div>
+  <a class="ranking-thumb" href="movie/0482.html"><img src="32.jpg" alt="宇宙奇犬" loading="lazy" onerror="this.remove()"></a>
+  <div class="ranking-title"><strong><a href="movie/0482.html">宇宙奇犬</a></strong><span>一只被遗弃的流浪狗误闯物理实验室,拥有了穿越多维空间的能力,开始在全宇宙寻找最初的主人。</span></div>
+  <div class="ranking-meta">2026 · 电影 · 科幻</div>
+  <div class="ranking-heat">热度 97633</div>
+</article>
+<article class="ranking-row" data-card data-title="霓虹心" data-year="2026" data-region="泰国" data-genre="爱情,剧情,同性" data-type="剧集">
+  <div class="ranking-num">088</div>
+  <a class="ranking-thumb" href="movie/0941.html"><img src="41.jpg" alt="霓虹心" loading="lazy" onerror="this.remove()"></a>
+  <div class="ranking-title"><strong><a href="movie/0941.html">霓虹心</a></strong><span>曼谷霓虹灯下,一名昼伏夜出的酒吧歌手与一名永远在加班的程序员,在深夜的7-11便利店反复偶遇。</span></div>
+  <div class="ranking-meta">2026 · 剧集 · 爱情</div>
+  <div class="ranking-heat">热度 97614</div>
+</article>
+<article class="ranking-row" data-card data-title="全面攻占3:天使救援" data-year="2026" data-region="美国" data-genre="动作/惊悚/犯罪" data-type="电影">
+  <div class="ranking-num">089</div>
+  <a class="ranking-thumb" href="movie/1578.html"><img src="78.jpg" alt="全面攻占3:天使救援" loading="lazy" onerror="this.remove()"></a>
+  <div class="ranking-title"><strong><a href="movie/1578.html">全面攻占3:天使救援</a></strong><span>特工班宁被诬陷刺杀总统,他必须在48小时内,从自己亲手设计的“天使堡垒”白宫地堡中逃脱并自证清白。</span></div>
+  <div class="ranking-meta">2026 · 电影 · 动作</div>
+  <div class="ranking-heat">热度 97595</div>
+</article>
+<article class="ranking-row" data-card data-title="天堂2" data-year="2026" data-region="美国" data-genre="科幻/冒险" data-type="电影">
+  <div class="ranking-num">090</div>
+  <a class="ranking-thumb" href="movie/1656.html"><img src="6.jpg" alt="天堂2" loading="lazy" onerror="this.remove()"></a>
+  <div class="ranking-title"><strong><a href="movie/1656.html">天堂2</a></strong><span>当人类找到天堂,才发现天堂是一座只接收意识、不留存肉体的数据监狱。</span></div>
+  <div class="ranking-meta">2026 · 电影 · 科幻</div>
+  <div class="ranking-heat">热度 97576</div>
+</article>
+<article class="ranking-row" data-card data-title="太极张三丰国语" data-year="2026" data-region="中国香港" data-genre="动作,武侠" data-type="电影">
+  <div class="ranking-num">091</div>
+  <a class="ranking-thumb" href="movie/0485.html"><img src="35.jpg" alt="太极张三丰国语" loading="lazy" onerror="this.remove()"></a>
+  <div class="ranking-title"><strong><a href="movie/0485.html">太极张三丰国语</a></strong><span>少年张君宝被师兄背叛导致全军覆没,他在道观闭关七年悟出太极真谛,出山后发现仇人已成了一方霸主。</span></div>
+  <div class="ranking-meta">2026 · 电影 · 动作</div>
+  <div class="ranking-heat">热度 97557</div>
+</article>
+<article class="ranking-row" data-card data-title="开始推理吧第二季" data-year="2026" data-region="中国大陆" data-genre="悬疑推理" data-type="剧集">
+  <div class="ranking-num">092</div>
+  <a class="ranking-thumb" href="movie/1542.html"><img src="42.jpg" alt="开始推理吧第二季" loading="lazy" onerror="this.remove()"></a>
+  <div class="ranking-title"><strong><a href="movie/1542.html">开始推理吧第二季</a></strong><span>六位推理爱好者收到神秘邀请函,来到一座建在活火山口上的推理酒店,每晚都会发生一起完美谋杀。</span></div>
+  <div class="ranking-meta">2026 · 剧集 · 悬疑推理</div>
+  <div class="ranking-heat">热度 97538</div>
+</article>
+<article class="ranking-row" data-card data-title="牵手" data-year="2026" data-region="韩国" data-genre="爱情/奇幻" data-type="电影">
+  <div class="ranking-num">093</div>
+  <a class="ranking-thumb" href="movie/1985.html"><img src="35.jpg" alt="牵手" loading="lazy" onerror="this.remove()"></a>
+  <div class="ranking-title"><strong><a href="movie/1985.html">牵手</a></strong><span>一对濒临分手的情侣,每当牵手就会看到对方所在平行世界的另一种人生,残酷的对比随之而来。</span></div>
+  <div class="ranking-meta">2026 · 电影 · 爱情</div>
+  <div class="ranking-heat">热度 97519</div>
+</article>
+<article class="ranking-row" data-card data-title="火坑莲情鸳定藕" data-year="2026" data-region="中国大陆" data-genre="悬疑/爱情/古装" data-type="电影">
+  <div class="ranking-num">094</div>
+  <a class="ranking-thumb" href="movie/1115.html"><img src="65.jpg" alt="火坑莲情鸳定藕" loading="lazy" onerror="this.remove()"></a>
+  <div class="ranking-title"><strong><a href="movie/1115.html">火坑莲情鸳定藕</a></strong><span>戏班花旦为报灭门之仇,假扮死去的双胞胎姐姐,嫁给仇人之子却动了真情。</span></div>
+  <div class="ranking-meta">2026 · 电影 · 悬疑</div>
+  <div class="ranking-heat">热度 97500</div>
+</article>
+<article class="ranking-row" data-card data-title="两腿之间的魔鬼" data-year="2026" data-region="英国" data-genre="剧情,惊悚,心理" data-type="剧集">
+  <div class="ranking-num">095</div>
+  <a class="ranking-thumb" href="movie/0731.html"><img src="131.jpg" alt="两腿之间的魔鬼" loading="lazy" onerror="this.remove()"></a>
+  <div class="ranking-title"><strong><a href="movie/0731.html">两腿之间的魔鬼</a></strong><span>为了成为世界冠军,兄弟俩一个负责吃药,一个负责拿奖,直到“魔鬼”从他们共用的身体里醒来。</span></div>
+  <div class="ranking-meta">2026 · 剧集 · 剧情</div>
+  <div class="ranking-heat">热度 97481</div>
+</article>
+<article class="ranking-row" data-card data-title="诱惑者的日记" data-year="2026" data-region="丹麦" data-genre="剧情/爱情/历史" data-type="剧集">
+  <div class="ranking-num">096</div>
+  <a class="ranking-thumb" href="movie/0340.html"><img src="40.jpg" alt="诱惑者的日记" loading="lazy" onerror="this.remove()"></a>
+  <div class="ranking-title"><strong><a href="movie/0340.html">诱惑者的日记</a></strong><span>存在主义之父克尔凯郭尔在临终前,撕毁与挚爱的婚约,并将其写成一幕幕精心设计的情感实验。</span></div>
+  <div class="ranking-meta">2026 · 剧集 · 剧情</div>
+  <div class="ranking-heat">热度 97462</div>
+</article>
+<article class="ranking-row" data-card data-title="浮世三千" data-year="2026" data-region="泰国" data-genre="爱情,奇幻,历史" data-type="剧集">
+  <div class="ranking-num">097</div>
+  <a class="ranking-thumb" href="movie/1062.html"><img src="12.jpg" alt="浮世三千" loading="lazy" onerror="this.remove()"></a>
+  <div class="ranking-title"><strong><a href="movie/1062.html">浮世三千</a></strong><span>现代甜品师吃到一块古庙供品后,灵魂穿越回300年前的阿瑜陀耶王朝,成了敌国送来的和亲哑妃。</span></div>
+  <div class="ranking-meta">2026 · 剧集 · 爱情</div>
+  <div class="ranking-heat">热度 97443</div>
+</article>
+<article class="ranking-row" data-card data-title="泰若星球" data-year="2026" data-region="美国" data-genre="科幻,冒险" data-type="剧集">
+  <div class="ranking-num">098</div>
+  <a class="ranking-thumb" href="movie/1813.html"><img src="13.jpg" alt="泰若星球" loading="lazy" onerror="this.remove()"></a>
+  <div class="ranking-title"><strong><a href="movie/1813.html">泰若星球</a></strong><span>人类殖民泰若星已十年,但如今星球上每株植物都在学习如何杀死人类。</span></div>
+  <div class="ranking-meta">2026 · 剧集 · 科幻</div>
+  <div class="ranking-heat">热度 97424</div>
+</article>
+<article class="ranking-row" data-card data-title="宠物还是食物:重返弗林特" data-year="2026" data-region="美国" data-genre="喜剧/科幻/冒险" data-type="动画电影">
+  <div class="ranking-num">099</div>
+  <a class="ranking-thumb" href="movie/0163.html"><img src="13.jpg" alt="宠物还是食物:重返弗林特" loading="lazy" onerror="this.remove()"></a>
+  <div class="ranking-title"><strong><a href="movie/0163.html">宠物还是食物:重返弗林特</a></strong><span>在那个发明了“天降食物”的弗林特小镇,现在的人类正在为“狗肉能不能做成汉堡”而发动内战。</span></div>
+  <div class="ranking-meta">2026 · 动画电影 · 喜剧</div>
+  <div class="ranking-heat">热度 97405</div>
+</article>
+<article class="ranking-row" data-card data-title="设计爱情" data-year="2026" data-region="中国" data-genre="爱情/都市/职场" data-type="剧集">
+  <div class="ranking-num">100</div>
+  <a class="ranking-thumb" href="movie/1685.html"><img src="35.jpg" alt="设计爱情" loading="lazy" onerror="this.remove()"></a>
+  <div class="ranking-title"><strong><a href="movie/1685.html">设计爱情</a></strong><span>极简主义建筑男与洛可可风格室内女设计师被迫合租,用设计理念互怼出了真感情。</span></div>
+  <div class="ranking-meta">2026 · 剧集 · 爱情</div>
+  <div class="ranking-heat">热度 97386</div>
+</article>
+<article class="ranking-row" data-card data-title="冥婚" data-year="2026" data-region="中国台湾" data-genre="恐怖/惊悚" data-type="电影">
+  <div class="ranking-num">101</div>
+  <a class="ranking-thumb" href="movie/0651.html"><img src="51.jpg" alt="冥婚" loading="lazy" onerror="this.remove()"></a>
+  <div class="ranking-title"><strong><a href="movie/0651.html">冥婚</a></strong><span>贫困少年为了钱答应给死人配冥婚,洞房夜却发现女尸的手指动了一下。</span></div>
+  <div class="ranking-meta">2026 · 电影 · 恐怖</div>
+  <div class="ranking-heat">热度 97367</div>
+</article>
+<article class="ranking-row" data-card data-title="啄木鸟伍迪之泼冷水" data-year="2026" data-region="美国" data-genre="喜剧、动画" data-type="电影(动画)">
+  <div class="ranking-num">102</div>
+  <a class="ranking-thumb" href="movie/0708.html"><img src="108.jpg" alt="啄木鸟伍迪之泼冷水" loading="lazy" onerror="this.remove()"></a>
+  <div class="ranking-title"><strong><a href="movie/0708.html">啄木鸟伍迪之泼冷水</a></strong><span>总是大笑的啄木鸟伍迪这次笑不出来了,因为城市开发商要砍掉他最后一片森林,建一个水上乐园。</span></div>
+  <div class="ranking-meta">2026 · 电影(动画) · 喜剧</div>
+  <div class="ranking-heat">热度 97348</div>
+</article>
+<article class="ranking-row" data-card data-title="重启人生番外篇" data-year="2026" data-region="日本" data-genre="奇幻,剧情,喜剧" data-type="电视剧">
+  <div class="ranking-num">103</div>
+  <a class="ranking-thumb" href="movie/1620.html"><img src="120.jpg" alt="重启人生番外篇" loading="lazy" onerror="this.remove()"></a>
+  <div class="ranking-title"><strong><a href="movie/1620.html">重启人生番外篇</a></strong><span>在她们的“完美人生”之外,还有一个因“忘了拿筷子”而引发的平行世界大崩坏。</span></div>
+  <div class="ranking-meta">2026 · 电视剧 · 奇幻</div>
+  <div class="ranking-heat">热度 97329</div>
+</article>
+<article class="ranking-row" data-card data-title="快乐向前冲2011" data-year="2026" data-region="中国大陆" data-genre="喜剧,剧情,怀旧" data-type="电影">
+  <div class="ranking-num">104</div>
+  <a class="ranking-thumb" href="movie/0688.html"><img src="88.jpg" alt="快乐向前冲2011" loading="lazy" onerror="this.remove()"></a>
+  <div class="ranking-title"><strong><a href="movie/0688.html">快乐向前冲2011</a></strong><span>2011年的夏天,一个海边小城的废柴青年,决定去参加那个全国最火的“闯关”节目,只为在女神面前证明自己。</span></div>
+  <div class="ranking-meta">2026 · 电影 · 喜剧</div>
+  <div class="ranking-heat">热度 97310</div>
+</article>
+<article class="ranking-row" data-card data-title="犯罪心理第十二季" data-year="2026" data-region="美国" data-genre="犯罪,悬疑,心理" data-type="剧集">
+  <div class="ranking-num">105</div>
+  <a class="ranking-thumb" href="movie/1642.html"><img src="142.jpg" alt="犯罪心理第十二季" loading="lazy" onerror="this.remove()"></a>
+  <div class="ranking-title"><strong><a href="movie/1642.html">犯罪心理第十二季</a></strong><span>BAU迎来史上最难缠对手:一个从不留下DNA,却能精准操控受害者心理,让人自杀的“幽灵”。</span></div>
+  <div class="ranking-meta">2026 · 剧集 · 犯罪</div>
+  <div class="ranking-heat">热度 97291</div>
+</article>
+<article class="ranking-row" data-card data-title="往日情怀" data-year="2026" data-region="中国大陆" data-genre="剧情,历史" data-type="电影">
+  <div class="ranking-num">106</div>
+  <a class="ranking-thumb" href="movie/0703.html"><img src="103.jpg" alt="往日情怀" loading="lazy" onerror="this.remove()"></a>
+  <div class="ranking-title"><strong><a href="movie/0703.html">往日情怀</a></strong><span>四十年后重返北大荒,她发现当年的初恋竟一直住在自己给他修的衣冠冢里。</span></div>
+  <div class="ranking-meta">2026 · 电影 · 剧情</div>
+  <div class="ranking-heat">热度 97272</div>
+</article>
+<article class="ranking-row" data-card data-title="我知道谁杀了我" data-year="2026" data-region="美国" data-genre="悬疑/惊悚" data-type="电影">
+  <div class="ranking-num">107</div>
+  <a class="ranking-thumb" href="movie/1583.html"><img src="83.jpg" alt="我知道谁杀了我" loading="lazy" onerror="this.remove()"></a>
+  <div class="ranking-title"><strong><a href="movie/1583.html">我知道谁杀了我</a></strong><span>植物人苏醒后声称自己是另一起谋杀案的死者,而凶手就是她的主治医生。</span></div>
+  <div class="ranking-meta">2026 · 电影 · 悬疑</div>
+  <div class="ranking-heat">热度 97253</div>
+</article>
+<article class="ranking-row" data-card data-title="山林中头一个女人" data-year="2026" data-region="中国大陆" data-genre="剧情、历史、女性" data-type="电影">
+  <div class="ranking-num">108</div>
+  <a class="ranking-thumb" href="movie/1502.html"><img src="2.jpg" alt="山林中头一个女人" loading="lazy" onerror="this.remove()"></a>
+  <div class="ranking-title"><strong><a href="movie/1502.html">山林中头一个女人</a></strong><span>1940年寒冬,唯一从日军围剿中逃生的女战士,在无垠雪林中独自求生并寻找部队。</span></div>
+  <div class="ranking-meta">2026 · 电影 · 剧情</div>
+  <div class="ranking-heat">热度 97234</div>
+</article>
+<article class="ranking-row" data-card data-title="头痛欲裂" data-year="2026" data-region="中国大陆" data-genre="犯罪/悬疑/动作" data-type="电影">
+  <div class="ranking-num">109</div>
+  <a class="ranking-thumb" href="movie/0029.html"><img src="29.jpg" alt="头痛欲裂" loading="lazy" onerror="this.remove()"></a>
+  <div class="ranking-title"><strong><a href="movie/0029.html">头痛欲裂</a></strong><span>为了捉拿连环杀手,警方将一个模拟凶手思维的芯片植入了卧底的脑中,但副作用是模仿杀人。</span></div>
+  <div class="ranking-meta">2026 · 电影 · 犯罪</div>
+  <div class="ranking-heat">热度 97215</div>
+</article>
+<article class="ranking-row" data-card data-title="营救距离" data-year="2026" data-region="阿根廷" data-genre="剧情/惊悚" data-type="电影">
+  <div class="ranking-num">110</div>
+  <a class="ranking-thumb" href="movie/1228.html"><img src="28.jpg" alt="营救距离" loading="lazy" onerror="this.remove()"></a>
+  <div class="ranking-title"><strong><a href="movie/1228.html">营救距离</a></strong><span>女儿在游泳池溺水只有十秒,但那位母亲当时站在刚好赶不及的“营救距离”之外。</span></div>
+  <div class="ranking-meta">2026 · 电影 · 剧情</div>
+  <div class="ranking-heat">热度 97196</div>
+</article>
+<article class="ranking-row" data-card data-title="谢瑶环传奇之西天胜境" data-year="2026" data-region="中国大陆" data-genre="奇幻/古装/动作" data-type="电影">
+  <div class="ranking-num">111</div>
+  <a class="ranking-thumb" href="movie/1833.html"><img src="33.jpg" alt="谢瑶环传奇之西天胜境" loading="lazy" onerror="this.remove()"></a>
+  <div class="ranking-title"><strong><a href="movie/1833.html">谢瑶环传奇之西天胜境</a></strong><span>女官谢瑶环为调查西域奇案,意外闯入“西天胜境”,发现此地藏着一个能毁灭大唐的巨大秘密。</span></div>
+  <div class="ranking-meta">2026 · 电影 · 奇幻</div>
+  <div class="ranking-heat">热度 97177</div>
+</article>
+<article class="ranking-row" data-card data-title="风雨百泉" data-year="2026" data-region="中国大陆" data-genre="历史/战争" data-type="电影">
+  <div class="ranking-num">112</div>
+  <a class="ranking-thumb" href="movie/1952.html"><img src="2.jpg" alt="风雨百泉" loading="lazy" onerror="this.remove()"></a>
+  <div class="ranking-title"><strong><a href="movie/1952.html">风雨百泉</a></strong><span>1938年,鲁南匪首“百泉”被日军围困,他做了一个决定:把藏了二十年的军火库交给山里的八路军。</span></div>
+  <div class="ranking-meta">2026 · 电影 · 历史</div>
+  <div class="ranking-heat">热度 97158</div>
+</article>
+<article class="ranking-row" data-card data-title="英法情人" data-year="2026" data-region="英国/法国" data-genre="爱情/历史/战争" data-type="电影">
+  <div class="ranking-num">113</div>
+  <a class="ranking-thumb" href="movie/0500.html"><img src="50.jpg" alt="英法情人" loading="lazy" onerror="this.remove()"></a>
+  <div class="ranking-title"><strong><a href="movie/0500.html">英法情人</a></strong><span>二战期间,英国女间谍与法国抵抗运动领袖相爱,但她不知道对方其实是双重间谍,正将她推向死亡陷阱。</span></div>
+  <div class="ranking-meta">2026 · 电影 · 爱情</div>
+  <div class="ranking-heat">热度 97139</div>
+</article>
+<article class="ranking-row" data-card data-title="独立之日" data-year="2026" data-region="美国" data-genre="科幻/动作/灾难" data-type="电影">
+  <div class="ranking-num">114</div>
+  <a class="ranking-thumb" href="movie/1708.html"><img src="58.jpg" alt="独立之日" loading="lazy" onerror="this.remove()"></a>
+  <div class="ranking-title"><strong><a href="movie/1708.html">独立之日</a></strong><span>距离上一次全球反击过去了30年,外星人带着升级的科技和复仇之心再度降临,而人类唯一的希望竟是一群年迈的退役老兵。</span></div>
+  <div class="ranking-meta">2026 · 电影 · 科幻</div>
+  <div class="ranking-heat">热度 97120</div>
+</article>
+<article class="ranking-row" data-card data-title="逆仙而上" data-year="2026" data-region="中国大陆" data-genre="奇幻,古装,仙侠" data-type="网络剧">
+  <div class="ranking-num">115</div>
+  <a class="ranking-thumb" href="movie/0870.html"><img src="120.jpg" alt="逆仙而上" loading="lazy" onerror="this.remove()"></a>
+  <div class="ranking-title"><strong><a href="movie/0870.html">逆仙而上</a></strong><span>全宗门都说他是无法聚灵的废物,直到天劫主动找上他拜师。</span></div>
+  <div class="ranking-meta">2026 · 网络剧 · 奇幻</div>
+  <div class="ranking-heat">热度 97101</div>
+</article>
+<article class="ranking-row" data-card data-title="鬼出柜" data-year="2026" data-region="中国" data-genre="恐怖,家庭,同性" data-type="电影">
+  <div class="ranking-num">116</div>
+  <a class="ranking-thumb" href="movie/1299.html"><img src="99.jpg" alt="鬼出柜" loading="lazy" onerror="this.remove()"></a>
+  <div class="ranking-title"><strong><a href="movie/1299.html">鬼出柜</a></strong><span>男主每次向家人坦诚一段感情,衣柜里就会多出一只“鬼”,直到衣柜塞满的那天。</span></div>
+  <div class="ranking-meta">2026 · 电影 · 恐怖</div>
+  <div class="ranking-heat">热度 97082</div>
+</article>
+<article class="ranking-row" data-card data-title="少战精英:爷爷的宝藏" data-year="2026" data-region="中国大陆" data-genre="动作/冒险/喜剧" data-type="电影">
+  <div class="ranking-num">117</div>
+  <a class="ranking-thumb" href="movie/1920.html"><img src="120.jpg" alt="少战精英:爷爷的宝藏" loading="lazy" onerror="this.remove()"></a>
+  <div class="ranking-title"><strong><a href="movie/1920.html">少战精英:爷爷的宝藏</a></strong><span>一群少年军校的“问题学生”,在已故特工爷爷留下的游戏机里,发现了一张可以颠覆世界金融秩序的数字藏宝图。</span></div>
+  <div class="ranking-meta">2026 · 电影 · 动作</div>
+  <div class="ranking-heat">热度 97063</div>
+</article>
+<article class="ranking-row" data-card data-title="爱的故事广州篇" data-year="2026" data-region="中国大陆" data-genre="爱情,剧情" data-type="剧集">
+  <div class="ranking-num">118</div>
+  <a class="ranking-thumb" href="movie/0861.html"><img src="111.jpg" alt="爱的故事广州篇" loading="lazy" onerror="this.remove()"></a>
+  <div class="ranking-title"><strong><a href="movie/0861.html">爱的故事广州篇</a></strong><span>在广州石牌村握手楼里,一个潮汕富家千金伪装成打工妹,爱上了隔壁收废品的穷画家。</span></div>
+  <div class="ranking-meta">2026 · 剧集 · 爱情</div>
+  <div class="ranking-heat">热度 97044</div>
+</article>
+<article class="ranking-row" data-card data-title="千子2" data-year="2026" data-region="日本" data-genre="动画/奇幻/动作/悬疑" data-type="电影/动画">
+  <div class="ranking-num">119</div>
+  <a class="ranking-thumb" href="movie/1839.html"><img src="39.jpg" alt="千子2" loading="lazy" onerror="this.remove()"></a>
+  <div class="ranking-title"><strong><a href="movie/1839.html">千子2</a></strong><span>前作15年后,千子已经老去,而一个自称“百鬼之子”的少年开始屠杀日本各地的妖怪,声称千子是骗子。</span></div>
+  <div class="ranking-meta">2026 · 电影/动画 · 动画</div>
+  <div class="ranking-heat">热度 97025</div>
+</article>
+<article class="ranking-row" data-card data-title="傅满洲的血" data-year="2026" data-region="美国/英国" data-genre="动作/惊悚/冒险" data-type="电影">
+  <div class="ranking-num">120</div>
+  <a class="ranking-thumb" href="movie/0373.html"><img src="73.jpg" alt="傅满洲的血" loading="lazy" onerror="this.remove()"></a>
+  <div class="ranking-title"><strong><a href="movie/0373.html">傅满洲的血</a></strong><span>傅满洲的后代试图提取他的血液复活邪恶帝国,却被一群亚裔考古学家联手阻击。</span></div>
+  <div class="ranking-meta">2026 · 电影 · 动作</div>
+  <div class="ranking-heat">热度 97006</div>
+</article>
+<article class="ranking-row" data-card data-title="嗜血派对" data-year="2026" data-region="美国" data-genre="恐怖惊悚" data-type="电影">
+  <div class="ranking-num">121</div>
+  <a class="ranking-thumb" href="movie/1460.html"><img src="110.jpg" alt="嗜血派对" loading="lazy" onerror="this.remove()"></a>
+  <div class="ranking-title"><strong><a href="movie/1460.html">嗜血派对</a></strong><span>六个网红受邀参加荒岛派对,发现主人是饥饿了三百年的吸血鬼。</span></div>
+  <div class="ranking-meta">2026 · 电影 · 恐怖惊悚</div>
+  <div class="ranking-heat">热度 96987</div>
+</article>
+<article class="ranking-row" data-card data-title="向阳的日子" data-year="2026" data-region="中国大陆" data-genre="剧情,青春,家庭" data-type="剧集">
+  <div class="ranking-num">122</div>
+  <a class="ranking-thumb" href="movie/1942.html"><img src="142.jpg" alt="向阳的日子" loading="lazy" onerror="this.remove()"></a>
+  <div class="ranking-title"><strong><a href="movie/1942.html">向阳的日子</a></strong><span>北京的高材生张一鸣被迫回到贵州山村,与素未谋面的“土味”父亲和一群留守儿童度过一个难忘的暑假。</span></div>
+  <div class="ranking-meta">2026 · 剧集 · 剧情</div>
+  <div class="ranking-heat">热度 96968</div>
+</article>
+<article class="ranking-row" data-card data-title="命中注定" data-year="2026" data-region="中国大陆" data-genre="爱情,奇幻" data-type="电视剧">
+  <div class="ranking-num">123</div>
+  <a class="ranking-thumb" href="movie/0113.html"><img src="113.jpg" alt="命中注定" loading="lazy" onerror="this.remove()"></a>
+  <div class="ranking-title"><strong><a href="movie/0113.html">命中注定</a></strong><span>一部能改写恋人命运的“姻缘簿”,让一对情侣在七世轮回中不断相遇又错过。</span></div>
+  <div class="ranking-meta">2026 · 电视剧 · 爱情</div>
+  <div class="ranking-heat">热度 96949</div>
+</article>
+<article class="ranking-row" data-card data-title="恐怖" data-year="2026" data-region="美国/日本" data-genre="恐怖/心理" data-type="电影">
+  <div class="ranking-num">124</div>
+  <a class="ranking-thumb" href="movie/1461.html"><img src="111.jpg" alt="恐怖" loading="lazy" onerror="this.remove()"></a>
+  <div class="ranking-title"><strong><a href="movie/1461.html">恐怖</a></strong><span>一个名为“恐怖”的短视频标签突然爆火,所有看过这个视频的人,都会在三天内以最离奇的方式死亡。</span></div>
+  <div class="ranking-meta">2026 · 电影 · 恐怖</div>
+  <div class="ranking-heat">热度 96930</div>
+</article>
+<article class="ranking-row" data-card data-title="超级轰天雷" data-year="2026" data-region="香港" data-genre="动作警匪" data-type="电影">
+  <div class="ranking-num">125</div>
+  <a class="ranking-thumb" href="movie/0852.html"><img src="102.jpg" alt="超级轰天雷" loading="lazy" onerror="this.remove()"></a>
+  <div class="ranking-title"><strong><a href="movie/0852.html">超级轰天雷</a></strong><span>拆弹专家与炸弹狂魔是一对失散十五年的亲兄弟,最后一个要拆的炸弹,是对方绑在身上的童年合照。</span></div>
+  <div class="ranking-meta">2026 · 电影 · 动作警匪</div>
+  <div class="ranking-heat">热度 96911</div>
+</article>
+<article class="ranking-row" data-card data-title="充满幸福的家" data-year="2026" data-region="日本" data-genre="剧情,家庭" data-type="电影">
+  <div class="ranking-num">126</div>
+  <a class="ranking-thumb" href="movie/1152.html"><img src="102.jpg" alt="充满幸福的家" loading="lazy" onerror="this.remove()"></a>
+  <div class="ranking-title"><strong><a href="movie/1152.html">充满幸福的家</a></strong><span>独居老人收到去世女儿寄来的AI人偶,人偶每天模仿女儿说话,直到有一天它说出了只有母女才知道的秘密。</span></div>
+  <div class="ranking-meta">2026 · 电影 · 剧情</div>
+  <div class="ranking-heat">热度 96892</div>
+</article>
+<article class="ranking-row" data-card data-title="人类之巅" data-year="2026" data-region="英国/美国" data-genre="科幻,惊悚,剧情" data-type="电视剧">
+  <div class="ranking-num">127</div>
+  <a class="ranking-thumb" href="movie/1954.html"><img src="4.jpg" alt="人类之巅" loading="lazy" onerror="this.remove()"></a>
+  <div class="ranking-title"><strong><a href="movie/1954.html">人类之巅</a></strong><span>在基因决定阶层的未来,一个“自然受孕”的底层人,爬到了人类社会的权力巅峰。</span></div>
+  <div class="ranking-meta">2026 · 电视剧 · 科幻</div>
+  <div class="ranking-heat">热度 96873</div>
+</article>
+<article class="ranking-row" data-card data-title="玩命追缉:贝克街大劫案" data-year="2026" data-region="英国" data-genre="犯罪/动作" data-type="电影">
+  <div class="ranking-num">128</div>
+  <a class="ranking-thumb" href="movie/0311.html"><img src="11.jpg" alt="玩命追缉:贝克街大劫案" loading="lazy" onerror="this.remove()"></a>
+  <div class="ranking-title"><strong><a href="movie/0311.html">玩命追缉:贝克街大劫案</a></strong><span>为了偷走藏在贝克街221B地下的梵高真迹,一群狂徒必须在一小时内骗过全城的警察和AI监控。</span></div>
+  <div class="ranking-meta">2026 · 电影 · 犯罪</div>
+  <div class="ranking-heat">热度 96854</div>
+</article>
+<article class="ranking-row" data-card data-title="湘女萧萧" data-year="2026" data-region="中国大陆" data-genre="剧情/女性" data-type="电影">
+  <div class="ranking-num">129</div>
+  <a class="ranking-thumb" href="movie/1530.html"><img src="30.jpg" alt="湘女萧萧" loading="lazy" onerror="this.remove()"></a>
+  <div class="ranking-title"><strong><a href="movie/1530.html">湘女萧萧</a></strong><span>十三岁的童养媳萧萧意外怀孕后,婆家要沉塘,全村却因她的哭喊停了下来。</span></div>
+  <div class="ranking-meta">2026 · 电影 · 剧情</div>
+  <div class="ranking-heat">热度 96835</div>
+</article>
+<article class="ranking-row" data-card data-title="借眼" data-year="2026" data-region="中国香港" data-genre="惊悚/悬疑" data-type="电影">
+  <div class="ranking-num">130</div>
+  <a class="ranking-thumb" href="movie/1700.html"><img src="50.jpg" alt="借眼" loading="lazy" onerror="this.remove()"></a>
+  <div class="ranking-title"><strong><a href="movie/1700.html">借眼</a></strong><span>一个盲女接受了眼角膜移植后重见光明,但她看到的“鬼”,只有她以前的盲人朋友能看到。</span></div>
+  <div class="ranking-meta">2026 · 电影 · 惊悚</div>
+  <div class="ranking-heat">热度 96816</div>
+</article>
+<article class="ranking-row" data-card data-title="湖心骇客" data-year="2026" data-region="加拿大" data-genre="恐怖/科幻" data-type="电影">
+  <div class="ranking-num">131</div>
+  <a class="ranking-thumb" href="movie/1811.html"><img src="11.jpg" alt="湖心骇客" loading="lazy" onerror="this.remove()"></a>
+  <div class="ranking-title"><strong><a href="movie/1811.html">湖心骇客</a></strong><span>一个黑客远程入侵了一个旅游小镇的监控系统,谎称湖里有怪物,结果真的引出了一个怪物。</span></div>
+  <div class="ranking-meta">2026 · 电影 · 恐怖</div>
+  <div class="ranking-heat">热度 96797</div>
+</article>
+<article class="ranking-row" data-card data-title="忘川序" data-year="2026" data-region="中国大陆" data-genre="古装奇幻/仙侠虐恋" data-type="剧集">
+  <div class="ranking-num">132</div>
+  <a class="ranking-thumb" href="movie/1746.html"><img src="96.jpg" alt="忘川序" loading="lazy" onerror="this.remove()"></a>
+  <div class="ranking-title"><strong><a href="movie/1746.html">忘川序</a></strong><span>战神每渡一次忘川就会忘记爱人,于是她选择在忘川边等他轮回千次,只为让他记住一次。</span></div>
+  <div class="ranking-meta">2026 · 剧集 · 古装奇幻</div>
+  <div class="ranking-heat">热度 96778</div>
+</article>
+<article class="ranking-row" data-card data-title="世纪滴血" data-year="2026" data-region="法国/加拿大" data-genre="科幻/恐怖/伦理" data-type="电影">
+  <div class="ranking-num">133</div>
+  <a class="ranking-thumb" href="movie/0749.html"><img src="149.jpg" alt="世纪滴血" loading="lazy" onerror="this.remove()"></a>
+  <div class="ranking-title"><strong><a href="movie/0749.html">世纪滴血</a></strong><span>富商注射“世纪血清”获永生,却发现后代子孙每逢成年必因血液疾病暴毙。</span></div>
+  <div class="ranking-meta">2026 · 电影 · 科幻</div>
+  <div class="ranking-heat">热度 96759</div>
+</article>
+<article class="ranking-row" data-card data-title="三体真人版" data-year="2026" data-region="中国大陆" data-genre="科幻/剧情" data-type="剧集">
+  <div class="ranking-num">134</div>
+  <a class="ranking-thumb" href="movie/1768.html"><img src="118.jpg" alt="三体真人版" loading="lazy" onerror="this.remove()"></a>
+  <div class="ranking-title"><strong><a href="movie/1768.html">三体真人版</a></strong><span>当物理学不存在,当质子封锁了人类文明,一群普通人用最原始的方式对抗神级文明。</span></div>
+  <div class="ranking-meta">2026 · 剧集 · 科幻</div>
+  <div class="ranking-heat">热度 96740</div>
+</article>
+<article class="ranking-row" data-card data-title="驯荒记" data-year="2026" data-region="美国" data-genre="西部/剧情" data-type="剧集">
+  <div class="ranking-num">135</div>
+  <a class="ranking-thumb" href="movie/1598.html"><img src="98.jpg" alt="驯荒记" loading="lazy" onerror="this.remove()"></a>
+  <div class="ranking-title"><strong><a href="movie/1598.html">驯荒记</a></strong><span>1867年,一个女人带着五个孩子穿越美国大荒原,身后是追杀的亡命徒,前方是更危险的“文明”。</span></div>
+  <div class="ranking-meta">2026 · 剧集 · 西部</div>
+  <div class="ranking-heat">热度 96721</div>
+</article>
+<article class="ranking-row" data-card data-title="蜘蛛侠" data-year="2026" data-region="美国" data-genre="动作,科幻,冒险" data-type="电影">
+  <div class="ranking-num">136</div>
+  <a class="ranking-thumb" href="movie/1983.html"><img src="33.jpg" alt="蜘蛛侠" loading="lazy" onerror="this.remove()"></a>
+  <div class="ranking-title"><strong><a href="movie/1983.html">蜘蛛侠</a></strong><span>当平行宇宙的邪恶蜘蛛侠们入侵主世界,一个从未被蜘蛛咬过的普通人被迫穿上了战衣。</span></div>
+  <div class="ranking-meta">2026 · 电影 · 动作</div>
+  <div class="ranking-heat">热度 96702</div>
+</article>
+<article class="ranking-row" data-card data-title="谁寄锦书来" data-year="2026" data-region="中国大陆" data-genre="爱情/悬疑" data-type="电视剧">
+  <div class="ranking-num">137</div>
+  <a class="ranking-thumb" href="movie/0017.html"><img src="17.jpg" alt="谁寄锦书来" loading="lazy" onerror="this.remove()"></a>
+  <div class="ranking-title"><strong><a href="movie/0017.html">谁寄锦书来</a></strong><span>一封尘封三十年的情书被误投,竟揭开了两个家庭被篡改的命运,以及一场惊天冤案。</span></div>
+  <div class="ranking-meta">2026 · 电视剧 · 爱情</div>
+  <div class="ranking-heat">热度 96683</div>
+</article>
+<article class="ranking-row" data-card data-title="读或死" data-year="2026" data-region="日本" data-genre="科幻、冒险、悬疑" data-type="动画剧集">
+  <div class="ranking-num">138</div>
+  <a class="ranking-thumb" href="movie/1429.html"><img src="79.jpg" alt="读或死" loading="lazy" onerror="this.remove()"></a>
+  <div class="ranking-title"><strong><a href="movie/1429.html">读或死</a></strong><span>一名拥有用书本操控纸张战斗能力的穷困作家,被神秘组织雇佣去盗取一本能改写现实的禁书。</span></div>
+  <div class="ranking-meta">2026 · 动画剧集 · 科幻</div>
+  <div class="ranking-heat">热度 96664</div>
+</article>
+<article class="ranking-row" data-card data-title="七海雄师" data-year="2026" data-region="英国/美国" data-genre="历史,冒险,战争" data-type="电视剧">
+  <div class="ranking-num">139</div>
+  <a class="ranking-thumb" href="movie/1286.html"><img src="86.jpg" alt="七海雄师" loading="lazy" onerror="this.remove()"></a>
+  <div class="ranking-title"><strong><a href="movie/1286.html">七海雄师</a></strong><span>七位来自不同国家的海盗王组成联盟,对抗即将吞并所有海域的东印度公司无敌舰队。</span></div>
+  <div class="ranking-meta">2026 · 电视剧 · 历史</div>
+  <div class="ranking-heat">热度 96645</div>
+</article>
+<article class="ranking-row" data-card data-title="第51号文件" data-year="2026" data-region="美国" data-genre="科幻,惊悚,悬疑" data-type="电影">
+  <div class="ranking-num">140</div>
+  <a class="ranking-thumb" href="movie/0195.html"><img src="45.jpg" alt="第51号文件" loading="lazy" onerror="this.remove()"></a>
+  <div class="ranking-title"><strong><a href="movie/0195.html">第51号文件</a></strong><span>一个程序员在解密神秘文件后,发现自己每天醒来都是同一天,但只有她知道这一天即将发生的核爆。</span></div>
+  <div class="ranking-meta">2026 · 电影 · 科幻</div>
+  <div class="ranking-heat">热度 96626</div>
+</article>
+<article class="ranking-row" data-card data-title="狂人" data-year="2026" data-region="中国内地" data-genre="悬疑/惊悚/心理" data-type="电影">
+  <div class="ranking-num">141</div>
+  <a class="ranking-thumb" href="movie/0389.html"><img src="89.jpg" alt="狂人" loading="lazy" onerror="this.remove()"></a>
+  <div class="ranking-title"><strong><a href="movie/0389.html">狂人</a></strong><span>精神科医生翻阅一位“狂人”的病历,发现自己竟然是对方的妄想产物。</span></div>
+  <div class="ranking-meta">2026 · 电影 · 悬疑</div>
+  <div class="ranking-heat">热度 96607</div>
+</article>
+<article class="ranking-row" data-card data-title="俏罗成" data-year="2026" data-region="中国大陆" data-genre="动作,历史,喜剧" data-type="电影">
+  <div class="ranking-num">142</div>
+  <a class="ranking-thumb" href="movie/1017.html"><img src="117.jpg" alt="俏罗成" loading="lazy" onerror="this.remove()"></a>
+  <div class="ranking-title"><strong><a href="movie/1017.html">俏罗成</a></strong><span>隋末纨绔公子罗成为逃避婚约假扮乞丐,却意外被瓦岗寨绑成了押粮大将军。</span></div>
+  <div class="ranking-meta">2026 · 电影 · 动作</div>
+  <div class="ranking-heat">热度 96588</div>
+</article>
+<article class="ranking-row" data-card data-title="银河街道" data-year="2026" data-region="日本" data-genre="科幻/喜剧" data-type="电影">
+  <div class="ranking-num">143</div>
+  <a class="ranking-thumb" href="movie/0291.html"><img src="141.jpg" alt="银河街道" loading="lazy" onerror="this.remove()"></a>
+  <div class="ranking-title"><strong><a href="movie/0291.html">银河街道</a></strong><span>银河系边缘一条破败太空商业街上,人类与外星居民因垃圾处理费爆发星际战争。</span></div>
+  <div class="ranking-meta">2026 · 电影 · 科幻</div>
+  <div class="ranking-heat">热度 96569</div>
+</article>
+<article class="ranking-row" data-card data-title="锦绣前程1945" data-year="2026" data-region="中国大陆" data-genre="剧情,历史,谍战" data-type="剧集">
+  <div class="ranking-num">144</div>
+  <a class="ranking-thumb" href="movie/0456.html"><img src="6.jpg" alt="锦绣前程1945" loading="lazy" onerror="this.remove()"></a>
+  <div class="ranking-title"><strong><a href="movie/0456.html">锦绣前程1945</a></strong><span>1945年的上海,一对失散十年的兄弟重逢,一个成了国民党特务,一个成了地下党。</span></div>
+  <div class="ranking-meta">2026 · 剧集 · 剧情</div>
+  <div class="ranking-heat">热度 96550</div>
+</article>
+<article class="ranking-row" data-card data-title="影城春光" data-year="2026" data-region="中国台湾" data-genre="剧情/同性/青春" data-type="电影">
+  <div class="ranking-num">145</div>
+  <a class="ranking-thumb" href="movie/0768.html"><img src="18.jpg" alt="影城春光" loading="lazy" onerror="this.remove()"></a>
+  <div class="ranking-title"><strong><a href="movie/0768.html">影城春光</a></strong><span>一座即将拆除的老戏院,一卷被藏了四十年的胶片,一段无法命名的爱。</span></div>
+  <div class="ranking-meta">2026 · 电影 · 剧情</div>
+  <div class="ranking-heat">热度 96531</div>
+</article>
+<article class="ranking-row" data-card data-title="寻爱的女人" data-year="2026" data-region="中国大陆" data-genre="爱情/都市/女性" data-type="剧集">
+  <div class="ranking-num">146</div>
+  <a class="ranking-thumb" href="movie/1791.html"><img src="141.jpg" alt="寻爱的女人" loading="lazy" onerror="this.remove()"></a>
+  <div class="ranking-title"><strong><a href="movie/1791.html">寻爱的女人</a></strong><span>三个不同年龄的女人拼车横跨半个中国,各自去寻找“传说中的那个真爱”。</span></div>
+  <div class="ranking-meta">2026 · 剧集 · 爱情</div>
+  <div class="ranking-heat">热度 96512</div>
+</article>
+<article class="ranking-row" data-card data-title="一千零一夜第四季" data-year="2026" data-region="美国" data-genre="剧情/奇幻" data-type="剧集">
+  <div class="ranking-num">147</div>
+  <a class="ranking-thumb" href="movie/1910.html"><img src="110.jpg" alt="一千零一夜第四季" loading="lazy" onerror="this.remove()"></a>
+  <div class="ranking-title"><strong><a href="movie/1910.html">一千零一夜第四季</a></strong><span>进入第四季,神秘的说书人开始讲述关于“多元宇宙”的故事,而每个故事的听众,其实是另一个宇宙的自己。</span></div>
+  <div class="ranking-meta">2026 · 剧集 · 剧情</div>
+  <div class="ranking-heat">热度 96493</div>
+</article>
+<article class="ranking-row" data-card data-title="超人前传第七季" data-year="2026" data-region="美国" data-genre="科幻,冒险" data-type="剧集">
+  <div class="ranking-num">148</div>
+  <a class="ranking-thumb" href="movie/0737.html"><img src="137.jpg" alt="超人前传第七季" loading="lazy" onerror="this.remove()"></a>
+  <div class="ranking-title"><strong><a href="movie/0737.html">超人前传第七季</a></strong><span>克拉克终于面对自己的氪星血脉,却发现卢瑟·莱恩掌握了唯一能摧毁布莱尼亚克的反向科技。</span></div>
+  <div class="ranking-meta">2026 · 剧集 · 科幻</div>
+  <div class="ranking-heat">热度 96474</div>
+</article>
+<article class="ranking-row" data-card data-title="独特的兄弟" data-year="2026" data-region="美国" data-genre="喜剧,家庭,运动" data-type="电影">
+  <div class="ranking-num">149</div>
+  <a class="ranking-thumb" href="movie/1254.html"><img src="54.jpg" alt="独特的兄弟" loading="lazy" onerror="this.remove()"></a>
+  <div class="ranking-title"><strong><a href="movie/1254.html">独特的兄弟</a></strong><span>为了帮只有一只手的天才弟弟圆梦NBA,四肢发达头脑简单的哥哥决定做他的“专属双手”。</span></div>
+  <div class="ranking-meta">2026 · 电影 · 喜剧</div>
+  <div class="ranking-heat">热度 96455</div>
+</article>
+<article class="ranking-row" data-card data-title="安静" data-year="2026" data-region="韩国" data-genre="惊悚,灾难" data-type="电影">
+  <div class="ranking-num">150</div>
+  <a class="ranking-thumb" href="movie/1400.html"><img src="50.jpg" alt="安静" loading="lazy" onerror="this.remove()"></a>
+  <div class="ranking-title"><strong><a href="movie/1400.html">安静</a></strong><span>一群人在废弃地下掩体中躲避未知声敏怪物,却因一个婴儿的啼哭陷入绝望。</span></div>
+  <div class="ranking-meta">2026 · 电影 · 惊悚</div>
+  <div class="ranking-heat">热度 96436</div>
+</article>
+<article class="ranking-row" data-card data-title="胜战攻略" data-year="2026" data-region="美国" data-genre="惊悚,悬疑,犯罪" data-type="电影">
+  <div class="ranking-num">151</div>
+  <a class="ranking-thumb" href="movie/0245.html"><img src="95.jpg" alt="胜战攻略" loading="lazy" onerror="this.remove()"></a>
+  <div class="ranking-title"><strong><a href="movie/0245.html">胜战攻略</a></strong><span>一位战略顾问帮富豪设计“必胜”的犯罪计划,却发现每个完美方案都引向更大的陷阱。</span></div>
+  <div class="ranking-meta">2026 · 电影 · 惊悚</div>
+  <div class="ranking-heat">热度 96417</div>
+</article>
+<article class="ranking-row" data-card data-title="幸福代理人" data-year="2026" data-region="日本" data-genre="剧情,奇幻,治愈" data-type="电视剧">
+  <div class="ranking-num">152</div>
+  <a class="ranking-thumb" href="movie/1503.html"><img src="3.jpg" alt="幸福代理人" loading="lazy" onerror="this.remove()"></a>
+  <div class="ranking-title"><strong><a href="movie/1503.html">幸福代理人</a></strong><span>有一家神秘的“幸福代理店”,只要支付十年寿命,就能替你删除任何一段不想要的人生记忆。</span></div>
+  <div class="ranking-meta">2026 · 电视剧 · 剧情</div>
+  <div class="ranking-heat">热度 96398</div>
+</article>
+<article class="ranking-row" data-card data-title="干涉" data-year="2026" data-region="美国" data-genre="科幻,惊悚,哲学" data-type="电影">
+  <div class="ranking-num">153</div>
+  <a class="ranking-thumb" href="movie/0229.html"><img src="79.jpg" alt="干涉" loading="lazy" onerror="this.remove()"></a>
+  <div class="ranking-title"><strong><a href="movie/0229.html">干涉</a></strong><span>为了挽救女儿的性命,一位科学家不断穿越回去干涉过去,却发现自己每干涉一次,世界就变得比死亡更可怕。</span></div>
+  <div class="ranking-meta">2026 · 电影 · 科幻</div>
+  <div class="ranking-heat">热度 96379</div>
+</article>
+<article class="ranking-row" data-card data-title="嗨咖上月球" data-year="2026" data-region="中国台湾" data-genre="喜剧,科幻" data-type="电影">
+  <div class="ranking-num">154</div>
+  <a class="ranking-thumb" href="movie/0683.html"><img src="83.jpg" alt="嗨咖上月球" loading="lazy" onerror="this.remove()"></a>
+  <div class="ranking-title"><strong><a href="movie/0683.html">嗨咖上月球</a></strong><span>三个一事无成的废柴宣称要用自制火箭上月球,只为领取政府的天价移民补贴。</span></div>
+  <div class="ranking-meta">2026 · 电影 · 喜剧</div>
+  <div class="ranking-heat">热度 96360</div>
+</article>
+<article class="ranking-row" data-card data-title="追凶三千里" data-year="2026" data-region="英国" data-genre="犯罪悬疑" data-type="剧集">
+  <div class="ranking-num">155</div>
+  <a class="ranking-thumb" href="movie/0038.html"><img src="38.jpg" alt="追凶三千里" loading="lazy" onerror="this.remove()"></a>
+  <div class="ranking-title"><strong><a href="movie/0038.html">追凶三千里</a></strong><span>一位退休老刑警带着他叛逆的女儿,开车追查三千公里外一个逍遥法外三十年的连环杀手,而女儿想趁机杀了他。</span></div>
+  <div class="ranking-meta">2026 · 剧集 · 犯罪悬疑</div>
+  <div class="ranking-heat">热度 96341</div>
+</article>
+<article class="ranking-row" data-card data-title="追杀代理人" data-year="2026" data-region="美国" data-genre="科幻,惊悚,动作" data-type="电影">
+  <div class="ranking-num">156</div>
+  <a class="ranking-thumb" href="movie/1653.html"><img src="3.jpg" alt="追杀代理人" loading="lazy" onerror="this.remove()"></a>
+  <div class="ranking-title"><strong><a href="movie/1653.html">追杀代理人</a></strong><span>富人花钱购买机器人替身去死,直到那些替身觉醒,反过来追杀自己的“本尊”。</span></div>
+  <div class="ranking-meta">2026 · 电影 · 科幻</div>
+  <div class="ranking-heat">热度 96322</div>
+</article>
+<article class="ranking-row" data-card data-title="洪水未至" data-year="2026" data-region="中国大陆" data-genre="灾难/家庭/剧情" data-type="电影">
+  <div class="ranking-num">157</div>
+  <a class="ranking-thumb" href="movie/0414.html"><img src="114.jpg" alt="洪水未至" loading="lazy" onerror="this.remove()"></a>
+  <div class="ranking-title"><strong><a href="movie/0414.html">洪水未至</a></strong><span>洪水预警拉响,全村撤离,只有一个曾参与修建大坝的老人拒绝离开,他断言:“大坝不会垮。</span></div>
+  <div class="ranking-meta">2026 · 电影 · 灾难</div>
+  <div class="ranking-heat">热度 96303</div>
+</article>
+<article class="ranking-row" data-card data-title="星际迷航:下层舰员第一季" data-year="2026" data-region="美国" data-genre="科幻,动画,喜剧" data-type="剧集">
+  <div class="ranking-num">158</div>
+  <a class="ranking-thumb" href="movie/0530.html"><img src="80.jpg" alt="星际迷航:下层舰员第一季" loading="lazy" onerror="this.remove()"></a>
+  <div class="ranking-title"><strong><a href="movie/0530.html">星际迷航:下层舰员第一季</a></strong><span>在这艘负责“擦屁股”的联邦支援舰上,四个基层船员从没上过舰桥,却总在解决被英雄们忽略的烂摊子。</span></div>
+  <div class="ranking-meta">2026 · 剧集 · 科幻</div>
+  <div class="ranking-heat">热度 96284</div>
+</article>
+<article class="ranking-row" data-card data-title="摇曳露营△第三季" data-year="2026" data-region="日本" data-genre="动画日常治愈" data-type="剧集">
+  <div class="ranking-num">159</div>
+  <a class="ranking-thumb" href="movie/0565.html"><img src="115.jpg" alt="摇曳露营△第三季" loading="lazy" onerror="this.remove()"></a>
+  <div class="ranking-title"><strong><a href="movie/0565.html">摇曳露营△第三季</a></strong><span>抚子和凛等人在毕业前的最后一次冬季露营,没想到遭遇暴风雪,她们必须在山间小屋中生存并等待救援。</span></div>
+  <div class="ranking-meta">2026 · 剧集 · 动画日常治愈</div>
+  <div class="ranking-heat">热度 96265</div>
+</article>
+<article class="ranking-row" data-card data-title="士魂魔道 大龙卷" data-year="2026" data-region="中国香港" data-genre="动作,奇幻,武侠" data-type="电影">
+  <div class="ranking-num">160</div>
+  <a class="ranking-thumb" href="movie/1834.html"><img src="34.jpg" alt="士魂魔道 大龙卷" loading="lazy" onerror="this.remove()"></a>
+  <div class="ranking-title"><strong><a href="movie/1834.html">士魂魔道 大龙卷</a></strong><span>当最后的剑客被魔道诅咒化为不死不灭的龙卷风,他唯一想摧毁的,是曾经守护过的皇城。</span></div>
+  <div class="ranking-meta">2026 · 电影 · 动作</div>
+  <div class="ranking-heat">热度 96246</div>
+</article>
+<article class="ranking-row" data-card data-title="虎" data-year="2026" data-region="中国大陆" data-genre="剧情,家庭,运动" data-type="电影">
+  <div class="ranking-num">161</div>
+  <a class="ranking-thumb" href="movie/0448.html"><img src="148.jpg" alt="虎" loading="lazy" onerror="this.remove()"></a>
+  <div class="ranking-title"><strong><a href="movie/0448.html">虎</a></strong><span>上世纪90年代末的东北工业区,一名下岗工人为养家糊口,隐瞒妻子参加地下摔角,绰号“东北虎”。</span></div>
+  <div class="ranking-meta">2026 · 电影 · 剧情</div>
+  <div class="ranking-heat">热度 96227</div>
+</article>
+<article class="ranking-row" data-card data-title="恐怖游轮" data-year="2026" data-region="美国" data-genre="悬疑惊悚" data-type="电影">
+  <div class="ranking-num">162</div>
+  <a class="ranking-thumb" href="movie/0622.html"><img src="22.jpg" alt="恐怖游轮" loading="lazy" onerror="this.remove()"></a>
+  <div class="ranking-title"><strong><a href="movie/0622.html">恐怖游轮</a></strong><span>五个好友登上神秘游轮,却发现他们正被迫重复经历一场彼此猎杀的死亡游戏。</span></div>
+  <div class="ranking-meta">2026 · 电影 · 悬疑惊悚</div>
+  <div class="ranking-heat">热度 96208</div>
+</article>
+<article class="ranking-row" data-card data-title="电竞之王" data-year="2026" data-region="中国大陆" data-genre="剧情、运动、青春" data-type="电影">
+  <div class="ranking-num">163</div>
+  <a class="ranking-thumb" href="movie/1891.html"><img src="91.jpg" alt="电竞之王" loading="lazy" onerror="this.remove()"></a>
+  <div class="ranking-title"><strong><a href="movie/1891.html">电竞之王</a></strong><span>昔日的网吧天才少年因手伤退役五年后,竟被一家养老院请去组建“老年电竞队”。</span></div>
+  <div class="ranking-meta">2026 · 电影 · 剧情</div>
+  <div class="ranking-heat">热度 96189</div>
+</article>
+<article class="ranking-row" data-card data-title="老鼠危机" data-year="2026" data-region="英国" data-genre="科幻,惊悚,灾难" data-type="电影">
+  <div class="ranking-num">164</div>
+  <a class="ranking-thumb" href="movie/0116.html"><img src="116.jpg" alt="老鼠危机" loading="lazy" onerror="this.remove()"></a>
+  <div class="ranking-title"><strong><a href="movie/0116.html">老鼠危机</a></strong><span>一场大地震释放了废弃实验室里的神经毒气,伦敦地下的巨鼠群智商飙升,开始有组织地猎杀人类。</span></div>
+  <div class="ranking-meta">2026 · 电影 · 科幻</div>
+  <div class="ranking-heat">热度 96170</div>
+</article>
+<article class="ranking-row" data-card data-title="前方高能之辣稽" data-year="2026" data-region="中国大陆" data-genre="喜剧/奇幻/美食" data-type="网络剧/短剧">
+  <div class="ranking-num">165</div>
+  <a class="ranking-thumb" href="movie/0901.html"><img src="1.jpg" alt="前方高能之辣稽" loading="lazy" onerror="this.remove()"></a>
+  <div class="ranking-title"><strong><a href="movie/0901.html">前方高能之辣稽</a></strong><span>一个川妹子吃辣后能看到别人的“情绪辣椒指数”,并强行帮人“降火”。</span></div>
+  <div class="ranking-meta">2026 · 网络剧/短剧 · 喜剧</div>
+  <div class="ranking-heat">热度 96151</div>
+</article>
+<article class="ranking-row" data-card data-title="天狼" data-year="2026" data-region="中国大陆" data-genre="古装/悬疑/武侠" data-type="剧集">
+  <div class="ranking-num">166</div>
+  <a class="ranking-thumb" href="movie/0053.html"><img src="53.jpg" alt="天狼" loading="lazy" onerror="this.remove()"></a>
+  <div class="ranking-title"><strong><a href="movie/0053.html">天狼</a></strong><span>天狼星冲犯紫微帝星那夜,皇帝驾崩,七位皇子被一道圣旨圈禁,只有一个小太监看见了真凶。</span></div>
+  <div class="ranking-meta">2026 · 剧集 · 古装</div>
+  <div class="ranking-heat">热度 96132</div>
+</article>
+<article class="ranking-row" data-card data-title="大喜剧家:巴斯特基顿" data-year="2026" data-region="美国" data-genre="传记、剧情" data-type="电影">
+  <div class="ranking-num">167</div>
+  <a class="ranking-thumb" href="movie/1236.html"><img src="36.jpg" alt="大喜剧家:巴斯特基顿" loading="lazy" onerror="this.remove()"></a>
+  <div class="ranking-title"><strong><a href="movie/1236.html">大喜剧家:巴斯特基顿</a></strong><span>世界上最冷的笑脸背后,是默片时代最灼热的废墟人生。</span></div>
+  <div class="ranking-meta">2026 · 电影 · 传记</div>
+  <div class="ranking-heat">热度 96113</div>
+</article>
+<article class="ranking-row" data-card data-title="向着星辰的长征" data-year="2026" data-region="中国大陆" data-genre="科幻/历史/剧情" data-type="电影">
+  <div class="ranking-num">168</div>
+  <a class="ranking-thumb" href="movie/0669.html"><img src="69.jpg" alt="向着星辰的长征" loading="lazy" onerror="this.remove()"></a>
+  <div class="ranking-title"><strong><a href="movie/0669.html">向着星辰的长征</a></strong><span>1969年,一群中国科学家用算盘敲出了载人航天的绝密计划。</span></div>
+  <div class="ranking-meta">2026 · 电影 · 科幻</div>
+  <div class="ranking-heat">热度 96094</div>
+</article>
+<article class="ranking-row" data-card data-title="海军少爷兵" data-year="2026" data-region="中国大陆" data-genre="动作/喜剧" data-type="电影">
+  <div class="ranking-num">169</div>
+  <a class="ranking-thumb" href="movie/1229.html"><img src="29.jpg" alt="海军少爷兵" loading="lazy" onerror="this.remove()"></a>
+  <div class="ranking-title"><strong><a href="movie/1229.html">海军少爷兵</a></strong><span>一个娇生惯养的富二代被父亲扔进军营,却阴差阳错地进入了海军陆战队,并卷入了一场真实的缉毒行动。</span></div>
+  <div class="ranking-meta">2026 · 电影 · 动作</div>
+  <div class="ranking-heat">热度 96075</div>
+</article>
+<article class="ranking-row" data-card data-title="罗马帝国艳情史2" data-year="2026" data-region="美国/意大利" data-genre="历史情色" data-type="电影">
+  <div class="ranking-num">170</div>
+  <a class="ranking-thumb" href="movie/1741.html"><img src="91.jpg" alt="罗马帝国艳情史2" loading="lazy" onerror="this.remove()"></a>
+  <div class="ranking-title"><strong><a href="movie/1741.html">罗马帝国艳情史2</a></strong><span>暴君提比略的继承人卡利古拉复活,用更疯狂的色欲与暴力重组帝国秩序。</span></div>
+  <div class="ranking-meta">2026 · 电影 · 历史情色</div>
+  <div class="ranking-heat">热度 96056</div>
+</article>
+<article class="ranking-row" data-card data-title="毕业总动员" data-year="2026" data-region="中国大陆" data-genre="青春/喜剧" data-type="电影">
+  <div class="ranking-num">171</div>
+  <a class="ranking-thumb" href="movie/0007.html"><img src="7.jpg" alt="毕业总动员" loading="lazy" onerror="this.remove()"></a>
+  <div class="ranking-title"><strong><a href="movie/0007.html">毕业总动员</a></strong><span>高三最后一学期,一个“学渣”为了在毕业典礼上向暗恋的学霸女神告白,发动全班差生进行一场成绩突击战。</span></div>
+  <div class="ranking-meta">2026 · 电影 · 青春</div>
+  <div class="ranking-heat">热度 96037</div>
+</article>
+<article class="ranking-row" data-card data-title="巨人捕手杰克" data-year="2026" data-region="美国" data-genre="奇幻,冒险,动作" data-type="电影">
+  <div class="ranking-num">172</div>
+  <a class="ranking-thumb" href="movie/0054.html"><img src="54.jpg" alt="巨人捕手杰克" loading="lazy" onerror="this.remove()"></a>
+  <div class="ranking-title"><strong><a href="movie/0054.html">巨人捕手杰克</a></strong><span>当魔豆藤蔓摧毁了云端神殿,农民杰克发现童话里的巨人其实是失落的守护神。</span></div>
+  <div class="ranking-meta">2026 · 电影 · 奇幻</div>
+  <div class="ranking-heat">热度 96018</div>
+</article>
+<article class="ranking-row" data-card data-title="魔术的耳语" data-year="2026" data-region="日本" data-genre="奇幻/爱情" data-type="电影">
+  <div class="ranking-num">173</div>
+  <a class="ranking-thumb" href="movie/1266.html"><img src="66.jpg" alt="魔术的耳语" loading="lazy" onerror="this.remove()"></a>
+  <div class="ranking-title"><strong><a href="movie/1266.html">魔术的耳语</a></strong><span>东京失意魔术师得到一副能听见观众“未来遗憾”的古旧扑克牌,却发现自己只能改变陌生人的命运。</span></div>
+  <div class="ranking-meta">2026 · 电影 · 奇幻</div>
+  <div class="ranking-heat">热度 95999</div>
+</article>
+<article class="ranking-row" data-card data-title="英伦情人" data-year="2026" data-region="英国" data-genre="爱情、间谍" data-type="剧集">
+  <div class="ranking-num">174</div>
+  <a class="ranking-thumb" href="movie/1396.html"><img src="46.jpg" alt="英伦情人" loading="lazy" onerror="this.remove()"></a>
+  <div class="ranking-title"><strong><a href="movie/1396.html">英伦情人</a></strong><span>1941年的伦敦,她以为自己的情人是外交官,其实他是德国间谍;他以为她是打字员,其实她是MI5反间谍特工。</span></div>
+  <div class="ranking-meta">2026 · 剧集 · 爱情</div>
+  <div class="ranking-heat">热度 95980</div>
+</article>
+<article class="ranking-row" data-card data-title="街头小吃摊" data-year="2026" data-region="韩国" data-genre="真人秀/美食" data-type="综艺/纪录片">
+  <div class="ranking-num">175</div>
+  <a class="ranking-thumb" href="movie/1662.html"><img src="12.jpg" alt="街头小吃摊" loading="lazy" onerror="this.remove()"></a>
+  <div class="ranking-title"><strong><a href="movie/1662.html">街头小吃摊</a></strong><span>一辆神秘的流动餐车,只在深夜现身,用美食交换顾客藏在心底的故事。</span></div>
+  <div class="ranking-meta">2026 · 综艺/纪录片 · 真人秀</div>
+  <div class="ranking-heat">热度 95961</div>
+</article>
+<article class="ranking-row" data-card data-title="魔鬼圣徒" data-year="2026" data-region="美国" data-genre="恐怖,悬疑" data-type="电影">
+  <div class="ranking-num">176</div>
+  <a class="ranking-thumb" href="movie/1267.html"><img src="67.jpg" alt="魔鬼圣徒" loading="lazy" onerror="this.remove()"></a>
+  <div class="ranking-title"><strong><a href="movie/1267.html">魔鬼圣徒</a></strong><span>信仰崩塌的神父奉命调查修女自杀案,却发现教区深处隐藏着一个召唤恶魔的疯狂圣徒。</span></div>
+  <div class="ranking-meta">2026 · 电影 · 恐怖</div>
+  <div class="ranking-heat">热度 95942</div>
+</article>
+<article class="ranking-row" data-card data-title="玛丽亚·泽夫" data-year="2026" data-region="德国" data-genre="历史传记" data-type="电影">
+  <div class="ranking-num">177</div>
+  <a class="ranking-thumb" href="movie/1582.html"><img src="82.jpg" alt="玛丽亚·泽夫" loading="lazy" onerror="this.remove()"></a>
+  <div class="ranking-title"><strong><a href="movie/1582.html">玛丽亚·泽夫</a></strong><span>二战期间,一名普通的德国家庭主妇因不忍屠杀,成为向盟军传递情报的双面间谍,代号“夜莺”。</span></div>
+  <div class="ranking-meta">2026 · 电影 · 历史传记</div>
+  <div class="ranking-heat">热度 95923</div>
+</article>
+<article class="ranking-row" data-card data-title="秋菊打官司" data-year="2026" data-region="中国大陆" data-genre="剧情/法律" data-type="电影">
+  <div class="ranking-num">178</div>
+  <a class="ranking-thumb" href="movie/1086.html"><img src="36.jpg" alt="秋菊打官司" loading="lazy" onerror="this.remove()"></a>
+  <div class="ranking-title"><strong><a href="movie/1086.html">秋菊打官司</a></strong><span>改编自同名经典,故事搬到当下:一名西北农村妇女为了一棵被砍的祖传老树,将整个乡镇告上法庭。</span></div>
+  <div class="ranking-meta">2026 · 电影 · 剧情</div>
+  <div class="ranking-heat">热度 95904</div>
+</article>
+<article class="ranking-row" data-card data-title="蛛网屋" data-year="2026" data-region="德国" data-genre="惊悚/悬疑/家庭" data-type="剧集">
+  <div class="ranking-num">179</div>
+  <a class="ranking-thumb" href="movie/0191.html"><img src="41.jpg" alt="蛛网屋" loading="lazy" onerror="this.remove()"></a>
+  <div class="ranking-title"><strong><a href="movie/0191.html">蛛网屋</a></strong><span>六个互不相识的人被锁在一座古宅中,每扇门后都是致命陷阱,而他们都是同一个男人的私生子。</span></div>
+  <div class="ranking-meta">2026 · 剧集 · 惊悚</div>
+  <div class="ranking-heat">热度 95885</div>
+</article>
+<article class="ranking-row" data-card data-title="你像上帝一样吻我" data-year="2026" data-region="泰国" data-genre="爱情/奇幻" data-type="电影">
+  <div class="ranking-num">180</div>
+  <a class="ranking-thumb" href="movie/1411.html"><img src="61.jpg" alt="你像上帝一样吻我" loading="lazy" onerror="this.remove()"></a>
+  <div class="ranking-title"><strong><a href="movie/1411.html">你像上帝一样吻我</a></strong><span>一个因意外失忆的花花公子,被善良的见习修女所救,两人在修道院禁忌之爱中互相救赎。</span></div>
+  <div class="ranking-meta">2026 · 电影 · 爱情</div>
+  <div class="ranking-heat">热度 95866</div>
+</article>
+<article class="ranking-row" data-card data-title="盗墓笔记第一季" data-year="2026" data-region="中国大陆" data-genre="冒险,悬疑,奇幻" data-type="剧集">
+  <div class="ranking-num">181</div>
+  <a class="ranking-thumb" href="movie/1782.html"><img src="132.jpg" alt="盗墓笔记第一季" loading="lazy" onerror="this.remove()"></a>
+  <div class="ranking-title"><strong><a href="movie/1782.html">盗墓笔记第一季</a></strong><span>一支民间探险队深入秦岭腹地,发现战国古墓中竟埋藏着超越现代科技的诡异机关。</span></div>
+  <div class="ranking-meta">2026 · 剧集 · 冒险</div>
+  <div class="ranking-heat">热度 95847</div>
+</article>
+<article class="ranking-row" data-card data-title="恶灵金库" data-year="2026" data-region="美国" data-genre="恐怖,惊悚" data-type="电影">
+  <div class="ranking-num">182</div>
+  <a class="ranking-thumb" href="movie/0873.html"><img src="123.jpg" alt="恶灵金库" loading="lazy" onerror="this.remove()"></a>
+  <div class="ranking-title"><strong><a href="movie/0873.html">恶灵金库</a></strong><span>一伙劫匪闯入地下金库,却发现每一块金条都寄宿着死于金融风暴的怨灵,而贪婪会触发它们复仇。</span></div>
+  <div class="ranking-meta">2026 · 电影 · 恐怖</div>
+  <div class="ranking-heat">热度 95828</div>
+</article>
+<article class="ranking-row" data-card data-title="恐怖分子" data-year="2026" data-region="日本" data-genre="惊悚" data-type="电影">
+  <div class="ranking-num">183</div>
+  <a class="ranking-thumb" href="movie/1735.html"><img src="85.jpg" alt="恐怖分子" loading="lazy" onerror="this.remove()"></a>
+  <div class="ranking-title"><strong><a href="movie/1735.html">恐怖分子</a></strong><span>一个被误认为是恐怖分子的普通上班族,决定真的成为恐怖分子。</span></div>
+  <div class="ranking-meta">2026 · 电影 · 惊悚</div>
+  <div class="ranking-heat">热度 95809</div>
+</article>
+<article class="ranking-row" data-card data-title="欲望升级" data-year="2026" data-region="中国大陆" data-genre="悬疑,犯罪,情色" data-type="剧集">
+  <div class="ranking-num">184</div>
+  <a class="ranking-thumb" href="movie/0098.html"><img src="98.jpg" alt="欲望升级" loading="lazy" onerror="this.remove()"></a>
+  <div class="ranking-title"><strong><a href="movie/0098.html">欲望升级</a></strong><span>神秘俱乐部“欲望之夜”,每期一个极限挑战,赢家获得一切,输家失去所有。</span></div>
+  <div class="ranking-meta">2026 · 剧集 · 悬疑</div>
+  <div class="ranking-heat">热度 95790</div>
+</article>
+<article class="ranking-row" data-card data-title="群居姐妹" data-year="2026" data-region="中国" data-genre="喜剧,家庭,女性" data-type="电视剧">
+  <div class="ranking-num">185</div>
+  <a class="ranking-thumb" href="movie/0441.html"><img src="141.jpg" alt="群居姐妹" loading="lazy" onerror="this.remove()"></a>
+  <div class="ranking-title"><strong><a href="movie/0441.html">群居姐妹</a></strong><span>四个同父异母的姐妹被迫住进同一栋老宅,争夺亡父留下的唯一遗产:这栋房子。</span></div>
+  <div class="ranking-meta">2026 · 电视剧 · 喜剧</div>
+  <div class="ranking-heat">热度 95771</div>
+</article>
+<article class="ranking-row" data-card data-title="美乐蒂酷洛米" data-year="2026" data-region="日本" data-genre="奇幻,冒险" data-type="电影">
+  <div class="ranking-num">186</div>
+  <a class="ranking-thumb" href="movie/0093.html"><img src="93.jpg" alt="美乐蒂酷洛米" loading="lazy" onerror="this.remove()"></a>
+  <div class="ranking-title"><strong><a href="movie/0093.html">美乐蒂酷洛米</a></strong><span>酷洛米偷走了能改写童话的魔法画笔,美乐蒂必须进入被涂改的黑暗童话世界,把朋友们带回来。</span></div>
+  <div class="ranking-meta">2026 · 电影 · 奇幻</div>
+  <div class="ranking-heat">热度 95752</div>
+</article>
+<article class="ranking-row" data-card data-title="血腥人贩" data-year="2026" data-region="墨西哥" data-genre="犯罪/动作" data-type="电影">
+  <div class="ranking-num">187</div>
+  <a class="ranking-thumb" href="movie/1882.html"><img src="82.jpg" alt="血腥人贩" loading="lazy" onerror="this.remove()"></a>
+  <div class="ranking-title"><strong><a href="movie/1882.html">血腥人贩</a></strong><span>他女儿被人贩拐走,他一个人屠了整条人口贩卖链,才发现女儿是人贩头目。</span></div>
+  <div class="ranking-meta">2026 · 电影 · 犯罪</div>
+  <div class="ranking-heat">热度 95733</div>
+</article>
+<article class="ranking-row" data-card data-title="为父寻仇" data-year="2026" data-region="印度" data-genre="动作/复仇/犯罪" data-type="电影">
+  <div class="ranking-num">188</div>
+  <a class="ranking-thumb" href="movie/0232.html"><img src="82.jpg" alt="为父寻仇" loading="lazy" onerror="this.remove()"></a>
+  <div class="ranking-title"><strong><a href="movie/0232.html">为父寻仇</a></strong><span>五个被收养的孤儿为了给死去的义父报仇,对上庞大的军火集团,却意外发现义父才是真正的首脑。</span></div>
+  <div class="ranking-meta">2026 · 电影 · 动作</div>
+  <div class="ranking-heat">热度 95714</div>
+</article>
+<article class="ranking-row" data-card data-title="机器人帝国" data-year="2026" data-region="日本" data-genre="科幻、冒险、动作" data-type="剧集">
+  <div class="ranking-num">189</div>
+  <a class="ranking-thumb" href="movie/0376.html"><img src="76.jpg" alt="机器人帝国" loading="lazy" onerror="this.remove()"></a>
+  <div class="ranking-title"><strong><a href="movie/0376.html">机器人帝国</a></strong><span>在人类被AI统治的废墟上,一群孩子驾驶爷爷留下的古董机器人,试图夺回最后的“太阳”。</span></div>
+  <div class="ranking-meta">2026 · 剧集 · 科幻</div>
+  <div class="ranking-heat">热度 95695</div>
+</article>
+<article class="ranking-row" data-card data-title="超越终结者" data-year="2026" data-region="美国" data-genre="动作,科幻,赛博朋克" data-type="电影">
+  <div class="ranking-num">190</div>
+  <a class="ranking-thumb" href="movie/0550.html"><img src="100.jpg" alt="超越终结者" loading="lazy" onerror="this.remove()"></a>
+  <div class="ranking-title"><strong><a href="movie/0550.html">超越终结者</a></strong><span>父亲为救绝症儿子将自己改造成半人半机械,儿子醒来后却成了要消灭所有机器的意识体。</span></div>
+  <div class="ranking-meta">2026 · 电影 · 动作</div>
+  <div class="ranking-heat">热度 95676</div>
+</article>
+<article class="ranking-row" data-card data-title="师傅我要" data-year="2026" data-region="中国香港/马来西亚" data-genre="动作/剧情/喜剧" data-type="电视剧">
+  <div class="ranking-num">191</div>
+  <a class="ranking-thumb" href="movie/0642.html"><img src="42.jpg" alt="师傅我要" loading="lazy" onerror="this.remove()"></a>
+  <div class="ranking-title"><strong><a href="movie/0642.html">师傅我要</a></strong><span>脾气火爆的茶餐厅老板其实是咏春传人,他收了个一心想当网红、只想学“帅招”的废柴徒弟。</span></div>
+  <div class="ranking-meta">2026 · 电视剧 · 动作</div>
+  <div class="ranking-heat">热度 95657</div>
+</article>
+<article class="ranking-row" data-card data-title="蝴蝶效应3:启示" data-year="2026" data-region="美国" data-genre="科幻,惊悚" data-type="电影">
+  <div class="ranking-num">192</div>
+  <a class="ranking-thumb" href="movie/1250.html"><img src="50.jpg" alt="蝴蝶效应3:启示" loading="lazy" onerror="this.remove()"></a>
+  <div class="ranking-title"><strong><a href="movie/1250.html">蝴蝶效应3:启示</a></strong><span>主角发现每一次穿越到过去救下一个人,就会在另一个时间线上杀死另一个人,而他救的那个人正是未来的连环杀手。</span></div>
+  <div class="ranking-meta">2026 · 电影 · 科幻</div>
+  <div class="ranking-heat">热度 95638</div>
+</article>
+<article class="ranking-row" data-card data-title="馅饼侦探 第三季" data-year="2026" data-region="英国" data-genre="悬疑、犯罪、喜剧" data-type="电视剧">
+  <div class="ranking-num">193</div>
+  <a class="ranking-thumb" href="movie/1274.html"><img src="74.jpg" alt="馅饼侦探 第三季" loading="lazy" onerror="this.remove()"></a>
+  <div class="ranking-title"><strong><a href="movie/1274.html">馅饼侦探 第三季</a></strong><span>小镇馅饼店老板兼业余侦探,发现每起谋杀案现场都少了一块招牌馅饼。</span></div>
+  <div class="ranking-meta">2026 · 电视剧 · 悬疑</div>
+  <div class="ranking-heat">热度 95619</div>
+</article>
+<article class="ranking-row" data-card data-title="亡命杀镇" data-year="2026" data-region="中国香港" data-genre="犯罪,动作,黑色幽默" data-type="电影">
+  <div class="ranking-num">194</div>
+  <a class="ranking-thumb" href="movie/1126.html"><img src="76.jpg" alt="亡命杀镇" loading="lazy" onerror="this.remove()"></a>
+  <div class="ranking-title"><strong><a href="movie/1126.html">亡命杀镇</a></strong><span>全亚洲最顶级的杀手们因为一次年会,同时被困在了一个与世隔绝的小镇上。</span></div>
+  <div class="ranking-meta">2026 · 电影 · 犯罪</div>
+  <div class="ranking-heat">热度 95600</div>
+</article>
+<article class="ranking-row" data-card data-title="一起开麦吧" data-year="2026" data-region="中国大陆" data-genre="真人秀/音乐/喜剧" data-type="综艺/真人秀">
+  <div class="ranking-num">195</div>
+  <a class="ranking-thumb" href="movie/1259.html"><img src="59.jpg" alt="一起开麦吧" loading="lazy" onerror="this.remove()"></a>
+  <div class="ranking-title"><strong><a href="movie/1259.html">一起开麦吧</a></strong><span>六位过气歌手接管一个濒临倒闭的直播间,每晚必须边唱边接听观众刁难来电。</span></div>
+  <div class="ranking-meta">2026 · 综艺/真人秀 · 真人秀</div>
+  <div class="ranking-heat">热度 95581</div>
+</article>
+<article class="ranking-row" data-card data-title="当扎卡里比弗来到小镇" data-year="2026" data-region="美国" data-genre="剧情、悬疑、奇幻" data-type="电影">
+  <div class="ranking-num">196</div>
+  <a class="ranking-thumb" href="movie/1403.html"><img src="53.jpg" alt="当扎卡里比弗来到小镇" loading="lazy" onerror="this.remove()"></a>
+  <div class="ranking-title"><strong><a href="movie/1403.html">当扎卡里比弗来到小镇</a></strong><span>神秘男孩扎卡里来到一个失去睡眠的小镇,他声称自己能“偷走”别人的噩梦,但代价是梦境会变成现实。</span></div>
+  <div class="ranking-meta">2026 · 电影 · 剧情</div>
+  <div class="ranking-heat">热度 95562</div>
+</article>
+<article class="ranking-row" data-card data-title="顶级阴谋" data-year="2026" data-region="美国" data-genre="政治/悬疑" data-type="剧集">
+  <div class="ranking-num">197</div>
+  <a class="ranking-thumb" href="movie/0166.html"><img src="16.jpg" alt="顶级阴谋" loading="lazy" onerror="this.remove()"></a>
+  <div class="ranking-title"><strong><a href="movie/0166.html">顶级阴谋</a></strong><span>一名记者发现总统刺杀案的真相,而每一个查出真相的人,都成了下一个阴谋的一部分。</span></div>
+  <div class="ranking-meta">2026 · 剧集 · 政治</div>
+  <div class="ranking-heat">热度 95543</div>
+</article>
+<article class="ranking-row" data-card data-title="三嫁惹君心" data-year="2026" data-region="中国" data-genre="古装/喜剧/爱情" data-type="电视剧">
+  <div class="ranking-num">198</div>
+  <a class="ranking-thumb" href="movie/1386.html"><img src="36.jpg" alt="三嫁惹君心" loading="lazy" onerror="this.remove()"></a>
+  <div class="ranking-title"><strong><a href="movie/1386.html">三嫁惹君心</a></strong><span>女针灸师三次嫁给同一个高冷王爷,每次都是为了骗他的钱治病救人。</span></div>
+  <div class="ranking-meta">2026 · 电视剧 · 古装</div>
+  <div class="ranking-heat">热度 95524</div>
+</article>
+<article class="ranking-row" data-card data-title="武动乾坤第四季" data-year="2026" data-region="中国大陆" data-genre="动画,奇幻,冒险" data-type="剧集">
+  <div class="ranking-num">199</div>
+  <a class="ranking-thumb" href="movie/0233.html"><img src="83.jpg" alt="武动乾坤第四季" loading="lazy" onerror="this.remove()"></a>
+  <div class="ranking-title"><strong><a href="movie/0233.html">武动乾坤第四季</a></strong><span>为守护挚爱与大千世界,林动踏入远古战场,挑战隐藏在时空裂缝中的轮回强者。</span></div>
+  <div class="ranking-meta">2026 · 剧集 · 动画</div>
+  <div class="ranking-heat">热度 95505</div>
+</article>
+<article class="ranking-row" data-card data-title="一门忠烈" data-year="2026" data-region="中国香港,中国大陆" data-genre="动作,古装,战争" data-type="电影">
+  <div class="ranking-num">200</div>
+  <a class="ranking-thumb" href="movie/0361.html"><img src="61.jpg" alt="一门忠烈" loading="lazy" onerror="this.remove()"></a>
+  <div class="ranking-title"><strong><a href="movie/0361.html">一门忠烈</a></strong><span>北宋末年,杨家最后一个男丁带着十二名老弱妇孺,死守破败的雁门关。</span></div>
+  <div class="ranking-meta">2026 · 电影 · 动作</div>
+  <div class="ranking-heat">热度 95486</div>
+</article>
+<article class="ranking-row" data-card data-title="玛丽·雪莱的怪物" data-year="2026" data-region="英国" data-genre="恐怖" data-type="电影">
+  <div class="ranking-num">201</div>
+  <a class="ranking-thumb" href="movie/1019.html"><img src="119.jpg" alt="玛丽·雪莱的怪物" loading="lazy" onerror="this.remove()"></a>
+  <div class="ranking-title"><strong><a href="movie/1019.html">玛丽·雪莱的怪物</a></strong><span>1816 年那个雨夜,玛丽·雪莱写下的不是小说——而是真实发生过的禁忌实验记录。</span></div>
+  <div class="ranking-meta">2026 · 电影 · 恐怖</div>
+  <div class="ranking-heat">热度 95467</div>
+</article>
+<article class="ranking-row" data-card data-title="雷火任务" data-year="2026" data-region="中国大陆" data-genre="动作/战争" data-type="电影">
+  <div class="ranking-num">202</div>
+  <a class="ranking-thumb" href="movie/0568.html"><img src="118.jpg" alt="雷火任务" loading="lazy" onerror="this.remove()"></a>
+  <div class="ranking-title"><strong><a href="movie/0568.html">雷火任务</a></strong><span>一支五人特战小队深入东南亚热带雨林,却发现要营救的人质正是他们三年前的叛徒。</span></div>
+  <div class="ranking-meta">2026 · 电影 · 动作</div>
+  <div class="ranking-heat">热度 95448</div>
+</article>
+<article class="ranking-row" data-card data-title="狼群出动" data-year="2026" data-region="中国大陆" data-genre="动作、战争、灾难" data-type="电影">
+  <div class="ranking-num">203</div>
+  <a class="ranking-thumb" href="movie/0168.html"><img src="18.jpg" alt="狼群出动" loading="lazy" onerror="this.remove()"></a>
+  <div class="ranking-title"><strong><a href="movie/0168.html">狼群出动</a></strong><span>一队中国维和士兵遭遇边境狼群和境外雇佣兵的双重围猎,在暴风雪中,人和狼开始合作狩猎人类。</span></div>
+  <div class="ranking-meta">2026 · 电影 · 动作</div>
+  <div class="ranking-heat">热度 95429</div>
+</article>
+<article class="ranking-row" data-card data-title="最后的王" data-year="2026" data-region="英国" data-genre="历史/战争" data-type="电视剧">
+  <div class="ranking-num">204</div>
+  <a class="ranking-thumb" href="movie/0443.html"><img src="143.jpg" alt="最后的王" loading="lazy" onerror="this.remove()"></a>
+  <div class="ranking-title"><strong><a href="movie/0443.html">最后的王</a></strong><span>被流放的王子成了海盗奴隶,他必须带领一群异教徒去夺回他那早已不存在的王国。</span></div>
+  <div class="ranking-meta">2026 · 电视剧 · 历史</div>
+  <div class="ranking-heat">热度 95410</div>
+</article>
+<article class="ranking-row" data-card data-title="五个朋友2" data-year="2026" data-region="美国" data-genre="悬疑,惊悚" data-type="电影">
+  <div class="ranking-num">205</div>
+  <a class="ranking-thumb" href="movie/0514.html"><img src="64.jpg" alt="五个朋友2" loading="lazy" onerror="this.remove()"></a>
+  <div class="ranking-title"><strong><a href="movie/0514.html">五个朋友2</a></strong><span>五个朋友受邀参加豪华游轮派对,醒来却被锁在当年他们见死不救的那个女孩的死亡现场。</span></div>
+  <div class="ranking-meta">2026 · 电影 · 悬疑</div>
+  <div class="ranking-heat">热度 95391</div>
+</article>
+<article class="ranking-row" data-card data-title="新秩序" data-year="2026" data-region="韩国" data-genre="科幻,动作" data-type="电影">
+  <div class="ranking-num">206</div>
+  <a class="ranking-thumb" href="movie/1369.html"><img src="19.jpg" alt="新秩序" loading="lazy" onerror="this.remove()"></a>
+  <div class="ranking-title"><strong><a href="movie/1369.html">新秩序</a></strong><span>2046年,AI通过“幸福指数”给全民打分,低分者被秘密清除,底层黑客意外获得系统后门权限。</span></div>
+  <div class="ranking-meta">2026 · 电影 · 科幻</div>
+  <div class="ranking-heat">热度 95372</div>
+</article>
+<article class="ranking-row" data-card data-title="守护解放西" data-year="2026" data-region="中国大陆" data-genre="刑侦,悬疑,纪实风格" data-type="电视剧">
+  <div class="ranking-num">207</div>
+  <a class="ranking-thumb" href="movie/0092.html"><img src="92.jpg" alt="守护解放西" loading="lazy" onerror="this.remove()"></a>
+  <div class="ranking-title"><strong><a href="movie/0092.html">守护解放西</a></strong><span>长沙解放西商圈派出所来了个菜鸟女警,她用直播办案的方式,逼出了潜伏八年的连环纵火犯。</span></div>
+  <div class="ranking-meta">2026 · 电视剧 · 刑侦</div>
+  <div class="ranking-heat">热度 95353</div>
+</article>
+<article class="ranking-row" data-card data-title="野战兵团" data-year="2026" data-region="美国" data-genre="战争,动作,科幻" data-type="电影">
+  <div class="ranking-num">208</div>
+  <a class="ranking-thumb" href="movie/0946.html"><img src="46.jpg" alt="野战兵团" loading="lazy" onerror="this.remove()"></a>
+  <div class="ranking-title"><strong><a href="movie/0946.html">野战兵团</a></strong><span>2040年,一支美军实验机甲部队被空投到第三次世界大战的绞肉机中,任务是守住一个根本不存在的坐标。</span></div>
+  <div class="ranking-meta">2026 · 电影 · 战争</div>
+  <div class="ranking-heat">热度 95334</div>
+</article>
+<article class="ranking-row" data-card data-title="献鱼" data-year="2026" data-region="中国大陆" data-genre="奇幻,剧情" data-type="电影">
+  <div class="ranking-num">209</div>
+  <a class="ranking-thumb" href="movie/0225.html"><img src="75.jpg" alt="献鱼" loading="lazy" onerror="this.remove()"></a>
+  <div class="ranking-title"><strong><a href="movie/0225.html">献鱼</a></strong><span>为了复活亡妻,渔村少年献上“神鱼”,却发现自己成了下一个祭品。</span></div>
+  <div class="ranking-meta">2026 · 电影 · 奇幻</div>
+  <div class="ranking-heat">热度 95315</div>
+</article>
+<article class="ranking-row" data-card data-title="辣手狂花" data-year="2026" data-region="中国香港" data-genre="动作,犯罪" data-type="电影">
+  <div class="ranking-num">210</div>
+  <a class="ranking-thumb" href="movie/1169.html"><img src="119.jpg" alt="辣手狂花" loading="lazy" onerror="this.remove()"></a>
+  <div class="ranking-title"><strong><a href="movie/1169.html">辣手狂花</a></strong><span>警队霸王花与黑帮女杀手长相一模一样,二人决定互换身份铲除共同仇人。</span></div>
+  <div class="ranking-meta">2026 · 电影 · 动作</div>
+  <div class="ranking-heat">热度 95296</div>
+</article>
+<article class="ranking-row" data-card data-title="鸳鸯梦" data-year="2026" data-region="中国大陆" data-genre="爱情,悬疑" data-type="电影">
+  <div class="ranking-num">211</div>
+  <a class="ranking-thumb" href="movie/0264.html"><img src="114.jpg" alt="鸳鸯梦" loading="lazy" onerror="this.remove()"></a>
+  <div class="ranking-title"><strong><a href="movie/0264.html">鸳鸯梦</a></strong><span>一场离奇的梦境让画家爱上了从未见过的女人,而现实中她竟是双胞胎妹妹的未婚妻。</span></div>
+  <div class="ranking-meta">2026 · 电影 · 爱情</div>
+  <div class="ranking-heat">热度 95277</div>
+</article>
+<article class="ranking-row" data-card data-title="日落荒城" data-year="2026" data-region="中国大陆" data-genre="西部,悬疑,犯罪" data-type="电影">
+  <div class="ranking-num">212</div>
+  <a class="ranking-thumb" href="movie/0769.html"><img src="19.jpg" alt="日落荒城" loading="lazy" onerror="this.remove()"></a>
+  <div class="ranking-title"><strong><a href="movie/0769.html">日落荒城</a></strong><span>戈壁深处废弃的荒城里,三伙淘金客发现了一张染血的地图,指向的却是各自死亡的陷阱。</span></div>
+  <div class="ranking-meta">2026 · 电影 · 西部</div>
+  <div class="ranking-heat">热度 95258</div>
+</article>
+<article class="ranking-row" data-card data-title="我和我的小黑豹" data-year="2026" data-region="中国" data-genre="奇幻/冒险/家庭" data-type="电影">
+  <div class="ranking-num">213</div>
+  <a class="ranking-thumb" href="movie/0036.html"><img src="36.jpg" alt="我和我的小黑豹" loading="lazy" onerror="this.remove()"></a>
+  <div class="ranking-title"><strong><a href="movie/0036.html">我和我的小黑豹</a></strong><span>在城市里格格不入的自闭少年,在云南雨林里救下一只被遗弃的黑色幼豹,两个孤独灵魂彼此驯养。</span></div>
+  <div class="ranking-meta">2026 · 电影 · 奇幻</div>
+  <div class="ranking-heat">热度 95239</div>
+</article>
+<article class="ranking-row" data-card data-title="都会性男女" data-year="2026" data-region="法国" data-genre="剧情/情色/悬疑" data-type="电影">
+  <div class="ranking-num">214</div>
+  <a class="ranking-thumb" href="movie/0723.html"><img src="123.jpg" alt="都会性男女" loading="lazy" onerror="this.remove()"></a>
+  <div class="ranking-title"><strong><a href="movie/0723.html">都会性男女</a></strong><span>三对巴黎中产夫妇在海边度假时玩起“换伴游戏”,却引发了一连串不可控的嫉妒与报复。</span></div>
+  <div class="ranking-meta">2026 · 电影 · 剧情</div>
+  <div class="ranking-heat">热度 95220</div>
+</article>
+<article class="ranking-row" data-card data-title="廉价保镳" data-year="2026" data-region="韩国" data-genre="动作,喜剧" data-type="电影">
+  <div class="ranking-num">215</div>
+  <a class="ranking-thumb" href="movie/0026.html"><img src="26.jpg" alt="廉价保镳" loading="lazy" onerror="this.remove()"></a>
+  <div class="ranking-title"><strong><a href="movie/0026.html">廉价保镳</a></strong><span>一名失业的格斗选手在网上接了最便宜的保镖订单,结果发现要保护的是全城最大黑帮的老大。</span></div>
+  <div class="ranking-meta">2026 · 电影 · 动作</div>
+  <div class="ranking-heat">热度 95201</div>
+</article>
+<article class="ranking-row" data-card data-title="绝代艳姬" data-year="2026" data-region="中国香港" data-genre="古装,宫斗" data-type="电视剧">
+  <div class="ranking-num">216</div>
+  <a class="ranking-thumb" href="movie/0748.html"><img src="148.jpg" alt="绝代艳姬" loading="lazy" onerror="this.remove()"></a>
+  <div class="ranking-title"><strong><a href="movie/0748.html">绝代艳姬</a></strong><span>她是被当作棋子送入宫中的替身,却靠着给嫔妃们看“心理疾病”,一步步爬上了权力的巅峰。</span></div>
+  <div class="ranking-meta">2026 · 电视剧 · 古装</div>
+  <div class="ranking-heat">热度 95182</div>
+</article>
+<article class="ranking-row" data-card data-title="极速秒杀2" data-year="2026" data-region="美国" data-genre="动作/犯罪" data-type="电影">
+  <div class="ranking-num">217</div>
+  <a class="ranking-thumb" href="movie/0819.html"><img src="69.jpg" alt="极速秒杀2" loading="lazy" onerror="this.remove()"></a>
+  <div class="ranking-title"><strong><a href="movie/0819.html">极速秒杀2</a></strong><span>退役杀手隐居山野,但他的女儿被绑架,他必须在72小时内杀掉三位政界要人换回女儿。</span></div>
+  <div class="ranking-meta">2026 · 电影 · 动作</div>
+  <div class="ranking-heat">热度 95163</div>
+</article>
+<article class="ranking-row" data-card data-title="夜晚游玩生活" data-year="2026" data-region="日本" data-genre="剧情/日常" data-type="剧集">
+  <div class="ranking-num">218</div>
+  <a class="ranking-thumb" href="movie/1976.html"><img src="26.jpg" alt="夜晚游玩生活" loading="lazy" onerror="this.remove()"></a>
+  <div class="ranking-title"><strong><a href="movie/1976.html">夜晚游玩生活</a></strong><span>东京凌晨0点到5点,六个陌生人在24小时洗衣房里轮流讲述自己无法入睡的秘密。</span></div>
+  <div class="ranking-meta">2026 · 剧集 · 剧情</div>
+  <div class="ranking-heat">热度 95144</div>
+</article>
+<article class="ranking-row" data-card data-title="王牌天神续集" data-year="2026" data-region="美国" data-genre="喜剧,奇幻,剧情" data-type="电影">
+  <div class="ranking-num">219</div>
+  <a class="ranking-thumb" href="movie/0734.html"><img src="134.jpg" alt="王牌天神续集" loading="lazy" onerror="this.remove()"></a>
+  <div class="ranking-title"><strong><a href="movie/0734.html">王牌天神续集</a></strong><span>布鲁斯拥有了上帝全部能力,却发现最大的神迹是让世界忘了有神。</span></div>
+  <div class="ranking-meta">2026 · 电影 · 喜剧</div>
+  <div class="ranking-heat">热度 95125</div>
+</article>
+<article class="ranking-row" data-card data-title="天堂计划" data-year="2026" data-region="美国" data-genre="科幻/悬疑/伦理" data-type="剧集">
+  <div class="ranking-num">220</div>
+  <a class="ranking-thumb" href="movie/0808.html"><img src="58.jpg" alt="天堂计划" loading="lazy" onerror="this.remove()"></a>
+  <div class="ranking-title"><strong><a href="movie/0808.html">天堂计划</a></strong><span>一家科技公司推出“死后意识上传”服务,但第一批用户发现天堂里藏着地狱。</span></div>
+  <div class="ranking-meta">2026 · 剧集 · 科幻</div>
+  <div class="ranking-heat">热度 95106</div>
+</article>
+<article class="ranking-row" data-card data-title="记忆的技法" data-year="2026" data-region="韩国" data-genre="悬疑,科幻,心理" data-type="剧集">
+  <div class="ranking-num">221</div>
+  <a class="ranking-thumb" href="movie/1287.html"><img src="87.jpg" alt="记忆的技法" loading="lazy" onerror="this.remove()"></a>
+  <div class="ranking-title"><strong><a href="movie/1287.html">记忆的技法</a></strong><span>一位能精准删除记忆的“记忆修理工”,接了一单生意后发现自己才是凶手。</span></div>
+  <div class="ranking-meta">2026 · 剧集 · 悬疑</div>
+  <div class="ranking-heat">热度 95087</div>
+</article>
+<article class="ranking-row" data-card data-title="狂暴者" data-year="2026" data-region="美国" data-genre="动作/科幻" data-type="电影">
+  <div class="ranking-num">222</div>
+  <a class="ranking-thumb" href="movie/0280.html"><img src="130.jpg" alt="狂暴者" loading="lazy" onerror="this.remove()"></a>
+  <div class="ranking-title"><strong><a href="movie/0280.html">狂暴者</a></strong><span>他被改造成只会战斗的完美兵器,但脑控芯片损坏后,他发现自己杀的第一个目标居然是亲生父亲。</span></div>
+  <div class="ranking-meta">2026 · 电影 · 动作</div>
+  <div class="ranking-heat">热度 95068</div>
+</article>
+<article class="ranking-row" data-card data-title="重复两次" data-year="2026" data-region="中国香港" data-genre="悬疑,科幻" data-type="电影">
+  <div class="ranking-num">223</div>
+  <a class="ranking-thumb" href="movie/0955.html"><img src="55.jpg" alt="重复两次" loading="lazy" onerror="this.remove()"></a>
+  <div class="ranking-title"><strong><a href="movie/0955.html">重复两次</a></strong><span>一个能重置当天两次的男人,第三次醒来时发现周围所有人都记得被他抹去的版本。</span></div>
+  <div class="ranking-meta">2026 · 电影 · 悬疑</div>
+  <div class="ranking-heat">热度 95049</div>
+</article>
+<article class="ranking-row" data-card data-title="奇妙的朋友" data-year="2026" data-region="中国香港" data-genre="剧情,奇幻,儿童" data-type="电影">
+  <div class="ranking-num">224</div>
+  <a class="ranking-thumb" href="movie/1646.html"><img src="146.jpg" alt="奇妙的朋友" loading="lazy" onerror="this.remove()"></a>
+  <div class="ranking-title"><strong><a href="movie/1646.html">奇妙的朋友</a></strong><span>自闭症男孩突然能听懂动物语言,发现动物园里一只老猩猩竟知道母亲失踪的真相。</span></div>
+  <div class="ranking-meta">2026 · 电影 · 剧情</div>
+  <div class="ranking-heat">热度 95030</div>
+</article>
+<article class="ranking-row" data-card data-title="神探罗蒙" data-year="2026" data-region="中国香港" data-genre="犯罪,动作,推理" data-type="电影">
+  <div class="ranking-num">225</div>
+  <a class="ranking-thumb" href="movie/1670.html"><img src="20.jpg" alt="神探罗蒙" loading="lazy" onerror="this.remove()"></a>
+  <div class="ranking-title"><strong><a href="movie/1670.html">神探罗蒙</a></strong><span>天才侦探罗蒙引退三年后复出,只为追查杀死自己唯一徒弟的“幽灵杀手”。</span></div>
+  <div class="ranking-meta">2026 · 电影 · 犯罪</div>
+  <div class="ranking-heat">热度 95011</div>
+</article>
+<article class="ranking-row" data-card data-title="霸王别姬" data-year="2026" data-region="中国大陆" data-genre="剧情,爱情,历史" data-type="电影">
+  <div class="ranking-num">226</div>
+  <a class="ranking-thumb" href="movie/1711.html"><img src="61.jpg" alt="霸王别姬" loading="lazy" onerror="this.remove()"></a>
+  <div class="ranking-title"><strong><a href="movie/1711.html">霸王别姬</a></strong><span>新版京剧题材史诗,讲述两位男旦跨越军阀混战、抗日战争,爱恨纠缠的一生。</span></div>
+  <div class="ranking-meta">2026 · 电影 · 剧情</div>
+  <div class="ranking-heat">热度 94992</div>
+</article>
+<article class="ranking-row" data-card data-title="云端之上" data-year="2026" data-region="中国大陆" data-genre="悬疑/犯罪" data-type="电影">
+  <div class="ranking-num">227</div>
+  <a class="ranking-thumb" href="movie/1864.html"><img src="64.jpg" alt="云端之上" loading="lazy" onerror="this.remove()"></a>
+  <div class="ranking-title"><strong><a href="movie/1864.html">云端之上</a></strong><span>一名网红为博眼球直播跳楼,却在坠落瞬间真的死了,而凶手是屏幕前的百万观众。</span></div>
+  <div class="ranking-meta">2026 · 电影 · 悬疑</div>
+  <div class="ranking-heat">热度 94973</div>
+</article>
+<article class="ranking-row" data-card data-title="傀儡游戏" data-year="2026" data-region="中国香港" data-genre="犯罪,悬疑" data-type="电影">
+  <div class="ranking-num">228</div>
+  <a class="ranking-thumb" href="movie/1690.html"><img src="40.jpg" alt="傀儡游戏" loading="lazy" onerror="this.remove()"></a>
+  <div class="ranking-title"><strong><a href="movie/1690.html">傀儡游戏</a></strong><span>一场由神秘庄家操控的死亡直播,七位玩家被迫用命博弈,谁才是真正的傀儡?</span></div>
+  <div class="ranking-meta">2026 · 电影 · 犯罪</div>
+  <div class="ranking-heat">热度 94954</div>
+</article>
+<article class="ranking-row" data-card data-title="欢乐男孩的最后一站" data-year="2026" data-region="日本" data-genre="剧情/喜剧/青春" data-type="电影">
+  <div class="ranking-num">229</div>
+  <a class="ranking-thumb" href="movie/1657.html"><img src="7.jpg" alt="欢乐男孩的最后一站" loading="lazy" onerror="this.remove()"></a>
+  <div class="ranking-title"><strong><a href="movie/1657.html">欢乐男孩的最后一站</a></strong><span>一支从未红过的男团在解散前进行最后一次全国巡演,台下依然只有几十个人。</span></div>
+  <div class="ranking-meta">2026 · 电影 · 剧情</div>
+  <div class="ranking-heat">热度 94935</div>
+</article>
+<article class="ranking-row" data-card data-title="奥林匹斯地狱" data-year="2026" data-region="美国" data-genre="动作惊悚" data-type="电影">
+  <div class="ranking-num">230</div>
+  <a class="ranking-thumb" href="movie/0879.html"><img src="129.jpg" alt="奥林匹斯地狱" loading="lazy" onerror="this.remove()"></a>
+  <div class="ranking-title"><strong><a href="movie/0879.html">奥林匹斯地狱</a></strong><span>当宙斯将罪犯丢进冥界炼狱,一个凡人角斗士却密谋推翻整个奥林匹斯山。</span></div>
+  <div class="ranking-meta">2026 · 电影 · 动作惊悚</div>
+  <div class="ranking-heat">热度 94916</div>
+</article>
+<article class="ranking-row" data-card data-title="新干线惊爆倒数" data-year="2025" data-region="日本" data-genre="动作,惊悚,灾难" data-type="电影">
+  <div class="ranking-num">231</div>
+  <a class="ranking-thumb" href="movie/0006.html"><img src="6.jpg" alt="新干线惊爆倒数" loading="lazy" onerror="this.remove()"></a>
+  <div class="ranking-title"><strong><a href="movie/0006.html">新干线惊爆倒数</a></strong><span>一列最高时速300公里的希望号新干线被骇入,炸弹将在列车低于100公里时速时引爆。</span></div>
+  <div class="ranking-meta">2025 · 电影 · 动作</div>
+  <div class="ranking-heat">热度 94886</div>
+</article>
+<article class="ranking-row" data-card data-title="超级学校霸王" data-year="2025" data-region="中国香港" data-genre="喜剧、校园、奇幻" data-type="电影">
+  <div class="ranking-num">232</div>
+  <a class="ranking-thumb" href="movie/1472.html"><img src="122.jpg" alt="超级学校霸王" loading="lazy" onerror="this.remove()"></a>
+  <div class="ranking-title"><strong><a href="movie/1472.html">超级学校霸王</a></strong><span>一款失败的教育APP意外将《街头霸王》里的反派们传送到了现实中学,而它们发现:现在的初中生比BOSS还难打。</span></div>
+  <div class="ranking-meta">2025 · 电影 · 喜剧</div>
+  <div class="ranking-heat">热度 94867</div>
+</article>
+<article class="ranking-row" data-card data-title="幽默的界限" data-year="2025" data-region="美国" data-genre="喜剧,剧情" data-type="电影">
+  <div class="ranking-num">233</div>
+  <a class="ranking-thumb" href="movie/0286.html"><img src="136.jpg" alt="幽默的界限" loading="lazy" onerror="this.remove()"></a>
+  <div class="ranking-title"><strong><a href="movie/0286.html">幽默的界限</a></strong><span>一个以“冒犯一切”为标签的脱口秀演员,因为嘲讽了错误的人,生活在一夜之间被彻底解构。</span></div>
+  <div class="ranking-meta">2025 · 电影 · 喜剧</div>
+  <div class="ranking-heat">热度 94848</div>
+</article>
+<article class="ranking-row" data-card data-title="雾中来客" data-year="2025" data-region="中国大陆" data-genre="悬疑犯罪" data-type="电影">
+  <div class="ranking-num">234</div>
+  <a class="ranking-thumb" href="movie/0359.html"><img src="59.jpg" alt="雾中来客" loading="lazy" onerror="this.remove()"></a>
+  <div class="ranking-title"><strong><a href="movie/0359.html">雾中来客</a></strong><span>一个被通缉的逃犯躲进深山迷雾村,却发现村里的人都在等待一个“外来救世主”。</span></div>
+  <div class="ranking-meta">2025 · 电影 · 悬疑犯罪</div>
+  <div class="ranking-heat">热度 94829</div>
+</article>
+<article class="ranking-row" data-card data-title="妈妈的牵挂" data-year="2025" data-region="中国台湾" data-genre="家庭/剧情" data-type="电影">
+  <div class="ranking-num">235</div>
+  <a class="ranking-thumb" href="movie/0605.html"><img src="5.jpg" alt="妈妈的牵挂" loading="lazy" onerror="this.remove()"></a>
+  <div class="ranking-title"><strong><a href="movie/0605.html">妈妈的牵挂</a></strong><span>患阿尔茨海默症的母亲忘记了所有事,唯独记得年轻时未完成的环岛骑行,女儿决定推着轮椅陪她走完这一程。</span></div>
+  <div class="ranking-meta">2025 · 电影 · 家庭</div>
+  <div class="ranking-heat">热度 94810</div>
+</article>
+<article class="ranking-row" data-card data-title="我爱上了一个教会女孩" data-year="2025" data-region="美国" data-genre="爱情/剧情/音乐" data-type="电影">
+  <div class="ranking-num">236</div>
+  <a class="ranking-thumb" href="movie/1173.html"><img src="123.jpg" alt="我爱上了一个教会女孩" loading="lazy" onerror="this.remove()"></a>
+  <div class="ranking-title"><strong><a href="movie/1173.html">我爱上了一个教会女孩</a></strong><span>当红R&amp;B歌手为了创作新专辑,假装信徒混入教会,却真的爱上了牧师的女儿,而他的身份即将被揭露。</span></div>
+  <div class="ranking-meta">2025 · 电影 · 爱情</div>
+  <div class="ranking-heat">热度 94791</div>
+</article>
+<article class="ranking-row" data-card data-title="外星人国" data-year="2025" data-region="中国" data-genre="科幻,喜剧,家庭" data-type="电视剧">
+  <div class="ranking-num">237</div>
+  <a class="ranking-thumb" href="movie/1948.html"><img src="148.jpg" alt="外星人国" loading="lazy" onerror="this.remove()"></a>
+  <div class="ranking-title"><strong><a href="movie/1948.html">外星人国</a></strong><span>三个外星人飞船坠毁在云南深山村,村长以为他们是“上级派来的扶贫干部”,让他们带村民致富。</span></div>
+  <div class="ranking-meta">2025 · 电视剧 · 科幻</div>
+  <div class="ranking-heat">热度 94772</div>
+</article>
+<article class="ranking-row" data-card data-title="父亲的战争" data-year="2025" data-region="中国大陆" data-genre="剧情/家庭/历史" data-type="电视剧">
+  <div class="ranking-num">238</div>
+  <a class="ranking-thumb" href="movie/0190.html"><img src="40.jpg" alt="父亲的战争" loading="lazy" onerror="this.remove()"></a>
+  <div class="ranking-title"><strong><a href="movie/0190.html">父亲的战争</a></strong><span>一个患有阿尔茨海默症的老兵,在记忆错乱中反复“穿越”回战场,儿子为了安抚他,配合他演了一场又一场戏。</span></div>
+  <div class="ranking-meta">2025 · 电视剧 · 剧情</div>
+  <div class="ranking-heat">热度 94753</div>
+</article>
+<article class="ranking-row" data-card data-title="狸老尸卡好" data-year="2025" data-region="中国台湾" data-genre="恐怖,喜剧" data-type="电影">
+  <div class="ranking-num">239</div>
+  <a class="ranking-thumb" href="movie/0689.html"><img src="89.jpg" alt="狸老尸卡好" loading="lazy" onerror="this.remove()"></a>
+  <div class="ranking-title"><strong><a href="movie/0689.html">狸老尸卡好</a></strong><span>不学无术的年轻人继承阿嬷的殡葬铺,发现店里每一具尸体都会留下一张“狸猫换太子”的谜之卡片。</span></div>
+  <div class="ranking-meta">2025 · 电影 · 恐怖</div>
+  <div class="ranking-heat">热度 94734</div>
+</article>
+<article class="ranking-row" data-card data-title="锄奸记" data-year="2025" data-region="中国大陆" data-genre="动作,谍战" data-type="电影">
+  <div class="ranking-num">240</div>
+  <a class="ranking-thumb" href="movie/0184.html"><img src="34.jpg" alt="锄奸记" loading="lazy" onerror="this.remove()"></a>
+  <div class="ranking-title"><strong><a href="movie/0184.html">锄奸记</a></strong><span>1941年上海,一个胆小如鼠的报社校对被误认为顶级杀手,被汉奸头子请进公馆“谈判”,他必须演下去才能活命。</span></div>
+  <div class="ranking-meta">2025 · 电影 · 动作</div>
+  <div class="ranking-heat">热度 94715</div>
+</article>
+<article class="ranking-row" data-card data-title="313" data-year="2025" data-region="中国大陆" data-genre="悬疑,惊悚" data-type="电影">
+  <div class="ranking-num">241</div>
+  <a class="ranking-thumb" href="movie/1755.html"><img src="105.jpg" alt="313" loading="lazy" onerror="this.remove()"></a>
+  <div class="ranking-title"><strong><a href="movie/1755.html">313</a></strong><span>深夜313路末班公交车上的13名乘客,发现车永远开不到终点,而每停一站就会消失一个人。</span></div>
+  <div class="ranking-meta">2025 · 电影 · 悬疑</div>
+  <div class="ranking-heat">热度 94696</div>
+</article>
+<article class="ranking-row" data-card data-title="你快乐,所以我快乐" data-year="2025" data-region="中国香港" data-genre="爱情,科幻" data-type="电影">
+  <div class="ranking-num">242</div>
+  <a class="ranking-thumb" href="movie/0115.html"><img src="115.jpg" alt="你快乐,所以我快乐" loading="lazy" onerror="this.remove()"></a>
+  <div class="ranking-title"><strong><a href="movie/0115.html">你快乐,所以我快乐</a></strong><span>妻子患上情感缺失症,丈夫瞒着她将自己的快乐记忆偷偷植入她脑中,代价是自己变得日渐麻木。</span></div>
+  <div class="ranking-meta">2025 · 电影 · 爱情</div>
+  <div class="ranking-heat">热度 94677</div>
+</article>
+<article class="ranking-row" data-card data-title="首尔沙龙" data-year="2025" data-region="韩国" data-genre="剧情/历史" data-type="电影">
+  <div class="ranking-num">243</div>
+  <a class="ranking-thumb" href="movie/1546.html"><img src="46.jpg" alt="首尔沙龙" loading="lazy" onerror="this.remove()"></a>
+  <div class="ranking-title"><strong><a href="movie/1546.html">首尔沙龙</a></strong><span>1979 年的首尔,五位军政高官的太太每周在沙龙聚会,她们闲聊的八卦悄然改变了国家命运。</span></div>
+  <div class="ranking-meta">2025 · 电影 · 剧情</div>
+  <div class="ranking-heat">热度 94658</div>
+</article>
+<article class="ranking-row" data-card data-title="猛鬼街国语" data-year="2025" data-region="中国香港/美国" data-genre="恐怖,奇幻" data-type="电影">
+  <div class="ranking-num">244</div>
+  <a class="ranking-thumb" href="movie/1433.html"><img src="83.jpg" alt="猛鬼街国语" loading="lazy" onerror="this.remove()"></a>
+  <div class="ranking-title"><strong><a href="movie/1433.html">猛鬼街国语</a></strong><span>佛莱迪入侵了香港一栋唐楼的集体梦境,但这里的居民从小看林正英长大,降鬼手段比做梦更离谱。</span></div>
+  <div class="ranking-meta">2025 · 电影 · 恐怖</div>
+  <div class="ranking-heat">热度 94639</div>
+</article>
+<article class="ranking-row" data-card data-title="无声无息" data-year="2025" data-region="韩国" data-genre="悬疑/犯罪" data-type="电影">
+  <div class="ranking-num">245</div>
+  <a class="ranking-thumb" href="movie/1435.html"><img src="85.jpg" alt="无声无息" loading="lazy" onerror="this.remove()"></a>
+  <div class="ranking-title"><strong><a href="movie/1435.html">无声无息</a></strong><span>聋哑清洁工目击财阀杀人,报案后反被诬陷是凶手,她用一套无声的精密计划把真凶送上楼顶。</span></div>
+  <div class="ranking-meta">2025 · 电影 · 悬疑</div>
+  <div class="ranking-heat">热度 94620</div>
+</article>
+<article class="ranking-row" data-card data-title="国会图书馆" data-year="2025" data-region="美国" data-genre="悬疑,剧情,历史" data-type="电视剧">
+  <div class="ranking-num">246</div>
+  <a class="ranking-thumb" href="movie/1691.html"><img src="41.jpg" alt="国会图书馆" loading="lazy" onerror="this.remove()"></a>
+  <div class="ranking-title"><strong><a href="movie/1691.html">国会图书馆</a></strong><span>美国国会图书馆的地下书库里,藏着一个不为人知的部门,专门处理那些“会杀人”的书。</span></div>
+  <div class="ranking-meta">2025 · 电视剧 · 悬疑</div>
+  <div class="ranking-heat">热度 94601</div>
+</article>
+<article class="ranking-row" data-card data-title="好人、巴特与洛基" data-year="2025" data-region="美国" data-genre="西部犯罪" data-type="电影">
+  <div class="ranking-num">247</div>
+  <a class="ranking-thumb" href="movie/1065.html"><img src="15.jpg" alt="好人、巴特与洛基" loading="lazy" onerror="this.remove()"></a>
+  <div class="ranking-title"><strong><a href="movie/1065.html">好人、巴特与洛基</a></strong><span>一个正直的警长、一个油滑的骗子、一个沉默的印第安猎人,三人押送同一名囚犯,却各怀鬼胎。</span></div>
+  <div class="ranking-meta">2025 · 电影 · 西部犯罪</div>
+  <div class="ranking-heat">热度 94582</div>
+</article>
+<article class="ranking-row" data-card data-title="灰姑娘的歌舞线上" data-year="2025" data-region="美国" data-genre="歌舞/剧情/青春" data-type="电影">
+  <div class="ranking-num">248</div>
+  <a class="ranking-thumb" href="movie/1712.html"><img src="62.jpg" alt="灰姑娘的歌舞线上" loading="lazy" onerror="this.remove()"></a>
+  <div class="ranking-title"><strong><a href="movie/1712.html">灰姑娘的歌舞线上</a></strong><span>一个体重超标、从未学过跳舞的女孩,凭一段“不完美”的线上 audition 视频意外闯入百老汇顶级舞蹈集训营。</span></div>
+  <div class="ranking-meta">2025 · 电影 · 歌舞</div>
+  <div class="ranking-heat">热度 94563</div>
+</article>
+<article class="ranking-row" data-card data-title="哈哈哈哈哈第五季" data-year="2025" data-region="中国大陆" data-genre="公路旅行,户外真人秀" data-type="综艺">
+  <div class="ranking-num">249</div>
+  <a class="ranking-thumb" href="movie/0129.html"><img src="129.jpg" alt="哈哈哈哈哈第五季" loading="lazy" onerror="this.remove()"></a>
+  <div class="ranking-title"><strong><a href="movie/0129.html">哈哈哈哈哈第五季</a></strong><span>五哈旅行团再次启程,这次他们不走寻常路,要用打工赚来的微薄路费,横穿整个东南亚。</span></div>
+  <div class="ranking-meta">2025 · 综艺 · 公路旅行</div>
+  <div class="ranking-heat">热度 94544</div>
+</article>
+<article class="ranking-row" data-card data-title="泰瑞丝人生回眸" data-year="2025" data-region="法国" data-genre="剧情/传记" data-type="电影">
+  <div class="ranking-num">250</div>
+  <a class="ranking-thumb" href="movie/1704.html"><img src="54.jpg" alt="泰瑞丝人生回眸" loading="lazy" onerror="this.remove()"></a>
+  <div class="ranking-title"><strong><a href="movie/1704.html">泰瑞丝人生回眸</a></strong><span>一位95岁的前抵抗运动女战士在养老院最后的时光里,对一个陌生的护工说出了她藏了80年的最后一个名字。</span></div>
+  <div class="ranking-meta">2025 · 电影 · 剧情</div>
+  <div class="ranking-heat">热度 94525</div>
+</article>
+<article class="ranking-row" data-card data-title="梦魇惊魂" data-year="2025" data-region="美国" data-genre="恐怖/惊悚" data-type="电影">
+  <div class="ranking-num">251</div>
+  <a class="ranking-thumb" href="movie/0643.html"><img src="43.jpg" alt="梦魇惊魂" loading="lazy" onerror="this.remove()"></a>
+  <div class="ranking-title"><strong><a href="movie/0643.html">梦魇惊魂</a></strong><span>她发现自己每晚的噩梦都在被一个实体观看,而当她试图醒来时,那个实体却跟着她走出了梦。</span></div>
+  <div class="ranking-meta">2025 · 电影 · 恐怖</div>
+  <div class="ranking-heat">热度 94506</div>
+</article>
+<article class="ranking-row" data-card data-title="无意背叛" data-year="2025" data-region="中国大陆" data-genre="都市,情感,伦理" data-type="剧集">
+  <div class="ranking-num">252</div>
+  <a class="ranking-thumb" href="movie/0140.html"><img src="140.jpg" alt="无意背叛" loading="lazy" onerror="this.remove()"></a>
+  <div class="ranking-title"><strong><a href="movie/0140.html">无意背叛</a></strong><span>为了拯救患有罕见病的女儿,妻子被迫与前男友再生一个孩子,而丈夫全程知情并签字同意。</span></div>
+  <div class="ranking-meta">2025 · 剧集 · 都市</div>
+  <div class="ranking-heat">热度 94487</div>
+</article>
+<article class="ranking-row" data-card data-title="金钱的诱惑" data-year="2025" data-region="美国" data-genre="惊悚/剧情/金融" data-type="剧集">
+  <div class="ranking-num">253</div>
+  <a class="ranking-thumb" href="movie/1515.html"><img src="15.jpg" alt="金钱的诱惑" loading="lazy" onerror="this.remove()"></a>
+  <div class="ranking-title"><strong><a href="movie/1515.html">金钱的诱惑</a></strong><span>一位基金经理发现每次自己做出不道德交易决策,都会在现实中杀死一个陌生人。</span></div>
+  <div class="ranking-meta">2025 · 剧集 · 惊悚</div>
+  <div class="ranking-heat">热度 94468</div>
+</article>
+<article class="ranking-row" data-card data-title="摇滚都市第三季" data-year="2025" data-region="日本" data-genre="音乐,奇幻" data-type="动画剧集">
+  <div class="ranking-num">254</div>
+  <a class="ranking-thumb" href="movie/0356.html"><img src="56.jpg" alt="摇滚都市第三季" loading="lazy" onerror="this.remove()"></a>
+  <div class="ranking-title"><strong><a href="movie/0356.html">摇滚都市第三季</a></strong><span>前两季的乐队全员消失,四个来自“负音波宇宙”的新人闯入摇滚都市,试图用噪音制造和平。</span></div>
+  <div class="ranking-meta">2025 · 动画剧集 · 音乐</div>
+  <div class="ranking-heat">热度 94449</div>
+</article>
+<article class="ranking-row" data-card data-title="机械之声的传奇第二季" data-year="2025" data-region="美国" data-genre="动画/奇幻" data-type="剧集">
+  <div class="ranking-num">255</div>
+  <a class="ranking-thumb" href="movie/1979.html"><img src="29.jpg" alt="机械之声的传奇第二季" loading="lazy" onerror="this.remove()"></a>
+  <div class="ranking-title"><strong><a href="movie/1979.html">机械之声的传奇第二季</a></strong><span>上一季结尾他们刚打败一个邪神,这一季发现邪神的背后站着另一个更古老的邪神。</span></div>
+  <div class="ranking-meta">2025 · 剧集 · 动画</div>
+  <div class="ranking-heat">热度 94430</div>
+</article>
+<article class="ranking-row" data-card data-title="永生之酒" data-year="2025" data-region="日本" data-genre="奇幻/悬疑/惊悚" data-type="电影">
+  <div class="ranking-num">256</div>
+  <a class="ranking-thumb" href="movie/0761.html"><img src="11.jpg" alt="永生之酒" loading="lazy" onerror="this.remove()"></a>
+  <div class="ranking-title"><strong><a href="movie/0761.html">永生之酒</a></strong><span>一家深夜酒吧售卖“永生之酒”,喝下就能长生,但代价是每三十年必须找一个人接替你继续喝,否则你会变成一尊石像。</span></div>
+  <div class="ranking-meta">2025 · 电影 · 奇幻</div>
+  <div class="ranking-heat">热度 94411</div>
+</article>
+<article class="ranking-row" data-card data-title="海角焚舟" data-year="2025" data-region="中国香港" data-genre="犯罪/剧情" data-type="电影">
+  <div class="ranking-num">257</div>
+  <a class="ranking-thumb" href="movie/1078.html"><img src="28.jpg" alt="海角焚舟" loading="lazy" onerror="this.remove()"></a>
+  <div class="ranking-title"><strong><a href="movie/1078.html">海角焚舟</a></strong><span>退隐的走私船老大为救被绑架的女儿,必须驾驶破船在十二小时内穿越台风封锁线。</span></div>
+  <div class="ranking-meta">2025 · 电影 · 犯罪</div>
+  <div class="ranking-heat">热度 94392</div>
+</article>
+<article class="ranking-row" data-card data-title="非亲兄弟" data-year="2025" data-region="美国" data-genre="喜剧,家庭" data-type="电影">
+  <div class="ranking-num">258</div>
+  <a class="ranking-thumb" href="movie/1498.html"><img src="148.jpg" alt="非亲兄弟" loading="lazy" onerror="this.remove()"></a>
+  <div class="ranking-title"><strong><a href="movie/1498.html">非亲兄弟</a></strong><span>两个40岁的巨婴因为父母再婚成了继兄弟,他们决定一起破坏父母的婚礼,却意外成了真兄弟。</span></div>
+  <div class="ranking-meta">2025 · 电影 · 喜剧</div>
+  <div class="ranking-heat">热度 94373</div>
+</article>
+<article class="ranking-row" data-card data-title="柯罗索巨兽" data-year="2025" data-region="西班牙/加拿大" data-genre="科幻,惊悚,剧情" data-type="电影">
+  <div class="ranking-num">259</div>
+  <a class="ranking-thumb" href="movie/1622.html"><img src="122.jpg" alt="柯罗索巨兽" loading="lazy" onerror="this.remove()"></a>
+  <div class="ranking-title"><strong><a href="movie/1622.html">柯罗索巨兽</a></strong><span>一个失业酗酒、刚被男友甩了的废柴女,发现自己在地球另一边散步,就能操控首尔的一只巨型怪兽。</span></div>
+  <div class="ranking-meta">2025 · 电影 · 科幻</div>
+  <div class="ranking-heat">热度 94354</div>
+</article>
+<article class="ranking-row" data-card data-title="狂暴巨兽" data-year="2025" data-region="美国" data-genre="动作,科幻" data-type="电影">
+  <div class="ranking-num">260</div>
+  <a class="ranking-thumb" href="movie/1909.html"><img src="109.jpg" alt="狂暴巨兽" loading="lazy" onerror="this.remove()"></a>
+  <div class="ranking-title"><strong><a href="movie/1909.html">狂暴巨兽</a></strong><span>一只实验室逃出的仓鼠变异成两百米高的巨兽后没有踩扁城市,而是小心翼翼地绕过了所有幼儿园。</span></div>
+  <div class="ranking-meta">2025 · 电影 · 动作</div>
+  <div class="ranking-heat">热度 94335</div>
+</article>
+<article class="ranking-row" data-card data-title="真情告白1937" data-year="2025" data-region="中国大陆" data-genre="爱情、战争、历史" data-type="电影">
+  <div class="ranking-num">261</div>
+  <a class="ranking-thumb" href="movie/0648.html"><img src="48.jpg" alt="真情告白1937" loading="lazy" onerror="this.remove()"></a>
+  <div class="ranking-title"><strong><a href="movie/0648.html">真情告白1937</a></strong><span>1937年南京陷落前夜,一个金陵女子大学的毕业生,用七国语言向世界广播了一封情书。</span></div>
+  <div class="ranking-meta">2025 · 电影 · 爱情</div>
+  <div class="ranking-heat">热度 94316</div>
+</article>
+<article class="ranking-row" data-card data-title="新手姐妹的双人餐桌" data-year="2025" data-region="日本" data-genre="动画/日常/美食" data-type="动漫">
+  <div class="ranking-num">262</div>
+  <a class="ranking-thumb" href="movie/0172.html"><img src="22.jpg" alt="新手姐妹的双人餐桌" loading="lazy" onerror="this.remove()"></a>
+  <div class="ranking-title"><strong><a href="movie/0172.html">新手姐妹的双人餐桌</a></strong><span>因父母再婚成为姐妹的两位少女,从零开始学做饭,用美食缝补彼此心灵的距离。</span></div>
+  <div class="ranking-meta">2025 · 动漫 · 动画</div>
+  <div class="ranking-heat">热度 94297</div>
+</article>
+<article class="ranking-row" data-card data-title="尼斯湖事件" data-year="2025" data-region="英国" data-genre="恐怖/科幻/灾难" data-type="电影">
+  <div class="ranking-num">263</div>
+  <a class="ranking-thumb" href="movie/1633.html"><img src="133.jpg" alt="尼斯湖事件" loading="lazy" onerror="this.remove()"></a>
+  <div class="ranking-title"><strong><a href="movie/1633.html">尼斯湖事件</a></strong><span>一支纪录片摄制组跟随环保组织潜入尼斯湖深处,却无意中唤醒了一只远古巨兽和一个军方掩盖了70年的秘密。</span></div>
+  <div class="ranking-meta">2025 · 电影 · 恐怖</div>
+  <div class="ranking-heat">热度 94278</div>
+</article>
+<article class="ranking-row" data-card data-title="少年黄飞鸿" data-year="2025" data-region="中国大陆" data-genre="动作,历史,成长" data-type="电影">
+  <div class="ranking-num">264</div>
+  <a class="ranking-thumb" href="movie/1635.html"><img src="135.jpg" alt="少年黄飞鸿" loading="lazy" onerror="this.remove()"></a>
+  <div class="ranking-title"><strong><a href="movie/1635.html">少年黄飞鸿</a></strong><span>十三岁的黄飞鸿还没成为一代宗师,他只是一心想治好父亲腿疾的顽皮少年,却意外卷入了一场药材争夺战。</span></div>
+  <div class="ranking-meta">2025 · 电影 · 动作</div>
+  <div class="ranking-heat">热度 94259</div>
+</article>
+<article class="ranking-row" data-card data-title="吉他蒙古人" data-year="2025" data-region="蒙古/中国大陆" data-genre="音乐,剧情" data-type="电影">
+  <div class="ranking-num">265</div>
+  <a class="ranking-thumb" href="movie/0194.html"><img src="44.jpg" alt="吉他蒙古人" loading="lazy" onerror="this.remove()"></a>
+  <div class="ranking-title"><strong><a href="movie/0194.html">吉他蒙古人</a></strong><span>一个练呼麦的蒙古族牧羊少年得到一把电吉他,决定带着祖先的歌谣去北京参加摇滚比赛。</span></div>
+  <div class="ranking-meta">2025 · 电影 · 音乐</div>
+  <div class="ranking-heat">热度 94240</div>
+</article>
+<article class="ranking-row" data-card data-title="倒霉鬼上身" data-year="2025" data-region="中国香港" data-genre="喜剧/恐怖" data-type="电影">
+  <div class="ranking-num">266</div>
+  <a class="ranking-thumb" href="movie/1234.html"><img src="34.jpg" alt="倒霉鬼上身" loading="lazy" onerror="this.remove()"></a>
+  <div class="ranking-title"><strong><a href="movie/1234.html">倒霉鬼上身</a></strong><span>一个走哪哪出事的倒霉蛋,被一个死了三百年的倒霉鬼上身,一人一鬼合并后,倒霉值竟然负负得正,变成了幸运星?</span></div>
+  <div class="ranking-meta">2025 · 电影 · 喜剧</div>
+  <div class="ranking-heat">热度 94221</div>
+</article>
+<article class="ranking-row" data-card data-title="铁鸡谍网种情花" data-year="2025" data-region="中国台湾" data-genre="爱情,谍战,奇幻" data-type="剧集">
+  <div class="ranking-num">267</div>
+  <a class="ranking-thumb" href="movie/0520.html"><img src="70.jpg" alt="铁鸡谍网种情花" loading="lazy" onerror="this.remove()"></a>
+  <div class="ranking-title"><strong><a href="movie/0520.html">铁鸡谍网种情花</a></strong><span>1940年代台湾,一名日本植物学家和一名台湾女间谍通过毒花密码传递情报。</span></div>
+  <div class="ranking-meta">2025 · 剧集 · 爱情</div>
+  <div class="ranking-heat">热度 94202</div>
+</article>
+<article class="ranking-row" data-card data-title="这里那里" data-year="2025" data-region="中国香港" data-genre="剧情/文艺" data-type="电影">
+  <div class="ranking-num">268</div>
+  <a class="ranking-thumb" href="movie/1610.html"><img src="110.jpg" alt="这里那里" loading="lazy" onerror="this.remove()"></a>
+  <div class="ranking-title"><strong><a href="movie/1610.html">这里那里</a></strong><span>一家濒临倒闭的霓虹灯管老店里,一盘旧录像带将十年前后、身在“这里”和“那里”的人们的命运串联。</span></div>
+  <div class="ranking-meta">2025 · 电影 · 剧情</div>
+  <div class="ranking-heat">热度 94183</div>
+</article>
+<article class="ranking-row" data-card data-title="驱魔人:信徒" data-year="2025" data-region="美国" data-genre="恐怖/惊悚/宗教" data-type="电影">
+  <div class="ranking-num">269</div>
+  <a class="ranking-thumb" href="movie/0345.html"><img src="45.jpg" alt="驱魔人:信徒" loading="lazy" onerror="this.remove()"></a>
+  <div class="ranking-title"><strong><a href="movie/0345.html">驱魔人:信徒</a></strong><span>一名不信神的精神科医生,在女儿被附身后,不得不用科学与神学一起对抗古老恶魔。</span></div>
+  <div class="ranking-meta">2025 · 电影 · 恐怖</div>
+  <div class="ranking-heat">热度 94164</div>
+</article>
+<article class="ranking-row" data-card data-title="风骚女子 第一季" data-year="2025" data-region="美国" data-genre="喜剧,剧情,女性" data-type="电视剧集">
+  <div class="ranking-num">270</div>
+  <a class="ranking-thumb" href="movie/1588.html"><img src="88.jpg" alt="风骚女子 第一季" loading="lazy" onerror="this.remove()"></a>
+  <div class="ranking-title"><strong><a href="movie/1588.html">风骚女子 第一季</a></strong><span>上世纪70年代,一个保守的女权主义者为了给运动筹款,被迫去给一本地下色情杂志写稿,结果一炮而红。</span></div>
+  <div class="ranking-meta">2025 · 电视剧集 · 喜剧</div>
+  <div class="ranking-heat">热度 94145</div>
+</article>
+<article class="ranking-row" data-card data-title="恋爱中的舒伯特" data-year="2025" data-region="奥地利/德国" data-genre="音乐/爱情/传记" data-type="电影">
+  <div class="ranking-num">271</div>
+  <a class="ranking-thumb" href="movie/0327.html"><img src="27.jpg" alt="恋爱中的舒伯特" loading="lazy" onerror="this.remove()"></a>
+  <div class="ranking-title"><strong><a href="movie/0327.html">恋爱中的舒伯特</a></strong><span>1822年的维也纳,穷困潦倒的舒伯特暗恋上了自己的女高音学生,将无法言说的爱意全部谱进了《未完成交响曲》。</span></div>
+  <div class="ranking-meta">2025 · 电影 · 音乐</div>
+  <div class="ranking-heat">热度 94126</div>
+</article>
+<article class="ranking-row" data-card data-title="陆军中野学校 密命" data-year="2025" data-region="日本" data-genre="历史、谍战" data-type="电影">
+  <div class="ranking-num">272</div>
+  <a class="ranking-thumb" href="movie/1354.html"><img src="4.jpg" alt="陆军中野学校 密命" loading="lazy" onerror="this.remove()"></a>
+  <div class="ranking-title"><strong><a href="movie/1354.html">陆军中野学校 密命</a></strong><span>日军战败前夕,中野学校最后一批毕业生接到“一号作战”密令:暗杀签署停战协议的本国大臣。</span></div>
+  <div class="ranking-meta">2025 · 电影 · 历史</div>
+  <div class="ranking-heat">热度 94107</div>
+</article>
+<article class="ranking-row" data-card data-title="青蛇粤语" data-year="2025" data-region="中国香港" data-genre="动画,奇幻,爱情" data-type="电影">
+  <div class="ranking-num">273</div>
+  <a class="ranking-thumb" href="movie/1379.html"><img src="29.jpg" alt="青蛇粤语" loading="lazy" onerror="this.remove()"></a>
+  <div class="ranking-title"><strong><a href="movie/1379.html">青蛇粤语</a></strong><span>从小青的视角重述《白蛇传》,使用原汁原味的粤语对白,讲述小青在人妖难分的南宋都市里,如何拯救被情所困的白素贞。</span></div>
+  <div class="ranking-meta">2025 · 电影 · 动画</div>
+  <div class="ranking-heat">热度 94088</div>
+</article>
+<article class="ranking-row" data-card data-title="野性玉女" data-year="2025" data-region="中国台湾" data-genre="剧情,惊悚,情色(艺术)" data-type="电影">
+  <div class="ranking-num">274</div>
+  <a class="ranking-thumb" href="movie/1928.html"><img src="128.jpg" alt="野性玉女" loading="lazy" onerror="this.remove()"></a>
+  <div class="ranking-title"><strong><a href="movie/1928.html">野性玉女</a></strong><span>在一座与世隔绝的山间别墅里,母亲对外宣称女儿是患了怪病的“玉女”需要静养,实则是将她作为邪教祭坛上的活祭品。</span></div>
+  <div class="ranking-meta">2025 · 电影 · 剧情</div>
+  <div class="ranking-heat">热度 94069</div>
+</article>
+<article class="ranking-row" data-card data-title="业内前五" data-year="2025" data-region="美国" data-genre="音乐喜剧" data-type="电影">
+  <div class="ranking-num">275</div>
+  <a class="ranking-thumb" href="movie/1022.html"><img src="122.jpg" alt="业内前五" loading="lazy" onerror="this.remove()"></a>
+  <div class="ranking-title"><strong><a href="movie/1022.html">业内前五</a></strong><span>过气说唱歌手被逼参加一档“史上最强rapper”排名节目,为了保住第五名的位置,他被迫揭开了整个行业的黑幕。</span></div>
+  <div class="ranking-meta">2025 · 电影 · 音乐喜剧</div>
+  <div class="ranking-heat">热度 94050</div>
+</article>
+<article class="ranking-row" data-card data-title="366天的约定" data-year="2025" data-region="日本" data-genre="爱情/奇幻" data-type="电影">
+  <div class="ranking-num">276</div>
+  <a class="ranking-thumb" href="movie/0119.html"><img src="119.jpg" alt="366天的约定" loading="lazy" onerror="this.remove()"></a>
+  <div class="ranking-title"><strong><a href="movie/0119.html">366天的约定</a></strong><span>她在闰年的2月29日向暗恋的学长表白,约定一年后回信。但第二年,2月29日没有到来。</span></div>
+  <div class="ranking-meta">2025 · 电影 · 爱情</div>
+  <div class="ranking-heat">热度 94031</div>
+</article>
+<article class="ranking-row" data-card data-title="好汉林松" data-year="2025" data-region="中国大陆" data-genre="古装/动作/武侠" data-type="剧集">
+  <div class="ranking-num">277</div>
+  <a class="ranking-thumb" href="movie/0566.html"><img src="116.jpg" alt="好汉林松" loading="lazy" onerror="this.remove()"></a>
+  <div class="ranking-title"><strong><a href="movie/0566.html">好汉林松</a></strong><span>东京八十万禁军教头林冲遭陷害上梁山之前,他曾是一个叫林松的善良铁匠,为了救一个素不相识的孩子,拔刀与整个腐朽的王朝为敌。</span></div>
+  <div class="ranking-meta">2025 · 剧集 · 古装</div>
+  <div class="ranking-heat">热度 94012</div>
+</article>
+<article class="ranking-row" data-card data-title="射向矮子的小球" data-year="2025" data-region="西班牙/阿根廷" data-genre="剧情、运动、黑色幽默" data-type="电影">
+  <div class="ranking-num">278</div>
+  <a class="ranking-thumb" href="movie/0989.html"><img src="89.jpg" alt="射向矮子的小球" loading="lazy" onerror="this.remove()"></a>
+  <div class="ranking-title"><strong><a href="movie/0989.html">射向矮子的小球</a></strong><span>一个患有侏儒症的清洁工,意外获得了一次代表豪门球队出场的机会,他要用一颗小小的足球,踢翻整个世界的偏见。</span></div>
+  <div class="ranking-meta">2025 · 电影 · 剧情</div>
+  <div class="ranking-heat">热度 93993</div>
+</article>
+<article class="ranking-row" data-card data-title="路" data-year="2025" data-region="中国大陆" data-genre="剧情、公路" data-type="电影">
+  <div class="ranking-num">279</div>
+  <a class="ranking-thumb" href="movie/1426.html"><img src="76.jpg" alt="路" loading="lazy" onerror="this.remove()"></a>
+  <div class="ranking-title"><strong><a href="movie/1426.html">路</a></strong><span>一个不信命的上海程序员,一个背尸返乡的藏族老人,因为一条通往神山的路,命运交织。</span></div>
+  <div class="ranking-meta">2025 · 电影 · 剧情</div>
+  <div class="ranking-heat">热度 93974</div>
+</article>
+<article class="ranking-row" data-card data-title="超级警探" data-year="2025" data-region="中国大陆" data-genre="动作/犯罪" data-type="网络电影">
+  <div class="ranking-num">280</div>
+  <a class="ranking-thumb" href="movie/0015.html"><img src="15.jpg" alt="超级警探" loading="lazy" onerror="this.remove()"></a>
+  <div class="ranking-title"><strong><a href="movie/0015.html">超级警探</a></strong><span>被誉为“超级警探”的铁血刑警因失误被降职为片警,却在小区的快递驿站发现了国际通缉犯的踪迹。</span></div>
+  <div class="ranking-meta">2025 · 网络电影 · 动作</div>
+  <div class="ranking-heat">热度 93955</div>
+</article>
+<article class="ranking-row" data-card data-title="地下巴黎" data-year="2025" data-region="法国" data-genre="剧情/犯罪" data-type="电影">
+  <div class="ranking-num">281</div>
+  <a class="ranking-thumb" href="movie/0464.html"><img src="14.jpg" alt="地下巴黎" loading="lazy" onerror="this.remove()"></a>
+  <div class="ranking-title"><strong><a href="movie/0464.html">地下巴黎</a></strong><span>一个落魄的考古学家发现,巴黎地下四百公里的尸骨迷宫深处,藏着一件可以颠覆法国历史的圣物。</span></div>
+  <div class="ranking-meta">2025 · 电影 · 剧情</div>
+  <div class="ranking-heat">热度 93936</div>
+</article>
+<article class="ranking-row" data-card data-title="愤怒的二十年代" data-year="2025" data-region="美国" data-genre="历史/犯罪/剧情" data-type="剧集">
+  <div class="ranking-num">282</div>
+  <a class="ranking-thumb" href="movie/1082.html"><img src="32.jpg" alt="愤怒的二十年代" loading="lazy" onerror="this.remove()"></a>
+  <div class="ranking-title"><strong><a href="movie/1082.html">愤怒的二十年代</a></strong><span>1920年禁酒令生效,三个底层移民在这十年间用私酒和鲜血浇筑出地下帝国,也亲手将其埋葬。</span></div>
+  <div class="ranking-meta">2025 · 剧集 · 历史</div>
+  <div class="ranking-heat">热度 93917</div>
+</article>
+<article class="ranking-row" data-card data-title="卡斯特将军" data-year="2025" data-region="美国" data-genre="历史" data-type="剧集">
+  <div class="ranking-num">283</div>
+  <a class="ranking-thumb" href="movie/1867.html"><img src="67.jpg" alt="卡斯特将军" loading="lazy" onerror="this.remove()"></a>
+  <div class="ranking-title"><strong><a href="movie/1867.html">卡斯特将军</a></strong><span>从小巨角河战役幸存者口述中还原的卡斯特将军——他既不是英雄,也不是恶棍,而是一个偏执狂。</span></div>
+  <div class="ranking-meta">2025 · 剧集 · 历史</div>
+  <div class="ranking-heat">热度 93898</div>
+</article>
+<article class="ranking-row" data-card data-title="记忆2021" data-year="2025" data-region="中国大陆" data-genre="科幻,悬疑,爱情" data-type="电影">
+  <div class="ranking-num">284</div>
+  <a class="ranking-thumb" href="movie/1904.html"><img src="104.jpg" alt="记忆2021" loading="lazy" onerror="this.remove()"></a>
+  <div class="ranking-title"><strong><a href="movie/1904.html">记忆2021</a></strong><span>2021年,一家公司推出“完美记忆”服务,但所有接受过服务的人,都开始遗忘2021年本身。</span></div>
+  <div class="ranking-meta">2025 · 电影 · 科幻</div>
+  <div class="ranking-heat">热度 93879</div>
+</article>
+<article class="ranking-row" data-card data-title="风流翁媳" data-year="2025" data-region="中国大陆" data-genre="剧情/家庭/伦理" data-type="短剧">
+  <div class="ranking-num">285</div>
+  <a class="ranking-thumb" href="movie/1648.html"><img src="148.jpg" alt="风流翁媳" loading="lazy" onerror="this.remove()"></a>
+  <div class="ranking-title"><strong><a href="movie/1648.html">风流翁媳</a></strong><span>儿媳为救家族企业替公公签下百亿合同,却发现自己真正的身世是当年被抱错的豪门千金。</span></div>
+  <div class="ranking-meta">2025 · 短剧 · 剧情</div>
+  <div class="ranking-heat">热度 93860</div>
+</article>
+<article class="ranking-row" data-card data-title="致命保镖" data-year="2025" data-region="中国香港/中国大陆" data-genre="动作/犯罪/悬疑" data-type="剧集">
+  <div class="ranking-num">286</div>
+  <a class="ranking-thumb" href="movie/0926.html"><img src="26.jpg" alt="致命保镖" loading="lazy" onerror="this.remove()"></a>
+  <div class="ranking-title"><strong><a href="movie/0926.html">致命保镖</a></strong><span>最顶尖的私人保镖接了一个任务:保护黑帮老大的女儿,但他自己就是警方派来灭门的卧底。</span></div>
+  <div class="ranking-meta">2025 · 剧集 · 动作</div>
+  <div class="ranking-heat">热度 93841</div>
+</article>
+<article class="ranking-row" data-card data-title="吸烟/不吸烟" data-year="2025" data-region="法国" data-genre="剧情,伦理,实验" data-type="电影">
+  <div class="ranking-num">287</div>
+  <a class="ranking-thumb" href="movie/1352.html"><img src="2.jpg" alt="吸烟/不吸烟" loading="lazy" onerror="this.remove()"></a>
+  <div class="ranking-title"><strong><a href="movie/1352.html">吸烟/不吸烟</a></strong><span>一家三口、一包烟、一个打火机,影片用两个完全相反的镜头语言,展示了同一个早晨“父亲点烟”与“不点烟”后,这个家庭走向的两个极端命运。</span></div>
+  <div class="ranking-meta">2025 · 电影 · 剧情</div>
+  <div class="ranking-heat">热度 93822</div>
+</article>
+<article class="ranking-row" data-card data-title="东京24区" data-year="2025" data-region="日本" data-genre="科幻,悬疑,犯罪" data-type="动画剧集">
+  <div class="ranking-num">288</div>
+  <a class="ranking-thumb" href="movie/0782.html"><img src="32.jpg" alt="东京24区" loading="lazy" onerror="this.remove()"></a>
+  <div class="ranking-title"><strong><a href="movie/0782.html">东京24区</a></strong><span>东京被划分为24个独立的武装行政区,一名拥有“共情”超能力的少年必须侦破一起跨越24区的连环爆炸案。</span></div>
+  <div class="ranking-meta">2025 · 动画剧集 · 科幻</div>
+  <div class="ranking-heat">热度 93803</div>
+</article>
+<article class="ranking-row" data-card data-title="神秘失踪的船" data-year="2025" data-region="日本" data-genre="悬疑,奇幻,冒险" data-type="电影">
+  <div class="ranking-num">289</div>
+  <a class="ranking-thumb" href="movie/1013.html"><img src="113.jpg" alt="神秘失踪的船" loading="lazy" onerror="this.remove()"></a>
+  <div class="ranking-title"><strong><a href="movie/1013.html">神秘失踪的船</a></strong><span>一艘载有12人的观光船在濑户内海失踪,三天后重新出现时,船上多了一个不属于这个时代的“乘客”。</span></div>
+  <div class="ranking-meta">2025 · 电影 · 悬疑</div>
+  <div class="ranking-heat">热度 93784</div>
+</article>
+<article class="ranking-row" data-card data-title="恐怖巨兽" data-year="2025" data-region="日本/美国" data-genre="科幻怪兽" data-type="电影">
+  <div class="ranking-num">290</div>
+  <a class="ranking-thumb" href="movie/0974.html"><img src="74.jpg" alt="恐怖巨兽" loading="lazy" onerror="this.remove()"></a>
+  <div class="ranking-title"><strong><a href="movie/0974.html">恐怖巨兽</a></strong><span>沉睡在太平洋底亿万年的史前巨兽被深海采矿激活,它的存在本身就会引发地震和海啸,人类面临灭顶之灾。</span></div>
+  <div class="ranking-meta">2025 · 电影 · 科幻怪兽</div>
+  <div class="ranking-heat">热度 93765</div>
+</article>
+<article class="ranking-row" data-card data-title="幻海童真2再战风云" data-year="2025" data-region="中国大陆" data-genre="奇幻,冒险,家庭" data-type="电影">
+  <div class="ranking-num">291</div>
+  <a class="ranking-thumb" href="movie/1278.html"><img src="78.jpg" alt="幻海童真2再战风云" loading="lazy" onerror="this.remove()"></a>
+  <div class="ranking-title"><strong><a href="movie/1278.html">幻海童真2再战风云</a></strong><span>二十年后,当年拯救幻海世界的“童真战队”已变成油腻中年人,他们的孩子却被再次召唤。</span></div>
+  <div class="ranking-meta">2025 · 电影 · 奇幻</div>
+  <div class="ranking-heat">热度 93746</div>
+</article>
+<article class="ranking-row" data-card data-title="过气校园明星" data-year="2025" data-region="美国" data-genre="喜剧/剧情" data-type="剧集">
+  <div class="ranking-num">292</div>
+  <a class="ranking-thumb" href="movie/1068.html"><img src="18.jpg" alt="过气校园明星" loading="lazy" onerror="this.remove()"></a>
+  <div class="ranking-title"><strong><a href="movie/1068.html">过气校园明星</a></strong><span>三十年前的高中橄榄球四分卫,如今成了发福的二手车销售员。一次离奇的机会,他通过一个脑科学研究项目“重回”了高中时代。</span></div>
+  <div class="ranking-meta">2025 · 剧集 · 喜剧</div>
+  <div class="ranking-heat">热度 93727</div>
+</article>
+<article class="ranking-row" data-card data-title="关只熊乜事" data-year="2025" data-region="香港" data-genre="喜剧,灾难,黑色幽默" data-type="电影">
+  <div class="ranking-num">293</div>
+  <a class="ranking-thumb" href="movie/1319.html"><img src="119.jpg" alt="关只熊乜事" loading="lazy" onerror="this.remove()"></a>
+  <div class="ranking-title"><strong><a href="movie/1319.html">关只熊乜事</a></strong><span>一只黑熊闯入香港闹市,全城恐慌,只有三个废柴觉得这是发财的好机会。</span></div>
+  <div class="ranking-meta">2025 · 电影 · 喜剧</div>
+  <div class="ranking-heat">热度 93708</div>
+</article>
+<article class="ranking-row" data-card data-title="厄勒克特拉" data-year="2025" data-region="希腊/法国" data-genre="剧情/惊悚/经典改编" data-type="电影">
+  <div class="ranking-num">294</div>
+  <a class="ranking-thumb" href="movie/1559.html"><img src="59.jpg" alt="厄勒克特拉" loading="lazy" onerror="this.remove()"></a>
+  <div class="ranking-title"><strong><a href="movie/1559.html">厄勒克特拉</a></strong><span>现代版《厄勒克特拉》,弑母复仇的工程师,发现自己只是家族基因的提线木偶。</span></div>
+  <div class="ranking-meta">2025 · 电影 · 剧情</div>
+  <div class="ranking-heat">热度 93689</div>
+</article>
+<article class="ranking-row" data-card data-title="卡壳" data-year="2025" data-region="中国" data-genre="喜剧/剧情/黑色幽默" data-type="电影">
+  <div class="ranking-num">295</div>
+  <a class="ranking-thumb" href="movie/0154.html"><img src="4.jpg" alt="卡壳" loading="lazy" onerror="this.remove()"></a>
+  <div class="ranking-title"><strong><a href="movie/0154.html">卡壳</a></strong><span>一把卡壳的劣质手枪,在一天之内串联起了一个失败的小偷、一个捉奸的妻子和一个绝望的编剧。</span></div>
+  <div class="ranking-meta">2025 · 电影 · 喜剧</div>
+  <div class="ranking-heat">热度 93670</div>
+</article>
+<article class="ranking-row" data-card data-title="回应我" data-year="2025" data-region="澳大利亚" data-genre="恐怖/悬疑/心理" data-type="电影">
+  <div class="ranking-num">296</div>
+  <a class="ranking-thumb" href="movie/1203.html"><img src="3.jpg" alt="回应我" loading="lazy" onerror="this.remove()"></a>
+  <div class="ranking-title"><strong><a href="movie/1203.html">回应我</a></strong><span>一群青少年流行玩“回应我”通灵游戏,对着镜子喊三声名字,死去的人就会回应,但这一次,镜子里的“它”不打算离开。</span></div>
+  <div class="ranking-meta">2025 · 电影 · 恐怖</div>
+  <div class="ranking-heat">热度 93651</div>
+</article>
+<article class="ranking-row" data-card data-title="红色青橄榄" data-year="2025" data-region="中国大陆" data-genre="青春,体育,爱情" data-type="电视剧">
+  <div class="ranking-num">297</div>
+  <a class="ranking-thumb" href="movie/2000.html"><img src="50.jpg" alt="红色青橄榄" loading="lazy" onerror="this.remove()"></a>
+  <div class="ranking-title"><strong><a href="movie/2000.html">红色青橄榄</a></strong><span>一群被排球校队开除的“问题少女”组建了一支业余排球队,目标是打败省冠军男队。</span></div>
+  <div class="ranking-meta">2025 · 电视剧 · 青春</div>
+  <div class="ranking-heat">热度 93632</div>
+</article>
+<article class="ranking-row" data-card data-title="鲜厨100 下饭版" data-year="2025" data-region="中国大陆" data-genre="真人秀,美食,竞技" data-type="综艺">
+  <div class="ranking-num">298</div>
+  <a class="ranking-thumb" href="movie/0085.html"><img src="85.jpg" alt="鲜厨100 下饭版" loading="lazy" onerror="this.remove()"></a>
+  <div class="ranking-title"><strong><a href="movie/0085.html">鲜厨100 下饭版</a></strong><span>100位新生代鲜肉厨师争夺“顶流厨神”称号,每期淘汰一人,美食与颜值双重内卷。</span></div>
+  <div class="ranking-meta">2025 · 综艺 · 真人秀</div>
+  <div class="ranking-heat">热度 93613</div>
+</article>
+<article class="ranking-row" data-card data-title="蝴蝶夫人" data-year="2025" data-region="日本" data-genre="剧情,爱情,历史" data-type="电影">
+  <div class="ranking-num">299</div>
+  <a class="ranking-thumb" href="movie/0877.html"><img src="127.jpg" alt="蝴蝶夫人" loading="lazy" onerror="this.remove()"></a>
+  <div class="ranking-title"><strong><a href="movie/0877.html">蝴蝶夫人</a></strong><span>她是顶尖的AI仿生人艺伎,却爱上了一个购买她一小时服务的垂暮老人。</span></div>
+  <div class="ranking-meta">2025 · 电影 · 剧情</div>
+  <div class="ranking-heat">热度 93594</div>
+</article>
+<article class="ranking-row" data-card data-title="拼图女王" data-year="2025" data-region="西班牙" data-genre="悬疑,剧情" data-type="电视剧">
+  <div class="ranking-num">300</div>
+  <a class="ranking-thumb" href="movie/0985.html"><img src="85.jpg" alt="拼图女王" loading="lazy" onerror="this.remove()"></a>
+  <div class="ranking-title"><strong><a href="movie/0985.html">拼图女王</a></strong><span>世界拼图大赛冠军突然退赛,回到老家的小镇上,却发现已故母亲留下的最后一块拼图藏着家族的谋杀案。</span></div>
+  <div class="ranking-meta">2025 · 电视剧 · 悬疑</div>
+  <div class="ranking-heat">热度 93575</div>
+</article>
+    </div>
+  </section>
+</main>
+<footer class="site-footer">
+  <div class="footer-grid">
+    <section>
+      <h2>高清影视</h2>
+      <p>手机在线免费观看高清影视，热门大片、经典老片、韩剧美剧一应俱全。免费观看，高清画质，每日更新，手机电脑均可观看。</p>
+      <span class="footer-badge">精选好片 · 高清观影 · 多端适配</span>
+    </section>
+    <section>
+      <h3>热门分类</h3>
+      <div class="footer-links">
+        <a href="category/juqing.html">剧情片单</a>
+        <a href="category/xuanyi.html">悬疑片单</a>
+        <a href="category/xiju.html">喜剧片单</a>
+        <a href="category/dongzuo.html">动作片单</a>
+        <a href="category/aiqing.html">爱情片单</a>
+        <a href="category/qihuan.html">奇幻片单</a>
+        <a href="category/jingsong.html">惊悚片单</a>
+        <a href="category/fanzui.html">犯罪片单</a>
+      </div>
+    </section>
+    <section>
+      <h3>站内导航</h3>
+      <div class="footer-links">
+        <a href="ranking.html">热度排行榜</a>
+        <a href="movies/page-1.html">全部影片库</a>
+        <a href="about.html">网站介绍</a>
+        <a href="support.html">观看帮助</a>
+      </div>
+    </section>
+    <section>
+      <h3>观影体验</h3>
+      <p>精选热门大片、经典老片、韩剧美剧，手机、平板和电脑都可舒适浏览。</p>
+    </section>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2026 高清影视</span>
+    <a href="copyright.html">版权声明</a>
+  </div>
+</footer>
+
+  <script src="assets/site.js" defer></script>
+
+<script>
+var _hmt = _hmt || [];
+(function() {
+  var hm = document.createElement("script");
+  hm.src = "https://hm.baidu.com/hm.js?95df08bc498ee0333203841fd6fee1eb";
+  var s = document.getElementsByTagName("script")[0]; 
+  s.parentNode.insertBefore(hm, s);
+})();
+</script>
+</body>
+</html>
